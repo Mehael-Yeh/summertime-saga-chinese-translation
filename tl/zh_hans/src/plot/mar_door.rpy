@@ -56,7 +56,7 @@ translate zh_hans mar_door_knock_d9b8ad6d:
 # game/src/plot/mar_door.rpy:34
 translate zh_hans mar_door_knock_6755f94f:
     # maria "I was just about to run myself a bath, so this had better be quick!"
-    maria "我正准备泡个澡呢，有事快说！"
+    maria "我正要放水洗澡呢，有事快说！"
 
 # game/src/plot/mar_door.rpy:38
 translate zh_hans mar_door_knock_4e86c892:
@@ -326,7 +326,7 @@ translate zh_hans mar_door_maria_43eafda5:
 # game/src/plot/mar_door.rpy:171
 translate zh_hans mar_door_maria_3b026856:
     # maria "Mm, not for a couple hours."
-    maria "嗯，至少还要两三个小时。"
+    maria "嗯，还得再等个两小时。"
 
 # game/src/plot/mar_door.rpy:179
 translate zh_hans mar_door_maria_c1961fc2:
@@ -700,6 +700,7 @@ translate zh_hans mar_door_maria_rails_a0f4d594:
     anon e_sw f_horny @ -m_talk "（她连连衣裙都没穿，可能要着凉了……）"
 
 # game/src/plot/mar_door.rpy:349
-translate zh_hans mar_door_maria_rails_1a0407ba:
-    # anon @ -m_talk "( Nuh uh, there's no way I'm walking away from this... )"
-    anon @ -m_talk "（不行，我可不能就这么一走了之……）"
+translate zh_hans mar_door_maria_rails_21c55338:
+
+    # anon @ -m_talk "( Nuh-uh, there's no way I'm walking away from this... )"
+    anon @ -m_talk "（不行，我可不能就这么走了……）"

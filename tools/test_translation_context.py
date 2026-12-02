@@ -16,6 +16,15 @@ class ContextFormatTests(unittest.TestCase):
         self.assertEqual(markdown_layout(text), expected)
         self.assertEqual(markdown_layout(expected), expected)
 
+    def test_topic_forms_reject_misplaced_prose(self):
+        for name, heading in [('terminology.md', '重复术语复查机制'),
+                              ('terminology.md', '无线电通话'),
+                              ('style_guide.md', '每文件工作流')]:
+            with self.subTest(name=name, heading=heading), self.assertRaises(ValueError):
+                expected_bytes(Path(name), f'## {heading}\n\n另起一段堆术语。\n'.encode())
+        valid = '### 无线电通话\n\n| 英文 | 统一中文 | 适用语境 |\n|---|---|---|\n| `Out.` | 通话结束。 | 不再等待回复 |\n'
+        self.assertEqual(expected_bytes(Path('terminology.md'), valid.encode()), valid.encode())
+
     def test_code_fence_and_nested_indentation_preserved(self):
         code = '````python\n\n# 不作为标题\n- not a list  \n```\n\n\n````'
         text = '# 标题\n\n' + code + '\n\n- 甲\n  - 子项\n'

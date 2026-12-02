@@ -3211,7 +3211,7 @@ translate zh_hans jen_baby_food_dbaa72c2:
 
 
     # jenny "Fuck, that was good!"
-    jenny "操，真爽！"
+    jenny "操，真好吃！"
 
 # game/src/plot/jen_baby.rpy:1218
 translate zh_hans jen_baby_food_675a249d:
@@ -5555,7 +5555,7 @@ translate zh_hans jen_baby_meet_rails_76a72a26:
 
 
     # anon @ -m_talk "( The recovery ward is on the third floor! Let's go! )"
-    anon @ -m_talk "（恢复病房在三楼！走吧！）"
+    anon @ -m_talk "（康复病房在三楼！快走！）"
 
 # game/src/plot/jen_baby.rpy:2037
 translate zh_hans jen_baby_meet_rails_1daf1466:
@@ -6076,7 +6076,7 @@ translate zh_hans jen_baby_post_care_7ab1afc1:
 
 
     # anon f_confused "Looking forward to daycare?"
-    anon f_confused "期待去托儿所吗？"
+    anon f_confused "舍得送孩子去托儿所吗？"
 
 # game/src/plot/jen_baby.rpy:2242
 translate zh_hans jen_baby_post_care_068b28b6:
@@ -6241,7 +6241,6 @@ translate zh_hans strings:
 
     # game/src/plot/jen_baby.rpy:192
     # game/src/plot/jen_baby.rpy:189
-    # game/src/plot/jen_baby.rpy:192
     old "Movie."
     new "电影"
 
@@ -6268,7 +6267,6 @@ translate zh_hans strings:
     # game/src/plot/jen_baby.rpy:679
     # game/src/plot/jen_baby.rpy:509
     # game/src/plot/jen_baby.rpy:667
-    # game/src/plot/jen_baby.rpy:679
     old "Camshow."
     new "成人直播"
 
@@ -6281,4 +6279,4 @@ translate zh_hans strings:
 
     # game/src/plot/jen_baby.rpy:2275
     old "Looking forward to daycare?"
-    new "期待去托儿所吗？"
+    new "舍得送孩子去托儿所吗？"

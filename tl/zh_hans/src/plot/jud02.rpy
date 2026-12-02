@@ -96,7 +96,7 @@ translate zh_hans jud02_hall1w_766639a8:
 
 
     # val "Keep walking white boy!"
-    val "继续走你的，白人小子！"
+    val "走你的，白人小子！"
 
 # game/src/plot/jud02.rpy:31
 translate zh_hans jud02_hall1w_0a6ce7e8:
@@ -285,7 +285,7 @@ translate zh_hans jud02_stall_4eee11bc:
 
 
     # anon a_point_back "Anyway, we should probably get out of here and back to class."
-    anon a_point_back "不管怎样，我们还是该出去回教室了。"
+    anon a_point_back "走吧，咱们也该回去上课了。"
 
 # game/src/plot/jud02.rpy:87
 translate zh_hans jud02_stall_e67aa640:
@@ -826,7 +826,7 @@ translate zh_hans strings:
     old "We should stop."
     new "停下吧"
 
-    # game/src/plot/jud02.rpy:73
+    # game/src/plot/jud02.rpy:74
     old "I know..."
     new "我知道……"
 

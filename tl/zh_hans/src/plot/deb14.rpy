@@ -46,7 +46,7 @@ translate zh_hans deb14_intro_4e53c19a:
 translate zh_hans deb14_intro_64babe4d:
 
     # anon f_shy @ -m_talk "( Maybe I should try jerking off to her again? )"
-    anon f_shy @ -m_talk "（要不再对着她撸一发？）"
+    anon f_shy @ -m_talk "（要不再想着她来一回？）"
 
 # game/src/plot/deb14.rpy:12
 translate zh_hans deb14_intro_6e915147:
@@ -850,7 +850,7 @@ translate zh_hans deb14_pants_bed1_fd3b9ba2:
 translate zh_hans deb14_pants_bed1_cfbb8408:
 
     # anon "( Now I just need to grab a pair of her panties before getting into her bed. )"
-    anon "（接下来只要先拿条她的内裤，再钻进她床上就行了。）"
+    anon "（接下来只要先拿条她的内裤，再钻进她的被窝就行了。）"
 
 # game/src/plot/deb14.rpy:369
 translate zh_hans deb14_pants_bed1_a904d616:
@@ -922,7 +922,7 @@ translate zh_hans deb14_pants_fail2_f96fb14b:
 translate zh_hans deb14_pants_fail2_024fbf2c:
 
     # anon f_confused "Kinda."
-    anon f_confused "试过一点。"
+    anon f_confused "算是试过吧。"
 
 # game/src/plot/deb14.rpy:393
 translate zh_hans deb14_pants_fail2_8187fa8d:
@@ -1176,6 +1176,6 @@ translate zh_hans strings:
     old "They're not you."
     new "她们都不是你"
 
-    # game/src/plot/deb14.rpy:158
+    # game/src/plot/deb14.rpy:159
     old "Not really."
     new "倒也没有"

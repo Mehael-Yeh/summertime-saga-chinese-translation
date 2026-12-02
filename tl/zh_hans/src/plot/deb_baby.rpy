@@ -2539,10 +2539,10 @@ translate zh_hans deb_baby_belly_food2_dae78df7:
     debbie a_mayo_give e_w f_curious "你想尝尝吗？"
 
 # game/src/plot/deb_baby.rpy:1192
-translate zh_hans deb_baby_belly_food2_e77c4a38:
+translate zh_hans deb_baby_belly_food2_022fddae:
 
-    # anon e_w "Nu uh."
-    anon e_w "才不要。"
+    # anon e_w "Nuh-uh."
+    anon e_w "我不要。"
 
 # game/src/plot/deb_baby.rpy:1193
 translate zh_hans deb_baby_belly_food2_17b4e2b4:
@@ -2812,7 +2812,7 @@ translate zh_hans deb_baby_belly_okay_1e46b8a6:
 translate zh_hans deb_baby_belly_okay_695bed2d:
 
     # debbie @ f_curious "You feel it kick?"
-    debbie @ f_curious "感觉到孩子踢你了吗？"
+    debbie @ f_curious "摸到宝宝踢了一下吗？"
 
 # game/src/plot/deb_baby.rpy:1303
 translate zh_hans deb_baby_belly_okay_1ace3b94:
@@ -3310,7 +3310,7 @@ translate zh_hans deb_baby_meet_cb5ae2fd:
 translate zh_hans deb_baby_meet_525e5ae5:
 
     # anon "I'm going to spoil you rotten."
-    anon "我非得把你们宠上天不可。"
+    anon "以后啊，我非得把宝宝宠上天不可。"
 
 # game/src/plot/deb_baby.rpy:1501
 translate zh_hans deb_baby_meet_ea70a514:
@@ -3568,7 +3568,7 @@ translate zh_hans deb_baby_rest_micoe_92b2af15:
 translate zh_hans deb_baby_rest_micoe_38575c48:
 
     # micoe "We'll have them back home in no time."
-    micoe "用不了多久就能带他们回家了。"
+    micoe "用不了多久，她和宝宝就能回家了。"
 
 # game/src/plot/deb_baby.rpy:1633
 translate zh_hans deb_baby_rest_micoe_07cdb3af:
@@ -4581,7 +4581,6 @@ translate zh_hans strings:
     new "还好吗？"
 
     # game/src/plot/deb_baby.rpy:1241
-    # game/src/plot/deb_baby.rpy:1241
     old "Bump."
     new "孕肚"
 
@@ -4593,7 +4592,6 @@ translate zh_hans strings:
     old "I'll leave you be."
     new "那我不打扰你了"
 
-    # game/src/plot/deb_baby.rpy:1328
     # game/src/plot/deb_baby.rpy:1328
     old "Skinny dip?"
     new "裸泳？"

@@ -853,7 +853,7 @@ translate zh_hans mar_couch_merge3_3b4c7309:
 
 
     # anon @ p_sit_edge "B-but [saga.cast.maria]-"
-    anon @ p_sit_edge "但，但是[saga.cast.maria]-"
+    anon @ p_sit_edge "可、可是，[saga.cast.maria]——"
 
 # game/src/plot/mar_couch.rpy:311
 translate zh_hans mar_couch_merge3_afc2a5f3:
@@ -1020,7 +1020,7 @@ translate zh_hans mar_couch_merge4_69db7e03:
 
 
     # maria "And she's got no appreciation for her man and what he goes through."
-    maria "而且她根本不感激她男人为她做的一切。"
+    maria "她还一点儿都不体谅自己男人有多不容易。"
 
 # game/src/plot/mar_couch.rpy:373
 translate zh_hans mar_couch_merge4_5d0a2eee:
@@ -1827,7 +1827,7 @@ translate zh_hans mar_couch_noon1_a5d010cb:
 translate zh_hans mar_couch_noon1_9ab5d46e:
 
     # tony f_calm "She's singin' a different tune now that it's movin'."
-    tony f_calm "现在它动起来了，她就换了一副嘴脸。"
+    tony f_calm "这才刚动起来，她可就改口了。"
 
 # game/src/plot/mar_couch.rpy:756
 translate zh_hans mar_couch_noon1_b3dcbc67:
@@ -1989,7 +1989,7 @@ translate zh_hans mar_couch_noon1_36fee352:
 translate zh_hans mar_couch_noon1_f33551aa:
 
     # tony f_angry p_getup "He called him out?!"
-    tony f_angry p_getup "他居然让他出局了？！"
+    tony f_angry p_getup "裁判居然判他出局？！"
 
 # game/src/plot/mar_couch.rpy:792
 translate zh_hans mar_couch_noon1_29d9e45c:
@@ -2265,7 +2265,7 @@ translate zh_hans mar_couch_noon1_7de3fb03:
 translate zh_hans mar_couch_noon1_d4eaa23a:
 
     # tony "It's going!"
-    tony "飞出去了！"
+    tony "飞得好远！"
 
 # game/src/plot/mar_couch.rpy:854
 translate zh_hans mar_couch_noon1_7db21c52:
@@ -2277,7 +2277,7 @@ translate zh_hans mar_couch_noon1_7db21c52:
 translate zh_hans mar_couch_noon1_201b627b:
 
     # tony "IT'S GOING!!"
-    tony "飞出去了！！"
+    tony "还在飞！！"
 
 # game/src/plot/mar_couch.rpy:856
 translate zh_hans mar_couch_noon1_e76ca701:
@@ -3123,7 +3123,7 @@ translate zh_hans mar_couch_noon2_1e03c342:
 translate zh_hans mar_couch_noon2_f9d396bb:
 
     # tony "Yeah, they don't make 'em like my [saga.cast.maria] no more."
-    tony "是啊，上帝再也造不出像我的[saga.cast.maria]这样的了。"
+    tony "是啊，像我家[saga.cast.maria]这么好的，现在哪儿还找得到。"
 
 # game/src/plot/mar_couch.rpy:1166
 translate zh_hans mar_couch_noon2_56353864:
@@ -3243,7 +3243,7 @@ translate zh_hans mar_couch_noon2_36fee352:
 translate zh_hans mar_couch_noon2_f578f4f2:
 
     # tony f_sceptical p_getup "How do you miss that?!"
-    tony f_sceptical p_getup "你怎么会错过那个？！"
+    tony f_sceptical p_getup "这球你都能漏掉？！"
 
 # game/src/plot/mar_couch.rpy:1192
 translate zh_hans mar_couch_noon2_29d9e45c:
@@ -3591,7 +3591,7 @@ translate zh_hans mar_couch_merge7_094c86d9:
 translate zh_hans mar_couch_merge7_53b219b4:
 
     # tony "Yeah, he did ya real good, didn't he?"
-    tony "是啊，他把你整得够呛，对吧？"
+    tony "是啊，他刚才让你爽够了吧？"
 
 # game/src/plot/mar_couch.rpy:1284
 translate zh_hans mar_couch_merge7_64699357:
@@ -3774,9 +3774,9 @@ translate zh_hans mar_couch_noon2a_8f9e0b46:
     maria "别傻了！"
 
 # game/src/plot/mar_couch.rpy:1348
-translate zh_hans mar_couch_noon2a_077700df:
+translate zh_hans mar_couch_noon2a_fd31c763:
 
-    # maria "You've gave us..."
+    # maria "You've given us..."
     maria "你给了我们……"
 
 # game/src/plot/mar_couch.rpy:1349

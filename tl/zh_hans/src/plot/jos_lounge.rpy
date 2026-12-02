@@ -181,10 +181,10 @@ translate zh_hans jos_lounge_merge_4c03d120:
     josie "……另一个是编剧。"
 
 # game/src/plot/jos_lounge.rpy:63
-translate zh_hans jos_lounge_merge_0ceb1fa4:
+translate zh_hans jos_lounge_merge_9f367c7d:
 
-    # josie "Darkcookie has them come on to answer fan questions every once in a while."
-    josie "Darkcookie偶尔会叫他们来回答粉丝的问题。"
+    # josie "DarkCookie has them come on to answer fan questions every once in a while."
+    josie "DarkCookie偶尔会请他们来回答粉丝的问题。"
 
 # game/src/plot/jos_lounge.rpy:64
 translate zh_hans jos_lounge_merge_d62b10b5:
@@ -418,7 +418,7 @@ translate zh_hans jos_lounge_merge_343e4583:
 translate zh_hans jos_lounge_merge_a918c3a5:
 
     # anon a_wave "Well, see ya later... I guess."
-    anon a_wave "那我就……先走了，回头见。"
+    anon a_wave "那我先走了……回头见吧。"
 
 # game/src/plot/jos_lounge.rpy:156
 translate zh_hans jos_lounge_merge_e56a6c1a_2:

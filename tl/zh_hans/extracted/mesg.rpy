@@ -289,3 +289,11 @@ translate zh_hans strings:
     # game/saga/init/mesg.py; event: jos05_conv06; sender: josie
     old "so tragic."
     new "真可悲。"
+
+    # game/saga/init/mesg.py; event: kas02_conv01; sender: kassy
+    old "Hey, I'm all set up for the ghost thing. Get your butt down here pronto."
+    new "嘿，闹鬼那事，我这边都准备好了。赶紧过来！"
+
+    # game/saga/init/mesg.py; event: kas02_conv02; sender: anon
+    old "omw"
+    new "在路上了"

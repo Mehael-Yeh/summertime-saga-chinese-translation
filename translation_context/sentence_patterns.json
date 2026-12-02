@@ -55,7 +55,7 @@
     {
       "file": "tl/zh_hans/res/meta/step.rpy",
       "source": "Enter the upstairs hallway in the evening.",
-      "target": "晚上进入楼上的走廊。"
+      "target": "傍晚进入楼上的走廊。"
     },
     {
       "file": "tl/zh_hans/res/meta/step.rpy",
@@ -575,12 +575,12 @@
     {
       "file": "tl/zh_hans/extracted/lewd.rpy",
       "source": "Get caught watching porn in the lounge by [saga.cast.debbie] and request a footjob again after the date.",
-      "target": "在客厅看色情片被[saga.cast.debbie]抓住，然后在约会后再次要求足交。"
+      "target": "约会后，在客厅看色情片被[saga.cast.debbie]撞见时，再次请她足交。"
     },
     {
       "file": "tl/zh_hans/extracted/lewd.rpy",
       "source": "Get caught watching porn in the lounge by [saga.cast.debbie] and request a footjob after the date.",
-      "target": "在客厅看色情片被[saga.cast.debbie]抓到，约会后要求足交。"
+      "target": "约会后，在客厅看色情片被[saga.cast.debbie]撞见时，请她足交。"
     },
     {
       "file": "tl/zh_hans/extracted/jenny_diary.rpy",
@@ -1565,7 +1565,7 @@
     {
       "file": "tl/zh_hans/src/plot/mar_baby.rpy",
       "source": "I'm your godfather, [saga.cast.anon].",
-      "target": "我是你的教父，[saga.cast.anon]。"
+      "target": "我叫[saga.cast.anon]，以后就叫我教父吧。"
     },
     {
       "file": "tl/zh_hans/src/plot/mar_baby.rpy",
@@ -2171,7 +2171,7 @@
       "file": "tl/zh_hans/src/plot/+tutor.rpy",
       "id": "tutor_hud_5ec815fb",
       "source": " and where you are, respectively.",
-      "target": "以及你目前所在的位置。"
+      "target": "另一个显示你现在在哪儿。"
     },
     {
       "file": "tl/zh_hans/src/plot/ano09.rpy",
@@ -4171,9 +4171,9 @@
     },
     {
       "file": "tl/zh_hans/src/plot/dia01.rpy",
-      "source": "Why don't you come back tomorrow, and we'll continue where we left off?",
-      "target": "明天再来吧，咱们接着干，怎么样？",
-      "id": "dia01_outro_9f935ecf"
+      "source": "Come back soon, and we'll continue where we left off?",
+      "target": "早点再来，我们接着干，好吗？",
+      "id": "dia01_outro_ed2b9123"
     },
     {
       "file": "tl/zh_hans/src/plot/dia01.rpy",
@@ -5829,9 +5829,9 @@
     },
     {
       "file": "tl/zh_hans/src/plot/ivy.rpy",
-      "source": "I'm fine, thank you.",
-      "target": "不用了，谢谢。",
-      "id": "ivy_toy_shop_outro_6e48366c"
+      "source": "I'm fine, thank you...",
+      "target": "不用了，谢谢……",
+      "id": "ivy_toy_shop_outro_45af5b04"
     },
     {
       "file": "tl/zh_hans/src/plot/ivy.rpy",
@@ -6706,7 +6706,7 @@
     {
       "file": "tl/zh_hans/src/plot/deb_baby.rpy",
       "source": "I'm going to spoil you rotten.",
-      "target": "我非得把你们宠上天不可。",
+      "target": "以后啊，我非得把宝宝宠上天不可。",
       "id": "deb_baby_meet_525e5ae5"
     },
     {
@@ -11010,7 +11010,7 @@
     {
       "file": "tl/zh_hans/src/plot/deb_baby.rpy",
       "source": "I'm going to spoil you rotten.",
-      "target": "我非得把你们宠上天不可。"
+      "target": "以后啊，我非得把宝宝宠上天不可。"
     },
     {
       "file": "tl/zh_hans/src/plot/deb_baby.rpy",

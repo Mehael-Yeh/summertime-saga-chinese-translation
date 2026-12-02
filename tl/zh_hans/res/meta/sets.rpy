@@ -32,6 +32,14 @@ translate zh_hans strings:
     old "Stairwell"
     new "楼梯间"
 
-    # game/res/meta/sets.rpym:267
+    # game/res/meta/sets.rpym:187
+    old "Ventilation System"
+    new "通风系统"
+
+    # game/res/meta/sets.rpym:188
+    old "Lost Unit"
+    new "废弃铺面"
+
+    # game/res/meta/sets.rpym:269
     old "???"
     new "？？？"

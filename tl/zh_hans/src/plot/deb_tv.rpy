@@ -814,7 +814,7 @@ translate zh_hans deb_tv_boobjob3_7e2fd0f9:
 translate zh_hans deb_tv_boobjob3_3033ba67:
 
     # debbie "I feel tingles... running all through my..."
-    debbie "我感到一阵阵酥麻……传遍全身……"
+    debbie "一阵阵麻酥酥的……一直窜到我的……"
 
 # game/src/plot/deb_tv.rpy:351
 translate zh_hans deb_tv_boobjob3_9418e890:
@@ -1243,10 +1243,10 @@ translate zh_hans deb_tv_boobjob4_5ef2e806:
     anon "我是不是太粗暴了？"
 
 # game/src/plot/deb_tv.rpy:483
-translate zh_hans deb_tv_boobjob4_0aa5c869:
+translate zh_hans deb_tv_boobjob4_4c780c1a:
 
-    # debbie f_calm "Nuh uh."
-    debbie f_calm "才没有。"
+    # debbie f_calm "Nuh-uh."
+    debbie f_calm "一点也不。"
 
 # game/src/plot/deb_tv.rpy:484
 translate zh_hans deb_tv_boobjob4_85e58c18:
@@ -2794,7 +2794,7 @@ translate zh_hans deb_tv_entry3_aef8c513:
 translate zh_hans deb_tv_entry3_5664c982:
 
     # anon a_touch_feet z_b_f_of_d "Take these."
-    anon a_touch_feet z_b_f_of_d "穿上这些。"
+    anon a_touch_feet z_b_f_of_d "先把你的脚托起来。"
 
 # game/src/plot/deb_tv.rpy:1067
 translate zh_hans deb_tv_entry3_03d21010:
@@ -3748,7 +3748,7 @@ translate zh_hans deb_tv_footjob4_3e513204:
 translate zh_hans deb_tv_merge4a_96d43027:
 
     # anon "Squeeze them, [saga.cast.debbie]!"
-    anon "捏它们，[saga.cast.debbie]！"
+    anon "脚趾夹紧点，[saga.cast.debbie]！"
 
 # game/src/plot/deb_tv.rpy:1347
 translate zh_hans deb_tv_merge4a_5ddb7118:
@@ -3985,10 +3985,10 @@ translate zh_hans deb_tv_play3_8d755e4c:
     debbie "是吗？"
 
 # game/src/plot/deb_tv.rpy:1442
-translate zh_hans deb_tv_play3_fd517214:
+translate zh_hans deb_tv_play3_74eba14e:
 
-    # anon e_b f_shy m_blow s_20 @ m_pant "Nuh uh!"
-    anon e_b f_shy m_blow s_20 @ m_pant "嗯哼！"
+    # anon e_b f_shy m_blow s_20 @ m_pant "Nuh-uh!"
+    anon e_b f_shy m_blow s_20 @ m_pant "撑不到！"
 
 # game/src/plot/deb_tv.rpy:1445
 translate zh_hans deb_tv_play3_f52a6908:
@@ -4162,7 +4162,7 @@ translate zh_hans deb_tv_play3_d3948d81:
 translate zh_hans deb_tv_play3_960d82a7:
 
     # hym "If anything, I'd say you're even more stuck than when we started!"
-    hym "要我说，你比刚开始的时候还要狼狈！"
+    hym "要我说，你现在比刚才卡得还牢呢！"
 
 # game/src/plot/deb_tv.rpy:1493
 translate zh_hans deb_tv_play3_3a156e06:

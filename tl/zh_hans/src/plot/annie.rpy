@@ -46,7 +46,7 @@ translate zh_hans annie_school_music_d4e8fc02:
 translate zh_hans annie_school_music_b4a74194:
 
     # annie f_annoyed "I'm trying to concentrate."
-    annie f_annoyed "我正努力集中注意力。"
+    annie f_annoyed "我想专心一会儿。"
 
 # game/src/plot/annie.rpy:40
 translate zh_hans annie_school_music_260d478c:
@@ -58,13 +58,13 @@ translate zh_hans annie_school_music_260d478c:
 translate zh_hans annie_school_music_7bc63134:
 
     # anon f_shy "Sorr-"
-    anon f_shy "对不—"
+    anon f_shy "对不——"
 
 # game/src/plot/annie.rpy:43
 translate zh_hans annie_school_music_38fb4b49:
 
     # annie @ f_angry "I'M CONCENTRATING!" with hpunch
-    annie @ f_angry "我在专心！" with hpunch
+    annie @ f_angry "都说了，让我专心一会儿！" with hpunch
 
 # game/src/plot/annie.rpy:44
 translate zh_hans annie_school_music_f81b77ae:
@@ -83,6 +83,6 @@ translate zh_hans strings:
     # game/src/plot/annie.rpy:5
     old "Model."
     new "当模特"
-    # game/src/plot/annie.rpy:7
+    # game/src/plot/annie.rpy:8
     old "Hi."
     new "打个招呼"

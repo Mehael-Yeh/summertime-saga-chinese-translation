@@ -76,7 +76,7 @@ translate zh_hans mar_cook_retry_7f7d0e3e:
 # game/src/plot/mar_cook.rpy:52
 translate zh_hans mar_cook_retry_c47b6bd8:
     # maria a_cannoli of_none "One of my famous cannolis!"
-    maria a_cannoli of_none "我那份招牌意式奶油甜馅卷！"
+    maria a_cannoli of_none "给你一个我的招牌意式奶油甜馅卷！"
 
 # game/src/plot/mar_cook.rpy:53
 translate zh_hans mar_cook_retry_cea75132:
@@ -329,9 +329,9 @@ translate zh_hans mar_cook_fail_a7bef364:
     anon f_shy "谢了，[saga.cast.maria]。"
 
 translate zh_hans strings:
-    # game/src/plot/mar_cook.rpy:196
+    # game/src/plot/mar_cook.rpy:197
     old "I'm cooked."
-    new "我做完了"
+    new "算了，我认输"
     # game/src/plot/mar_cook.rpy:194
     old "Yes!"
     new "好！"

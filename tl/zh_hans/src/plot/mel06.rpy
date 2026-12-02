@@ -186,7 +186,7 @@ translate zh_hans mel06_office1_ec5bd158:
 # game/src/plot/mel06.rpy:105
 translate zh_hans mel06_office1_7d924757:
     # ursula "Oh for heaven's sake!"
-    ursula "哦，看在老天的份上！"
+    ursula "真是的！"
 
 # game/src/plot/mel06.rpy:107
 translate zh_hans mel06_office1_da63cff5:
@@ -366,7 +366,7 @@ translate zh_hans mel06_kevin_f3e90f76:
 # game/src/plot/mel06.rpy:208
 translate zh_hans mel06_kevin_7f343b77:
     # eve @ e_r f_annoyed "Oh, shut up... I'm at least going to do something with your hair."
-    eve @ e_r f_annoyed "哦，闭嘴……我至少会处理一下你的头发。"
+    eve @ e_r f_annoyed "得了吧……至少让我给你弄弄头发。"
 
 # game/src/plot/mel06.rpy:212
 translate zh_hans mel06_kevin_d91a992e:
@@ -396,7 +396,7 @@ translate zh_hans mel06_kevin_8b9f1186:
 # game/src/plot/mel06.rpy:232
 translate zh_hans mel06_kevin_05f49c6a:
     # melody "Now, as a special treat for being such a great crowd!"
-    melody "现在，作为你们这群超棒观众的特别款待！"
+    melody "各位这么捧场，我们当然得好好谢谢大家！"
 
 # game/src/plot/mel06.rpy:233
 translate zh_hans mel06_kevin_919bf135:
@@ -624,9 +624,10 @@ translate zh_hans mel06_kevin_merge1_ff0d8ec1:
     anon "你真的该上来这里谢幕了！"
 
 # game/src/plot/mel06.rpy:356
-translate zh_hans mel06_kevin_merge1_8a06647b:
-    # melody "Nu uh! Not until I've had a chance to properly thank you, sugar!"
-    melody "才不呢！除非我好好感谢你一番，甜心！"
+translate zh_hans mel06_kevin_merge1_6cb9b70d:
+
+    # melody "Nuh-uh! Not until I've had a chance to properly thank you, sugar!"
+    melody "那可不行！我还没好好谢你呢，甜心！"
 
 # game/src/plot/mel06.rpy:358
 translate zh_hans mel06_kevin_merge1_e07ebbd4:
@@ -666,7 +667,7 @@ translate zh_hans mel06_kevin_merge1_f06340b1:
 # game/src/plot/mel06.rpy:382
 translate zh_hans mel06_kevin_merge1_d10424ce:
     # anon "We just wanted to say that we appre-"
-    anon "我们只是想说我感——"
+    anon "我们只是想说，我们很感——"
 
 # game/src/plot/mel06.rpy:385
 translate zh_hans mel06_kevin_merge1_9c9302f1:
@@ -916,7 +917,7 @@ translate zh_hans mel06_kevin_merge2_7fc693f8:
 # game/src/plot/mel06.rpy:477
 translate zh_hans mel06_kevin_merge2_a64b0643:
     # eve @ e_b m_laugh "Hahahaha!! Did you see that cushion stuck to [saga.cast.annie]?!"
-    eve @ e_b m_laugh "哈哈哈！！你看到粘在[saga.cast.annie]上的垫子了吗？！"
+    eve @ e_b m_laugh "哈哈哈！！你看见粘在[saga.cast.annie]身上的坐垫了吗？！"
 
 # game/src/plot/mel06.rpy:478
 translate zh_hans mel06_kevin_merge2_7ee6b651:
@@ -1106,7 +1107,7 @@ translate zh_hans mel06_kevin_merge2_2add17a6:
 # game/src/plot/mel06.rpy:594
 translate zh_hans mel06_kevin_merge2_37eedcc6:
     # melody "You'll have to come to my office after class if you want it."
-    melody "想要的话，放学后你得来我办公室一趟。"
+    melody "想知道是什么，下课后来我办公室。"
 
 # game/src/plot/mel06.rpy:598
 translate zh_hans mel06_kevin_merge2_a4686d16:
@@ -1201,7 +1202,7 @@ translate zh_hans mel06_kevin_fail2_35aa52c1:
 # game/src/plot/mel06.rpy:659
 translate zh_hans mel06_kevin_rails_aa7be5f3:
     # anon @ -m_talk "( I should go get ready with [saga.cast.kevin] and [saga.cast.eve]. )"
-    anon @ -m_talk "（我应该去和[saga.cast.kevin]和[saga.cast.eve]一起准备一下。）"
+    anon @ -m_talk "（我得去找[saga.cast.kevin]和[saga.cast.eve]，一起准备上台了。）"
 
 # game/src/plot/mel06.rpy:660
 translate zh_hans mel06_kevin_rails_4f9a64f1:

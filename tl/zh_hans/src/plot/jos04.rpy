@@ -1000,7 +1000,7 @@ translate zh_hans jos04_office_ronald_a2cefcc2:
 translate zh_hans jos04_office_ronald_ff1587ce:
 
     # ronald "Things are going to be heating up very soon and I don't want a paper trail."
-    ronald "很快就要热闹起来了，我不想留下书面证据。"
+    ronald "眼看风声就要紧了，我不想留下什么书面证据。"
 
 # game/src/plot/jos04.rpy:382
 translate zh_hans jos04_office_ronald_f2a4a3c1:
@@ -1261,10 +1261,10 @@ translate zh_hans jos04_josie_ddedc66f:
     josie "……就是一堆无聊的汽车文件。"
 
 # game/src/plot/jos04.rpy:500
-translate zh_hans jos04_josie_c4f2613e:
+translate zh_hans jos04_josie_198ac403:
 
-    # anon f_surprised "I bet the receipts from the cars the Russians' purchased are in there!"
-    anon f_surprised "俄罗斯人买车的收据肯定也在里面！"
+    # anon f_surprised "I bet the receipts from the cars the Russians purchased are in there!"
+    anon f_surprised "我敢打赌，那帮俄国人买车的收据就在里面！"
 
 # game/src/plot/jos04.rpy:503
 translate zh_hans jos04_josie_75a67fc6:
@@ -1552,7 +1552,7 @@ translate zh_hans jos04_josie_merge_fe3c3973:
 translate zh_hans jos04_josie_merge_bfd7eced:
 
     # josie "They always buy fancy black cars in bulk like that."
-    josie "他们总是一批一批地买那种豪华黑车。"
+    josie "他们买豪华黑色轿车，一向都是这样成批买的。"
 
 # game/src/plot/jos04.rpy:594
 translate zh_hans jos04_josie_merge_f1aefce1:

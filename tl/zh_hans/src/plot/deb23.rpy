@@ -1522,7 +1522,7 @@ translate zh_hans deb23_car_89ffc9bb:
 translate zh_hans deb23_car_3ed3e6d8:
 
     # anon a_pull_face_02 "... Doing that..."
-    anon a_pull_face_02 "……正含着我的鸡巴……"
+    anon a_pull_face_02 "……在对我做那种事……"
 
 # game/src/plot/deb23.rpy:622
 translate zh_hans deb23_car_58b59706:
@@ -3154,7 +3154,7 @@ translate zh_hans deb23_car_merge2_e4aa251b:
 translate zh_hans deb23_car_merge2_745c6498:
 
     # anon a_palm "{i}*Ahem*{/i} I'm sure lots of men would think you look sexy."
-    anon a_palm "{i}*咳咳*{/i} 我相信其他男人一定会觉得你很性感。"
+    anon a_palm "{i}*咳咳*{/i} 我是说，肯定有很多男人觉得你很性感。"
 
 # game/src/plot/deb23.rpy:1244
 translate zh_hans deb23_car_merge2_1cd0e5a8:
@@ -3414,541 +3414,541 @@ translate zh_hans deb23_car_merge3_51cc2e97:
     # debbie a_cover "Shut the door!"
     debbie a_cover "快关门！"
 
-# game/src/plot/deb23.rpy:1363
+# game/src/plot/deb23.rpy:1362
 translate zh_hans deb23_car_merge3_b589753d:
 
     # anon "S-sorry, it's just-"
     anon "对、对不起，只是——"
 
-# game/src/plot/deb23.rpy:1364
+# game/src/plot/deb23.rpy:1363
 translate zh_hans deb23_car_merge3_ff19ef59:
 
     # anon a_point e_wsw of_none "You are one hot mama!"
     anon a_point e_wsw of_none "你可真是个性感辣妈！"
 
-# game/src/plot/deb23.rpy:1365
+# game/src/plot/deb23.rpy:1364
 translate zh_hans deb23_car_merge3_8d3e70a5:
 
     # debbie e_s f_sad "You're being silly... it looks ridiculous."
     debbie e_s f_sad "别胡说了……这看着太荒唐了。"
 
-# game/src/plot/deb23.rpy:1366
+# game/src/plot/deb23.rpy:1365
 translate zh_hans deb23_car_merge3_447d1963:
 
     # anon a_uneasy e_w "Yeah, a bit... but I think you should get it!"
     anon a_uneasy e_w "是有点……不过我觉得你该买下它！"
 
-# game/src/plot/deb23.rpy:1367
+# game/src/plot/deb23.rpy:1366
 translate zh_hans deb23_car_merge3_b4a2a1d0:
 
     # debbie e_r f_bored "Tsk."
     debbie e_r f_bored "啧。"
 
-# game/src/plot/deb23.rpy:1369
+# game/src/plot/deb23.rpy:1368
 translate zh_hans deb23_car_merge3_e056443d:
 
     # debbie e_w f_shy "I might as well just swim naked."
     debbie e_w f_shy "我还不如干脆裸泳。"
 
-# game/src/plot/deb23.rpy:1370
+# game/src/plot/deb23.rpy:1369
 translate zh_hans deb23_car_merge3_9749af1d:
 
     # anon a_wtf f_happy "Hey, now we're talking!"
     anon a_wtf f_happy "嘿，这主意不错！"
 
-# game/src/plot/deb23.rpy:1371
+# game/src/plot/deb23.rpy:1370
 translate zh_hans deb23_car_merge3_44527de5:
 
     # anon a_hips "Skinny dipping is very healthy, you know?"
     anon a_hips "裸泳很有益健康，你知道吧？"
 
-# game/src/plot/deb23.rpy:1372
+# game/src/plot/deb23.rpy:1371
 translate zh_hans deb23_car_merge3_1336ec38:
 
     # debbie "Yeah, right..."
     debbie "是啊，才怪……"
 
-# game/src/plot/deb23.rpy:1374
+# game/src/plot/deb23.rpy:1373
 translate zh_hans deb23_car_merge3_acf5cd44:
 
     # debbie f_curious "... They teach you that in health class or something?"
     debbie f_curious "……这是你们健康课上教的？"
 
-# game/src/plot/deb23.rpy:1375
+# game/src/plot/deb23.rpy:1374
 translate zh_hans deb23_car_merge3_6ea7ea40:
 
     # anon a_finger e_b "No, I learned it on the internet."
     anon a_finger e_b "不是，我从网上学的。"
 
-# game/src/plot/deb23.rpy:1377
+# game/src/plot/deb23.rpy:1376
 translate zh_hans deb23_car_merge3_08617842:
 
     # debbie f_shy "Ahh, geez."
     debbie f_shy "啊，天哪。"
 
-# game/src/plot/deb23.rpy:1379
+# game/src/plot/deb23.rpy:1378
 translate zh_hans deb23_car_merge3_5ed83e2b:
 
     # anon a_side e_w f_shy -m_teeth "Look, I know you aren't buying it but at least gimme this moment to enjoy it."
     anon a_side e_w f_shy -m_teeth "听着，我知道你不信这套说法，不过至少让我好好欣赏一会儿。"
 
-# game/src/plot/deb23.rpy:1380
+# game/src/plot/deb23.rpy:1379
 translate zh_hans deb23_car_merge3_6a6a5f36:
 
     # debbie "{i}*Sigh*{/i} Alright, but just for a second!"
     debbie "{i}*叹气*{/i} 好吧，但只能看一会儿！"
 
-# game/src/plot/deb23.rpy:1381
+# game/src/plot/deb23.rpy:1380
 translate zh_hans deb23_car_merge3_2c5e7926:
 
     # anon f_happy "Of course."
     anon f_happy "当然。"
 
-# game/src/plot/deb23.rpy:1386
+# game/src/plot/deb23.rpy:1385
 translate zh_hans deb23_car_merge3_f4d04535:
 
     # anon d_hard "Mm, you are so hot."
     anon d_hard "嗯……你真性感。"
 
-# game/src/plot/deb23.rpy:1389
+# game/src/plot/deb23.rpy:1388
 translate zh_hans deb23_car_merge3_99982502:
 
     # anon e_w "Could you spin around and let me see the back?"
     anon e_w "能转过去让我看看背面吗？"
 
-# game/src/plot/deb23.rpy:1395
+# game/src/plot/deb23.rpy:1394
 translate zh_hans deb23_car_merge3_74ce5285:
 
     # anon "Dang."
     anon "嚯。"
 
-# game/src/plot/deb23.rpy:1399
+# game/src/plot/deb23.rpy:1398
 translate zh_hans deb23_car_merge3_f5b510e7:
 
     # debbie a_side f_curious o_left p_stand -m_lip "Satisfied?"
     debbie a_side f_curious o_left p_stand -m_lip "看够了？"
 
-# game/src/plot/deb23.rpy:1400
+# game/src/plot/deb23.rpy:1399
 translate zh_hans deb23_car_merge3_eb8888d7:
 
     # anon e_w f_happy "This has just been the best day!"
     anon e_w f_happy "今天简直是我最棒的一天！"
 
-# game/src/plot/deb23.rpy:1401
+# game/src/plot/deb23.rpy:1400
 translate zh_hans deb23_car_merge3_5939d7a9:
 
     # anon "Like in the all time history of good days, this ranks top three... easy."
     anon "要给所有好日子排个名，今天轻轻松松进前三。"
 
-# game/src/plot/deb23.rpy:1402
+# game/src/plot/deb23.rpy:1401
 translate zh_hans deb23_car_merge3_4c69d23a:
 
     # debbie f_happy of_none "Heh."
     debbie f_happy of_none "呵。"
 
-# game/src/plot/deb23.rpy:1403
+# game/src/plot/deb23.rpy:1402
 translate zh_hans deb23_car_merge3_d2d6f879:
 
     # debbie f_shy "You're such a goofball."
     debbie f_shy "你真是个傻小子。"
 
-# game/src/plot/deb23.rpy:1404
+# game/src/plot/deb23.rpy:1403
 translate zh_hans deb23_car_merge3_2042aee9:
 
     # kassy "Umm, guys?"
     kassy "呃……两位？"
 
-# game/src/plot/deb23.rpy:1406
+# game/src/plot/deb23.rpy:1405
 translate zh_hans deb23_car_merge3_fc59b8ab:
 
     # anon f_surprised @ -m_talk "( !!! )"
     anon f_surprised @ -m_talk "（！！！）"
 
-# game/src/plot/deb23.rpy:1408
+# game/src/plot/deb23.rpy:1407
 translate zh_hans deb23_car_merge3_2b2815e1:
 
     # debbie "Oh, shoot!"
     debbie "啊，糟了！"
 
-# game/src/plot/deb23.rpy:1409
+# game/src/plot/deb23.rpy:1408
 translate zh_hans deb23_car_merge3_e7596126:
 
     # kassy "It's against our rules for two people to be inside the dressing room."
     kassy "店里规定，不能两个人一起待在试衣间。"
 
-# game/src/plot/deb23.rpy:1410
+# game/src/plot/deb23.rpy:1409
 translate zh_hans deb23_car_merge3_1489b985:
 
     # anon f_worried "Ehh, I was just helping her with the... umm-"
     anon f_worried "呃，我只是在帮她弄……那个，呃——"
 
-# game/src/plot/deb23.rpy:1411
+# game/src/plot/deb23.rpy:1410
 translate zh_hans deb23_car_merge3_d7423795:
 
     # debbie "Clasp!"
     debbie "搭扣！"
 
-# game/src/plot/deb23.rpy:1412
+# game/src/plot/deb23.rpy:1411
 translate zh_hans deb23_car_merge3_25bcb356:
 
     # anon e_e f_confused "Clasp?"
     anon e_e f_confused "搭扣？"
 
-# game/src/plot/deb23.rpy:1417
+# game/src/plot/deb23.rpy:1416
 translate zh_hans deb23_car_merge3_214f9953:
 
     # debbie "Yeah, I got the clasp stuck and needed some assistance."
     debbie "对，搭扣卡住了，得有人帮我一下。"
 
-# game/src/plot/deb23.rpy:1418
+# game/src/plot/deb23.rpy:1417
 translate zh_hans deb23_car_merge3_456d3b3e:
 
     # anon f_shy "Right, yeah... the clasp."
     anon f_shy "对、对……搭扣。"
 
-# game/src/plot/deb23.rpy:1420
+# game/src/plot/deb23.rpy:1419
 translate zh_hans deb23_car_merge3_319977c5:
 
     # kassy "I see."
     kassy "这样啊。"
 
-# game/src/plot/deb23.rpy:1421
+# game/src/plot/deb23.rpy:1420
 translate zh_hans deb23_car_merge3_ad35e926:
 
     # kassy "Well, uhh... once that's all sorted, could your tenant step out here please?"
     kassy "那……等搭扣弄好了，能请你的房客出来吗？"
 
-# game/src/plot/deb23.rpy:1423
+# game/src/plot/deb23.rpy:1422
 translate zh_hans deb23_car_merge3_9645bdfd:
 
     # anon f_worried "Of course!"
     anon f_worried "当然！"
 
-# game/src/plot/deb23.rpy:1424
+# game/src/plot/deb23.rpy:1423
 translate zh_hans deb23_car_merge3_7d7d0b4f:
 
     # anon "I'll be... right out."
     anon "我这就……出去。"
 
-# game/src/plot/deb23.rpy:1436
+# game/src/plot/deb23.rpy:1435
 translate zh_hans deb23_car_merge3_49cf2b09:
 
     # kassy "Sorry, it's just... rules, you know?"
     kassy "抱歉，只是……店里的规定，你懂吧？"
 
-# game/src/plot/deb23.rpy:1438
+# game/src/plot/deb23.rpy:1437
 translate zh_hans deb23_car_merge3_e62042f7:
 
     # anon "Y-yeah, totally."
     anon "懂、懂，当然。"
 
-# game/src/plot/deb23.rpy:1440
+# game/src/plot/deb23.rpy:1439
 translate zh_hans deb23_car_merge3_afb3611a:
 
     # anon "I understand."
     anon "我理解。"
 
-# game/src/plot/deb23.rpy:1451
+# game/src/plot/deb23.rpy:1450
 translate zh_hans deb23_car_merge3_996a4102:
 
     # kassy f_curious @ a_point "Did she make a decision?"
     kassy f_curious @ a_point "她选好了吗？"
 
-# game/src/plot/deb23.rpy:1453
+# game/src/plot/deb23.rpy:1452
 translate zh_hans deb23_car_merge3_c530e6ee:
 
     # anon a_uneasy f_shy "Uhh, you know... We didn't really have time to discuss-"
     anon a_uneasy f_shy "呃，这个……我们刚才实在没时间商量——"
 
-# game/src/plot/deb23.rpy:1454
+# game/src/plot/deb23.rpy:1453
 translate zh_hans deb23_car_merge3_7b9a6e87:
 
     # debbie a_bra_off_01 c_casual_bra o_left @ e_w "The blue one!"
     debbie a_bra_off_01 c_casual_bra o_left @ e_w "蓝色那件！"
 
-# game/src/plot/deb23.rpy:1456
+# game/src/plot/deb23.rpy:1455
 translate zh_hans deb23_car_merge3_21471458:
 
     # kassy "Oh, I-"
     kassy "哦，我——"
 
-# game/src/plot/deb23.rpy:1460
+# game/src/plot/deb23.rpy:1459
 translate zh_hans deb23_car_merge3_a9cf68fe:
 
     # kassy "I'm sure you'll be really happy with it."
     kassy "你一定会很喜欢的。"
 
-# game/src/plot/deb23.rpy:1471
+# game/src/plot/deb23.rpy:1470
 translate zh_hans deb23_car_merge3_6f0ed874:
 
     # debbie "Y-yeah, I think so too."
     debbie "嗯、嗯，我也这么觉得。"
 
-# game/src/plot/deb23.rpy:1478
+# game/src/plot/deb23.rpy:1477
 translate zh_hans deb23_car_merge3_f8e334d1:
 
     # kassy a_swimsuits e_w "Why don't you two head on to the cash register and I'll ring you up."
     kassy a_swimsuits e_w "你们先去收银台吧，我来给你们结账。"
 
-# game/src/plot/deb23.rpy:1479
+# game/src/plot/deb23.rpy:1478
 translate zh_hans deb23_car_merge3_0ae0ef6a:
 
     # anon f_calm "Cool."
     anon f_calm "好。"
 
-# game/src/plot/deb23.rpy:1485
+# game/src/plot/deb23.rpy:1484
 translate zh_hans deb23_car_merge3_1f9b685e:
 
     # kassy a_swimsuits_check e_s f_curious @ -m_talk "Hmm."
     kassy a_swimsuits_check e_s f_curious @ -m_talk "嗯……"
 
-# game/src/plot/deb23.rpy:1486
+# game/src/plot/deb23.rpy:1485
 translate zh_hans deb23_car_merge3_3d11becd:
 
     # kassy "I don't see any clasps."
     kassy "我怎么没看见搭扣？"
 
-# game/src/plot/deb23.rpy:1496
+# game/src/plot/deb23.rpy:1495
 translate zh_hans deb23_car_merge3_244739f4:
 
     # mono ""
     mono ""
 
-# game/src/plot/deb23.rpy:1503
+# game/src/plot/deb23.rpy:1502
 translate zh_hans deb23_car_merge3_c26598bd:
 
     # debbie "Phew, that was a busy day!"
     debbie "呼，今天可真够忙的！"
 
-# game/src/plot/deb23.rpy:1504
+# game/src/plot/deb23.rpy:1503
 translate zh_hans deb23_car_merge3_5586fe73:
 
     # anon "Yeah, I'd say so."
     anon "可不是嘛。"
 
-# game/src/plot/deb23.rpy:1505
+# game/src/plot/deb23.rpy:1504
 translate zh_hans deb23_car_merge3_e9490440:
 
     # debbie "Thanks again for helping me."
     debbie "今天又麻烦你帮我了。"
 
-# game/src/plot/deb23.rpy:1506
+# game/src/plot/deb23.rpy:1505
 translate zh_hans deb23_car_merge3_addf0db6:
 
     # anon "Of course."
     anon "应该的。"
 
-# game/src/plot/deb23.rpy:1507
+# game/src/plot/deb23.rpy:1506
 translate zh_hans deb23_car_merge3_1ce8cf79:
 
     # anon f_shy "Thank you for the... uhh..."
     anon f_shy "也谢谢你刚才……呃……"
 
-# game/src/plot/deb23.rpy:1509
+# game/src/plot/deb23.rpy:1508
 translate zh_hans deb23_car_merge3_d87bbe4e:
 
     # anon "... Y-you know."
     anon "……你懂的。"
 
-# game/src/plot/deb23.rpy:1510
+# game/src/plot/deb23.rpy:1509
 translate zh_hans deb23_car_merge3_e7a34587:
 
     # debbie "Heh, you're welcome."
     debbie "呵，不客气。"
 
-# game/src/plot/deb23.rpy:1512
+# game/src/plot/deb23.rpy:1511
 translate zh_hans deb23_car_merge3_d9707bdf:
 
     # debbie f_calm of_none "{i}*Ahem*{/i} I'd best get started on dinner."
     debbie f_calm of_none "{i}*咳咳*{/i} 我该开始准备晚饭了。"
 
-# game/src/plot/deb23.rpy:1513
+# game/src/plot/deb23.rpy:1512
 translate zh_hans deb23_car_merge3_fbdb15cd:
 
     # anon f_calm "Yeah, okay."
     anon f_calm "嗯，好。"
 
-# game/src/plot/deb23.rpy:1519
+# game/src/plot/deb23.rpy:1518
 translate zh_hans deb23_car_merge3_846110a5:
 
     # anon "Love you."
     anon "爱你。"
 
-# game/src/plot/deb23.rpy:1521
+# game/src/plot/deb23.rpy:1520
 translate zh_hans deb23_car_merge3_99a4baff:
 
     # debbie "I love you too, sweetie."
     debbie "我也爱你，亲爱的。"
 
-# game/src/plot/deb23.rpy:1527
+# game/src/plot/deb23.rpy:1526
 translate zh_hans deb23_car_merge3_f779648e:
 
     # anon "Man."
     anon "天哪。"
 
-# game/src/plot/deb23.rpy:1528
+# game/src/plot/deb23.rpy:1527
 translate zh_hans deb23_car_merge3_f093d1a7:
 
     # anon "Good day."
     anon "今天真不错。"
 
-# game/src/plot/deb23.rpy:1531
+# game/src/plot/deb23.rpy:1530
 translate zh_hans deb23_car_merge3_e3a6ad8a:
 
     # anon e_onne "Really good day."
     anon e_onne "简直好得不得了。"
 
-# game/src/plot/deb23.rpy:1540
+# game/src/plot/deb23.rpy:1539
 translate zh_hans deb23_car_alt1_4c1265be:
 
     # anon "I dunno, it seems a bit too... Ehh-"
     anon "我不知道，感觉有点太……呃——"
 
-# game/src/plot/deb23.rpy:1542
+# game/src/plot/deb23.rpy:1541
 translate zh_hans deb23_car_alt1_ccbb8422:
 
     # anon "Conservative."
     anon "保守了。"
 
-# game/src/plot/deb23.rpy:1543
+# game/src/plot/deb23.rpy:1542
 translate zh_hans deb23_car_alt1_6a177f1c:
 
     # kassy "I told you."
     kassy "我就说吧。"
 
-# game/src/plot/deb23.rpy:1550
+# game/src/plot/deb23.rpy:1549
 translate zh_hans deb23_car_alt1_7fd304b2:
 
     # debbie "Really?"
     debbie "真的？"
 
-# game/src/plot/deb23.rpy:1553
+# game/src/plot/deb23.rpy:1552
 translate zh_hans deb23_car_alt1_2068c8b2:
 
     # debbie e_s f_shy "I thought it looked kinda nice."
     debbie e_s f_shy "我觉得还挺好看的。"
 
-# game/src/plot/deb23.rpy:1557
+# game/src/plot/deb23.rpy:1556
 translate zh_hans deb23_car_alt1_005b36fb:
 
     # kassy "It doesn't look bad."
     kassy "倒也不难看。"
 
-# game/src/plot/deb23.rpy:1561
+# game/src/plot/deb23.rpy:1560
 translate zh_hans deb23_car_alt1_c44317ae:
 
     # kassy a_show f_calm "It's just, those frills distract from your natural curves."
     kassy a_show f_calm "只是那些花边会遮住你天生的曲线。"
 
-# game/src/plot/deb23.rpy:1566
+# game/src/plot/deb23.rpy:1565
 translate zh_hans deb23_car_alt2_5a4088ea:
 
     # anon a_shy_neck e_sse f_shy of_blush "I haven't... ehh-"
     anon a_shy_neck e_sse f_shy of_blush "我在那方面……呃——"
 
-# game/src/plot/deb23.rpy:1567
+# game/src/plot/deb23.rpy:1566
 translate zh_hans deb23_car_alt2_de1f9625:
 
     # anon "Had much luck in that department."
     anon "一直没什么进展。"
 
-# game/src/plot/deb23.rpy:1568
+# game/src/plot/deb23.rpy:1567
 translate zh_hans deb23_car_alt2_8b5b6b2a:
 
     # kassy f_horny "Oh, really?"
     kassy f_horny "哦，是吗？"
 
-# game/src/plot/deb23.rpy:1570
+# game/src/plot/deb23.rpy:1569
 translate zh_hans deb23_car_alt2_186de7e2:
 
     # kassy "Interesting."
     kassy "有意思。"
 
-# game/src/plot/deb23.rpy:1571
+# game/src/plot/deb23.rpy:1570
 translate zh_hans deb23_car_alt2_2d501503:
 
     # anon a_side of_none @ -m_talk "..."
     anon a_side of_none @ -m_talk "……"
 
-# game/src/plot/deb23.rpy:1573
+# game/src/plot/deb23.rpy:1572
 translate zh_hans deb23_car_alt2_5dd0aec0:
 
     # kassy a_point "Well, maybe your luck is about to change."
     kassy a_point "说不定你的运气马上就要变了。"
 
-# game/src/plot/deb23.rpy:1574
+# game/src/plot/deb23.rpy:1573
 translate zh_hans deb23_car_alt2_2900a289:
 
     # anon e_w f_shy_surprised "{i}*Gulp*{/i} Y-you think?"
     anon e_w f_shy_surprised "{i}*咽口水*{/i} 你、你觉得？"
 
-# game/src/plot/deb23.rpy:1576
+# game/src/plot/deb23.rpy:1575
 translate zh_hans deb23_car_alt2_abf2356c:
 
     # kassy a_clasp_flirt "I have a sneaking suspicion."
     kassy a_clasp_flirt "我有这种预感。"
 
-# game/src/plot/deb23.rpy:1577
+# game/src/plot/deb23.rpy:1576
 translate zh_hans deb23_car_alt2_c68ad9f4:
 
     # anon a_shy_neck e_e @ -m_talk "..."
     anon a_shy_neck e_e @ -m_talk "……"
 
-# game/src/plot/deb23.rpy:1584
+# game/src/plot/deb23.rpy:1583
 translate zh_hans deb23_car_alt3_d400c362:
 
     # anon e_w "You wear it well."
     anon e_w "很适合你。"
 
-# game/src/plot/deb23.rpy:1585
+# game/src/plot/deb23.rpy:1584
 translate zh_hans deb23_car_alt3_046010c7:
 
     # anon a_hips "I wouldn't change a single thing about you."
     anon a_hips "你身上一点都不用改。"
 
-# game/src/plot/deb23.rpy:1587
+# game/src/plot/deb23.rpy:1586
 translate zh_hans deb23_car_alt3_80511b45:
 
     # kassy "Aww!"
     kassy "哎呀！"
 
-# game/src/plot/deb23.rpy:1589
+# game/src/plot/deb23.rpy:1588
 translate zh_hans deb23_car_alt3_5a678f32:
 
     # kassy f_horny "Your tenant is the sweetest thing... can I keep him?"
     kassy f_horny "你的房客真是太贴心了……能送给我吗？"
 
-# game/src/plot/deb23.rpy:1591
+# game/src/plot/deb23.rpy:1590
 translate zh_hans deb23_car_alt3_196ae13e:
 
     # debbie "Y-yeah, he is... isn't he?"
     debbie "是、是啊……他确实很贴心，对吧？"
 
-# game/src/plot/deb23.rpy:1599
+# game/src/plot/deb23.rpy:1598
 translate zh_hans deb23_car_debbie_858b4e68:
 
     # debbie e_w "Head out to the car, sweetie."
     debbie e_w "去车里等我吧，亲爱的。"
 
-# game/src/plot/deb23.rpy:1600
+# game/src/plot/deb23.rpy:1599
 translate zh_hans deb23_car_debbie_d91c5413:
 
     # debbie "I'll be along in a moment."
     debbie "我一会儿就过去。"
 
-# game/src/plot/deb23.rpy:1601
+# game/src/plot/deb23.rpy:1600
 translate zh_hans deb23_car_debbie_810198fd:
 
     # anon "Okay, [saga.cast.debbie]."
     anon "好的，[saga.cast.debbie]。"
 
-# game/src/plot/deb23.rpy:1611
+# game/src/plot/deb23.rpy:1610
 translate zh_hans deb23_car_rails_6d8fc20d:
 
     # anon @ -m_talk "( Finally a break-through! )"
     anon @ -m_talk "（终于有突破了！）"
 
-# game/src/plot/deb23.rpy:1612
+# game/src/plot/deb23.rpy:1611
 translate zh_hans deb23_car_rails_193d9ad8:
 
     # anon @ -m_talk "( Can't afford to miss this chance, I should head to the car. )"
@@ -3974,7 +3974,7 @@ translate zh_hans strings:
     old "Thick and delicious."
     new "丰满又诱人"
 
-    # game/src/plot/deb23.rpy:1031
+    # game/src/plot/deb23.rpy:1032
     old "Conservative."
     new "保守"
 

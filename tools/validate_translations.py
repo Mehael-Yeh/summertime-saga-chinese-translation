@@ -270,6 +270,10 @@ def validate_file(root: Path, path: Path, ref: str, compare: bool) -> list[str]:
         if pair.source and not pair.target:
             issues.append(f'{path}:{pair.target_line}: empty translation for non-empty source')
         missing_names = names_in(pair.source) - names_in(pair.target)
+        # In this shopkeeper's idiom, Jane is not the named character.
+        if (path.relative_to(root).as_posix() == 'tl/zh_hans/src/plot/kas02.rpy'
+                and pair.source == "It's not like I clock every Tom, Dick, and Jane who wanders in here."):
+            missing_names.discard('Jane')
         # Some quest-hint strings use literal ``Anon`` as a stand-in for the
         # player. In Chinese UI text, second person keeps custom player names
         # from being replaced by the unexplained literal word "Anon".

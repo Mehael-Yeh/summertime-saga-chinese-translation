@@ -6,7 +6,7 @@ translate zh_hans mel04_intro_cc88c54e:
 # game/src/plot/mel04.rpy:5
 translate zh_hans mel04_intro_efaf8356:
     # anon @ -m_talk "( It sounded like she had a plan, I should get over there! )"
-    anon @ -m_talk "（听起来她有计划了，我得赶紧过去！）"
+    anon @ -m_talk "（听起来她有主意了，我得赶紧过去！）"
 
 # game/src/plot/mel04.rpy:14
 translate zh_hans mel04_intro_block_64d479cf:
@@ -191,7 +191,7 @@ translate zh_hans mel04_eve_3a42cc3e:
 # game/src/plot/mel04.rpy:72
 translate zh_hans mel04_eve_7ee7c3d9:
     # anon f_shy "You're gonna help us clean the entire thing, right?"
-    anon f_shy "你会帮我们全部打扫干净，对吧？"
+    anon f_shy "你们会帮我们把整个礼堂都打扫干净，对吧？"
 
 # game/src/plot/mel04.rpy:74
 translate zh_hans mel04_eve_35561d3a:
@@ -206,7 +206,7 @@ translate zh_hans mel04_eve_eb780b0f:
 # game/src/plot/mel04.rpy:76
 translate zh_hans mel04_eve_9bfcb90d:
     # anon "I'm just saying, the whole thing gets cleaned or you guys get nothing."
-    anon "我只是说，全套东西都得弄干净，不然你们什么也拿不到。"
+    anon "我丑话说在前头，礼堂得全打扫干净，不然一罐啤酒都没有。"
 
 # game/src/plot/mel04.rpy:77
 translate zh_hans mel04_eve_59f278cd:
@@ -472,12 +472,12 @@ translate zh_hans mel04_office4a_a7b8b8c0:
 # game/src/plot/mel04.rpy:262
 translate zh_hans mel04_office4a_b210e028:
     # melody "I'm not really in the mood for games, [saga.cast.anon]..."
-    melody "我现在没心情玩游戏，[saga.cast.anon]……"
+    melody "我现在没心情闹着玩，[saga.cast.anon]……"
 
 # game/src/plot/mel04.rpy:265
 translate zh_hans mel04_office4a_de5d1220:
     # anon "No games. Seriously, I have something that's gonna cheer you up!"
-    anon "不是游戏。真的，我有东西能让你振作起来！"
+    anon "没逗你。真的，有样东西你看了一定会高兴！"
 
 # game/src/plot/mel04.rpy:268
 translate zh_hans mel04_office4a_85cb5f9d:
@@ -617,7 +617,7 @@ translate zh_hans mel04_gym2_3697bac9:
 # game/src/plot/mel04.rpy:372
 translate zh_hans mel04_gym2_fcb40163:
     # melody "The students got together and cleaned it because they're excited for the talent show!"
-    melody "学生们聚在一起打扫干净了，因为他们对才艺表演感到非常兴奋！"
+    melody "学生们都盼着才艺表演呢，就一起把这儿打扫干净了！"
 
 # game/src/plot/mel04.rpy:374
 translate zh_hans mel04_gym2_df1e6a86:
@@ -707,7 +707,7 @@ translate zh_hans mel04_office4b_c93f8f7b:
 # game/src/plot/mel04.rpy:435
 translate zh_hans mel04_office4b_86bc0c8c:
     # melody "Oh! Yeah, I dunno. They're somewhere around here."
-    melody "哦！是啊，我不知道。它们就在这附近的什么地方。"
+    melody "哦，衣服啊！我也说不准，应该就搁在哪儿呢。"
 
 # game/src/plot/mel04.rpy:439
 translate zh_hans mel04_office4b_d91a992e:
@@ -752,7 +752,7 @@ translate zh_hans mel04_office4b_1574169a:
 # game/src/plot/mel04.rpy:469
 translate zh_hans mel04_office4b_8ec77c34:
     # eve "No shit! You think you can teach me to do that?"
-    eve "不是吧！你觉得你能教我吗？"
+    eve "可不是嘛！你能教教我吗？"
 
 # game/src/plot/mel04.rpy:470
 translate zh_hans mel04_office4b_d3693314:
@@ -875,9 +875,10 @@ translate zh_hans mel04_office4b_4b773ca5:
     melody "说到这个……"
 
 # game/src/plot/mel04.rpy:565
-translate zh_hans mel04_office4b_cd857a90:
-    # melody "... I so glad the talent show can go ahead on [saga.time.dow + 2] as planned!"
-    melody "……我真高兴才艺表演能在[saga.time.dow + 2]如期举行！"
+translate zh_hans mel04_office4b_f85de1f4:
+
+    # melody "... I'm so glad the talent show can go ahead on [saga.time.dow + 2] as planned!"
+    melody "……真高兴才艺表演能按计划在[saga.time.dow + 2]举行！"
 
 # game/src/plot/mel04.rpy:566
 translate zh_hans mel04_office4b_16ba9190:

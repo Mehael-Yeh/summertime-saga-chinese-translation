@@ -687,11 +687,10 @@ translate zh_hans deb26_diane_0c5ea35d:
     diane a_embarrassed f_surprised "那太好了！"
 
 # game/src/plot/deb26.rpy:151
-translate zh_hans deb26_diane_d7c4e02e:
+translate zh_hans deb26_diane_67b81fbc:
 
-
-    # diane "[saga.cast.debbie] never gets to dress herself up nice anymore and she'll be impress that you remembered."
-    diane "[saga.cast.debbie]已经很久没机会好好打扮了。你还记得这条裙子，她肯定会很感动。"
+    # diane "[saga.cast.debbie] never gets to dress up nice anymore and she'll be impressed that you remembered."
+    diane "[saga.cast.debbie]现在难得有机会好好打扮。你还记得她喜欢哪条裙子，她肯定会觉得你很用心。"
 
 # game/src/plot/deb26.rpy:152
 translate zh_hans deb26_diane_7533c0fc:
@@ -2010,7 +2009,7 @@ translate zh_hans deb26_delay_skip_fea6722b:
 
 
     # anon @ -m_talk "( Eh, I'm sure [saga.cast.debbie] will want to get herself ready here sometime in the next few hours, before our date. )"
-    anon @ -m_talk "（[saga.cast.debbie]约会前肯定要花几个小时好好打扮。）"
+    anon @ -m_talk "（离约会还有几个小时，[saga.cast.debbie]一会儿肯定要来这儿打扮。）"
 
 # game/src/plot/deb26.rpy:702
 translate zh_hans deb26_delay_skip_11fd5ca7:
@@ -2937,7 +2936,7 @@ translate zh_hans deb26_shop_d9b4671e:
 
 
     # titomi "Ehh, sir... it's really more of a platter... You know, for people to share."
-    titomi "呃，先生……这其实更像是一大盘……你知道，供大家分享的。"
+    titomi "呃，先生……这道菜其实是个大拼盘……可以几个人分着吃。"
 
 # game/src/plot/deb26.rpy:1129
 translate zh_hans deb26_shop_88a203c3:
@@ -3280,7 +3279,7 @@ translate zh_hans deb26_shop_e0f5fa1a:
 
 
     # debbie f_confused "Don't you want a nice young girl closer to your own age, sweetie?"
-    debbie f_confused "亲爱的，你不想找个更年轻的好女孩吗？"
+    debbie f_confused "亲爱的，你不想找个跟你年纪相仿的好姑娘吗？"
 
 # game/src/plot/deb26.rpy:1293
 translate zh_hans deb26_shop_d656e3b1:
@@ -3819,7 +3818,7 @@ translate zh_hans deb26_shop_merge1_ca194127:
 translate zh_hans deb26_shop_merge1_61a94ba5:
 
     # debbie "This place isn't exactly quiet, she looks run off her feet!"
-    debbie "这地方可算不上安静，她看起来忙得脚不沾地！"
+    debbie "店里这么忙，你看她都快跑断腿了！"
 
 # game/src/plot/deb26.rpy:1550
 translate zh_hans deb26_shop_merge1_4592643e:
@@ -5531,7 +5530,7 @@ translate zh_hans deb26_kitchen_b78db7ff:
 
 
     # jenny "It doesn't have to be his favorite {i}every{/i} time!"
-    jenny "又不能{i}每次{/i}都做他最喜欢的！"
+    jenny "也不用{i}每次{/i}都做他最爱吃的吧！"
 
 # game/src/plot/deb26.rpy:2292
 translate zh_hans deb26_kitchen_1729f61a:
@@ -5734,11 +5733,11 @@ translate zh_hans strings:
     new "买连衣裙[[{usd=$[saga.prop.costume_lbd.cost:,]}]"
 
     # game/src/plot/deb26.rpy:225
-    # game/src/plot/deb26.rpy:1088
+    # game/src/plot/deb26.rpy:1093
     old "Order for both of you."
-    new "帮你们两个都点一份"
+    new "替两个人点菜"
 
-    # game/src/plot/deb26.rpy:1174
+    # game/src/plot/deb26.rpy:1179
     old "Let [saga.cast.debbie] decide."
     new "让[saga.cast.debbie]决定"
 

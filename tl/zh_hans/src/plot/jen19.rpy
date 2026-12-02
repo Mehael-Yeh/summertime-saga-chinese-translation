@@ -25,10 +25,10 @@ translate zh_hans jen19_intro_jenny_8f894849:
     anon "[saga.cast.jenny]？"
 
 # game/src/plot/jen19.rpy:37
-translate zh_hans jen19_intro_jenny_795445be:
+translate zh_hans jen19_intro_jenny_c30aebf0:
 
-    # jenny "Nu uh!"
-    jenny "不行！"
+    # jenny "Nuh-uh!"
+    jenny "想都别想！"
 
 # game/src/plot/jen19.rpy:38
 translate zh_hans jen19_intro_jenny_b82c2e64:

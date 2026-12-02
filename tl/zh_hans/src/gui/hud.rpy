@@ -10,4 +10,3 @@ translate zh_hans strings:
     old "Pause Menu"
     new "暂停菜单"
     # game/src/gui/hud.rpy:18
-    # game/src/gui/hud.rpy:18

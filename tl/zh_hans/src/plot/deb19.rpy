@@ -184,7 +184,7 @@ translate zh_hans deb19_kitchen_1ce42057:
 translate zh_hans deb19_kitchen_e220a0fa:
 
     # debbie "Dealing with the fallout, and all his assets..."
-    debbie "要收拾他留下的烂摊子，处理那些资产……"
+    debbie "要料理他的身后事，还要处理他留下的财产……"
 
 # game/src/plot/deb19.rpy:72
 translate zh_hans deb19_kitchen_40425a24:
@@ -1264,7 +1264,7 @@ translate zh_hans deb19_kitchen_bail2_d2e3ecae:
 translate zh_hans deb19_kitchen_bail2_0945b16b:
 
     # anon "Should we clean up, or?"
-    anon "要不要清理一下？"
+    anon "要不要收拾一下，还是……？"
 
 # game/src/plot/deb19.rpy:568
 translate zh_hans deb19_kitchen_bail2_4eabdd41:
@@ -1857,6 +1857,6 @@ translate zh_hans strings:
     old "Sex."
     new "做爱"
 
-    # game/src/plot/deb19.rpy:206
+    # game/src/plot/deb19.rpy:207
     old "Keep going."
     new "继续"

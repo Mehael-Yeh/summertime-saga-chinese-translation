@@ -12,14 +12,14 @@ translate zh_hans tina_lounge_dark_6a8b469a:
 
 
     # anon @ -m_talk "( It's kinda late, I probably shouldn't disturb them. )"
-    anon @ -m_talk "（有点晚了，我大概不该打扰他们。）"
+    anon @ -m_talk "（有点晚了，还是别打扰她们了。）"
 
 # game/src/plot/tina_lounge.rpy:15
 translate zh_hans tina_lounge_dark_99833d50:
 
 
     # anon f_shy @ -m_talk "( [saga.cast.tina] strikes me as a woman that enjoys her beauty sleep. )"
-    anon f_shy @ -m_talk "（[saga.cast.tina]看起来是个喜欢睡美容觉的女人。）"
+    anon f_shy @ -m_talk "（[saga.cast.tina]看着就挺在意美容觉的。）"
 
 # game/src/plot/tina_lounge.rpy:25
 translate zh_hans tina_lounge_self_bca3ac64:
@@ -40,7 +40,7 @@ translate zh_hans tina_lounge_self_c3b7be60:
 
 
     # anon f_confused @ -m_talk "( Huh, I guess they're not home. )"
-    anon f_confused @ -m_talk "（嗯，看来他们不在家。）"
+    anon f_confused @ -m_talk "（嗯，看来她们不在家。）"
 
 # game/src/plot/tina_lounge.rpy:38
 translate zh_hans tina_lounge_skip_292571bc:
@@ -206,14 +206,13 @@ translate zh_hans strings:
 
 
     # game/src/plot/tina_lounge.rpy:72
-    # game/src/plot/tina_lounge.rpy:75
     old "I'm here to see Becca."
     new "我来找Becca"
 
-    # game/src/plot/tina_lounge.rpy:78
+    # game/src/plot/tina_lounge.rpy:75
     old "Wrong door."
     new "走错门了"
 
-    # game/src/plot/tina_lounge.rpy:72
+    # game/src/plot/tina_lounge.rpy:69
     old "I wanted to see you."
     new "我想见你"

@@ -712,7 +712,7 @@ translate zh_hans deb_visit_merge_dd34ae61:
 translate zh_hans deb_visit_merge_1f2b08a1:
 
     # debbie "Ng uuv yuu..."
-    debbie "唔呜呜……"
+    debbie "唔……也爱你……"
 
 # game/src/plot/deb_visit.rpy:296
 translate zh_hans deb_visit_merge_11fd3931:
@@ -1234,7 +1234,7 @@ translate zh_hans deb_visit_baby_17c3b9d4:
 translate zh_hans deb_visit_baby_e973827f:
 
     # debbie "... Like what..."
-    debbie "……喜欢我这样哪一点……"
+    debbie "……我什么样……"
 
 # game/src/plot/deb_visit.rpy:503
 translate zh_hans deb_visit_baby_6121d888:
@@ -1770,7 +1770,6 @@ translate zh_hans strings:
     old "Okay, sure!"
     new "好的，没问题！"
 
-    # game/src/plot/deb_visit.rpy:145
     # game/src/plot/deb_visit.rpy:145
     old "Not tonight, [saga.cast.debbie]."
     new "今晚不行，[saga.cast.debbie]"

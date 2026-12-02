@@ -54,9 +54,10 @@ translate zh_hans oli_stall_49ca1ea3:
     anon a_uneasy f_shy_curious "你、你没生气？"
 
 # game/src/plot/oli_stall.rpy:24
-translate zh_hans oli_stall_eda8d5f1:
-    # olivia e_sw "Nuh uh."
-    olivia e_sw "才没有。"
+translate zh_hans oli_stall_ca1634fc:
+
+    # olivia e_sw "Nuh-uh."
+    olivia e_sw "没生气。"
 
 # game/src/plot/oli_stall.rpy:26
 translate zh_hans oli_stall_fb0600dd:
@@ -206,7 +207,7 @@ translate zh_hans oli_stall_f350ed5b:
 # game/src/plot/oli_stall.rpy:75
 translate zh_hans oli_stall_684ee9b4:
     # olivia a_touch_anon_neck_01 c_pants oa_arm p_stand_sexy z_b_f_a "But now that begs the question..."
-    olivia a_touch_anon_neck_01 c_pants oa_arm p_stand_sexy z_b_f_a "不过，这就引出了一个问题……"
+    olivia a_touch_anon_neck_01 c_pants oa_arm p_stand_sexy z_b_f_a "不过，我倒想问问……"
 
 # game/src/plot/oli_stall.rpy:76
 translate zh_hans oli_stall_eaacdf48:
@@ -351,7 +352,7 @@ translate zh_hans oli_stall_cc2a4330:
 # game/src/plot/oli_stall.rpy:134
 translate zh_hans oli_stall_2adf7649:
     # anon a_side e_sw "( I didn't even get her name!! )"
-    anon a_side e_sw "（我甚至都没问她叫什么！！）"
+    anon a_side e_sw "（我连她叫什么都不知道！！）"
 
 # game/src/plot/oli_stall.rpy:137
 translate zh_hans oli_stall_b0f6613f:

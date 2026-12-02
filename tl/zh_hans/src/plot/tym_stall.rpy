@@ -18,17 +18,17 @@ translate zh_hans tym_stall_73ea809b:
     # tyme f_shy m_talk "You saw nothing, bro."
     tyme f_shy m_talk "你什么都没看见，哥们儿。"
 
-# game/src/plot/tym_stall.rpy:21
+# game/src/plot/tym_stall.rpy:23
 translate zh_hans tym_stall_1a2f4217:
     # anon a_wave f_confused "B-bye then."
     anon a_wave f_confused "那、那就再见了。"
 
-# game/src/plot/tym_stall.rpy:23
+# game/src/plot/tym_stall.rpy:25
 translate zh_hans tym_stall_7775f766:
     # anon a_think e_w @ -m_talk "( I wonder what he was working up the courage to write. )"
-    anon a_think e_w @ -m_talk "（不知道他刚才鼓足勇气想写什么。）"
+    anon a_think e_w @ -m_talk "（他刚才是想写什么，还得先给自己壮胆？）"
 
-# game/src/plot/tym_stall.rpy:25
+# game/src/plot/tym_stall.rpy:27
 translate zh_hans tym_stall_a6b2740e:
     # anon a_wtf f_shy @ -m_talk "( Eh, must not have been that important. )"
     anon a_wtf f_shy @ -m_talk "（算了，估计也不是什么要紧事。）"

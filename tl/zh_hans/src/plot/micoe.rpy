@@ -31,6 +31,6 @@ translate zh_hans strings:
     new "孩子怎么样？"
     # game/src/plot/micoe.rpy:8
 
-    # game/src/plot/micoe.rpy:7
+    # game/src/plot/micoe.rpy:8
     old "Thanks."
     new "谢谢"

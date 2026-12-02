@@ -184,7 +184,7 @@ translate zh_hans deb_laundry_reuse_7d98dede:
 translate zh_hans deb_laundry_reuse_daa785e1:
 
     # anon "I might have another load for you."
-    anon "我这儿可能还有一大批要交给你处理。"
+    anon "说不定我这儿还有一桶呢。"
 
 # game/src/plot/deb_laundry.rpy:87
 translate zh_hans deb_laundry_reuse_bcccd044:
@@ -370,7 +370,7 @@ translate zh_hans deb_laundry_reuse_1cee7a41_1:
 translate zh_hans deb_laundry_reuse_e6bc85ea:
 
     # anon a_palm f_smug "You realize you're staring at my-"
-    anon a_palm f_smug "你明知道你一直盯着我的——"
+    anon a_palm f_smug "你没发现自己一直盯着我的——"
 
 # game/src/plot/deb_laundry.rpy:150
 translate zh_hans deb_laundry_reuse_9a11c094:
@@ -1555,10 +1555,10 @@ translate zh_hans deb_laundry_merge_244739f4:
     mono ""
 
 # game/src/plot/deb_laundry.rpy:544
-translate zh_hans deb_laundry_merge_727eb2c0:
+translate zh_hans deb_laundry_merge_e418e1fc:
 
-    # debbie a_open_02 "Heh, keeping up with my virile young tenant is proving to be a quite the undertaking."
-    debbie a_open_02 "呵，想跟上我那位精力旺盛的年轻房客，还真不是件轻松的事。"
+    # debbie a_open_02 "Heh, keeping up with my virile young tenant is proving to be quite the undertaking."
+    debbie a_open_02 "呵，要跟上我这个精力旺盛的小房客，还真不容易。"
 
 # game/src/plot/deb_laundry.rpy:546
 translate zh_hans deb_laundry_merge_2ec7cf3c:
@@ -1858,7 +1858,7 @@ translate zh_hans deb_laundry_boobjob_13992a17:
 translate zh_hans deb_laundry_boobjob_71869660:
 
     # debbie "Cover me in your-"
-    debbie "把精液全射在我身上——"
+    debbie "把我浑身都沾满你的——"
 
 # game/src/plot/deb_laundry.rpy:654
 translate zh_hans deb_laundry_boobjob_0cf4d269:

@@ -1,6 +1,6 @@
 # 术语与称谓规范
 
-更新时间：2026-10-06
+更新时间：2026-12-02
 
 用途与维护方式见[index.md](index.md)。
 
@@ -143,6 +143,25 @@ Debbie 对 Anon 的句尾 mister 是熟人间的嗔怪、提醒或警告，不�
 
 道具组统一：Pink Cyclone亲笔签名海报；Pom-poms为啦啦队彩球；Leaf skimmer为捞叶网；USB在此专指U盘，不用于替换接口名称。controller按游戏手柄处理；Eve的Partners in Crime是画作，使用画的，不能写所著。
 
+### Kassy 线：通灵与捉鬼装备
+
+| 英文 | 统一中文 | 适用语境 |
+|---|---|---|
+| `ectoplasmic residue` | 残留的灵质 | Kassy 对黏液的判断 |
+| `ectoplastic stuff` | 灵芝 | Anon 错记“灵质”后的说法，不用于 Kassy 的解释 |
+| `spirit board` | 通灵板 | 拼字用的整块板面 |
+| `planchette` | 指示板 | 手指搭在上面、可在板面移动的小板 |
+| `proton pack` | 质子背包 | 背负的装备 |
+| `neutrona wand` | 中子枪 | 与质子背包配套的枪 |
+| `muon trap` | 缪子捕鬼器 | 器材全称；泛称 `trap` 时译“陷阱” |
+
+### 无线电通话
+
+| 英文 | 统一中文 | 适用语境 |
+|---|---|---|
+| `Over.` | 完毕。 | 本轮发言结束，等待对方回话 |
+| `Out.` | 通话结束。 | 整次通话结束，不再等待回复 |
+
 ## 当前已确认地点与活动
 
 | 英文 | 统一中文 | 说明 |
@@ -164,6 +183,8 @@ Debbie 对 Anon 的句尾 mister 是熟人间的嗔怪、提醒或警告，不�
 
 | 英文 | 统一中文 |
 |---|---|
+| `Bust: [who.size]` | 罩杯：[who.size] |
+| `Size: ???` | 罩杯：不适用（男性人物卡固定占位） |
 | save | 存档 |
 | load | 读档 |
 | settings | 设置 |

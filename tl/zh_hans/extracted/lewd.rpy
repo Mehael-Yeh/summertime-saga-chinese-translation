@@ -299,11 +299,11 @@ translate zh_hans strings:
 
     # game/lib/saga/init/lewd.py
     old "Get caught watching porn in the lounge by [saga.cast.debbie] and request a footjob after the date."
-    new "在客厅看色情片被[saga.cast.debbie]抓到，约会后要求足交。"
+    new "约会后，在客厅看色情片被[saga.cast.debbie]撞见时，请她足交。"
 
     # game/lib/saga/init/lewd.py
     old "Get caught watching porn in the lounge by [saga.cast.debbie] and request a footjob again after the date."
-    new "在客厅看色情片被[saga.cast.debbie]抓住，然后在约会后再次要求足交。"
+    new "约会后，在客厅看色情片被[saga.cast.debbie]撞见时，再次请她足交。"
 
     # game/lib/saga/init/lewd.py
     old "Wait for [saga.cast.debbie] to visit Anon at night before the date."
@@ -403,7 +403,7 @@ translate zh_hans strings:
 
     # game/lib/saga/init/lewd.py
     old "Fantasizing about a sugar daddy."
-    new "幻想和一位金主爸爸"
+    new "幻想对象：金主"
 
     # game/lib/saga/init/lewd.py
     old "Use the peephole in the attic in the evening early in her story."
@@ -411,7 +411,7 @@ translate zh_hans strings:
 
     # game/lib/saga/init/lewd.py
     old "Fantasizing about [saga.cast.anon]."
-    new "幻想和[saga.cast.anon]"
+    new "幻想对象：[saga.cast.anon]"
 
     # game/lib/saga/init/lewd.py
     old "Use the peephole in the attic in the evening late in her story."
@@ -419,11 +419,11 @@ translate zh_hans strings:
 
     # game/lib/saga/init/lewd.py
     old "After pregnant camshow."
-    new "怀孕直播后。"
+    new "孕期直播后"
 
     # game/lib/saga/init/lewd.py
     old "Use the peephole in the attic after the pregnant camshow."
-    new "在孕妇直播后使用阁楼的窥视孔。"
+    new "孕期直播结束后，通过阁楼的窥视孔偷看。"
 
     # game/lib/saga/init/lewd.py
     old "Not pregnant."
@@ -729,7 +729,7 @@ translate zh_hans strings:
 
     # game/lib/saga/init/lewd.py
     old "First time with [saga.cast.tony]'s blessing."
-    new "首次得到[saga.cast.tony]的祝福"
+    new "经[saga.cast.tony]同意后首次"
 
     # game/lib/saga/init/lewd.py
     old "Deprive [saga.cast.maria] of attention, then visit her apartment on Saturday evening again."
@@ -946,3 +946,11 @@ translate zh_hans strings:
     # game/saga/init/lewd.py:2076 (8194)
     old "Have sex with [saga.cast.josie] in the evening again."
     new "再次在晚上和[saga.cast.josie]做爱。"
+
+    # game/saga/init/lewd.py; 8642
+    old "Progress through [saga.cast.kassy]'s story."
+    new "推进[saga.cast.kassy]的剧情。"
+
+    # game/saga/init/lewd.py; 8642
+    old "Progress through [saga.cast.maria]'s story."
+    new "推进[saga.cast.maria]的剧情。"

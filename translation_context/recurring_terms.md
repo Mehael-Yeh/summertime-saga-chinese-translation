@@ -1,6 +1,6 @@
 # 重复称呼、口癖与专名复查记录
 
-更新时间：2026-10-05
+更新时间：2026-12-02
 
 用途与维护方式见[index.md](index.md)。
 
@@ -145,6 +145,9 @@
 
 | ID | 英文匹配 | 统一中文 | 适用范围与备注 |
 |---|---|---|---|
+| kas_proton_pack | proton pack | 质子背包 | 捉鬼装备全称；泛称不强制展开。 |
+| kas_neutrona_wand | neutrona wand | 中子枪 | 捉鬼装备全称；泛称不强制展开。 |
+| kas_muon_trap | muon trap | 缪子捕鬼器 | 捉鬼装备全称；泛称不强制展开。 |
 | cuntech_name | Cuntech | Cuntech | 虚构公司专名保持英文原状，不音译、不汉化。 |
 | talent_show | talent show | 才艺表演 | 学校活动名称全仓统一。 |
 | jenny_boyfriend | boyfriend；成对语境中的 boyfriend and girlfriend | 男朋友；男女朋友 | 单独关系标签使用“男朋友”；成对表达允许自然译为“男女朋友”，避免破坏中文成对称谓。 |

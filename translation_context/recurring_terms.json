@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-05",
+  "updated": "2026-12-02",
   "terms": [
     {
       "id": "tony_champ",
@@ -52,9 +52,10 @@
       "addressee": "Anon",
       "translation": "亲爱的；歌曲/明确母性语境可译“宝贝”",
       "first_seen": "tl/zh_hans/src/plot/deb01.rpy",
-      "note": "Debbie 的高频照顾型称呼；普通对话保持“亲爱的”，歌曲或明确母性语境可用“宝贝”。固定习语 That’s why you’re my sweetie 按“所以我才这么疼你”处理，属已确认例外。",
+      "note": "Debbie 的高频照顾型称呼；普通对话保持“亲爱的”，歌曲或明确母性语境可用“宝贝”。固定习语 That’s why you’re my sweetie 按“所以我才这么疼你”处理，属已确认例外。 Kassy线第三人称评价她人好，不是当面称呼。",
       "source_exceptions": [
-        "That's why you're my sweetie"
+        "That's why you're my sweetie",
+        "^She's a sweetie pie\\.$"
       ]
     },
     {
@@ -1867,6 +1868,39 @@
       "translation": "羊毛脂油",
       "first_seen": "tl/zh_hans/src/plot/jos_baby.rpy",
       "note": "孕期视频与产后探访的重复护理用语；lanoline为源码拼写变体，原文保留，忠实转述角色说法，不作医学建议。"
+    },
+    {
+      "id": "kas_proton_pack",
+      "source_regex": "\\bproton packs?\\b",
+      "target_regexes": [
+        "质子背包"
+      ],
+      "category": "item",
+      "translation": "质子背包",
+      "first_seen": "tl/zh_hans/src/plot/kas04.rpy",
+      "note": "Kassy线领取的捉鬼器材；泛指背包、枪或陷阱不触发此规则。"
+    },
+    {
+      "id": "kas_neutrona_wand",
+      "source_regex": "\\bneutrona wands?\\b",
+      "target_regexes": [
+        "中子枪"
+      ],
+      "category": "item",
+      "translation": "中子枪",
+      "first_seen": "tl/zh_hans/src/plot/kas04.rpy",
+      "note": "Kassy线领取的捉鬼器材；泛指背包、枪或陷阱不触发此规则。"
+    },
+    {
+      "id": "kas_muon_trap",
+      "source_regex": "\\bmuon traps?\\b",
+      "target_regexes": [
+        "缪子捕鬼器"
+      ],
+      "category": "item",
+      "translation": "缪子捕鬼器",
+      "first_seen": "tl/zh_hans/src/plot/kas04.rpy",
+      "note": "Kassy线领取的捉鬼器材；泛指背包、枪或陷阱不触发此规则。"
     }
   ]
 }

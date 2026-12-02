@@ -621,7 +621,7 @@ translate zh_hans ano10_kitchen_455e0be1:
 
 
     # maria "These here, I run at seven hundred degrees."
-    maria "我这几台开到七百度。"
+    maria "我这几台都开到华氏七百度。"
 
 # game/src/plot/ano10.rpy:178
 translate zh_hans ano10_kitchen_489931ec:
@@ -761,7 +761,7 @@ translate zh_hans ano10_kitchen_b3c15447:
 
 
     # maria a_fold "... All nice and pizza shaped, thanks to yours truly."
-    maria a_fold "……我已经把它收拾得漂漂亮亮，像张正经披萨了。"
+    maria a_fold "……瞧这圆圆的饼底，我已经替你抛好了。"
 
 # game/src/plot/ano10.rpy:204
 translate zh_hans ano10_kitchen_ae592633:
@@ -2145,7 +2145,7 @@ translate zh_hans ano10_shop2_20539c78:
 
 
     # tony e_w f_sceptical "Anyways, it ain't nothin' for you to worry about, champ."
-    tony e_w f_sceptical "总之，这事轮不到你操心，冠军。"
+    tony e_w f_sceptical "总之，你不用替我操心，冠军。"
 
 # game/src/plot/ano10.rpy:585
 translate zh_hans ano10_shop2_8d48f4c1:
@@ -2239,6 +2239,6 @@ translate zh_hans strings:
     # game/src/plot/ano10.rpy:485
     old "The pizzas have defeated me... [[{ctx=CHEAT}]"
     new "我败给这些披萨了……[[{ctx=CHEAT}]"
-    # game/src/plot/ano10.rpy:67
+    # game/src/plot/ano10.rpy:68
     old "Sure!"
     new "当然！"

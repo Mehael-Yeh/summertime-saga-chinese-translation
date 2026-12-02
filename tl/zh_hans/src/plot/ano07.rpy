@@ -88,13 +88,13 @@ translate zh_hans ano07_shop_0c6681c4:
 translate zh_hans ano07_shop_661a7d30:
 
     # maria "I coulda told ya that after his first day, [saga.cast.tony]."
-    maria "他上班头一天我就跟你说过了，[saga.cast.tony]。"
+    maria "他上班头一天，我就能看出来了，[saga.cast.tony]。"
 
 # game/src/plot/ano07.rpy:38
 translate zh_hans ano07_shop_b1561984:
 
     # maria a_finger_02 "It don't change the fact that we need more than two people to run this place!"
-    maria a_finger_02 "可这改变不了店里不能只有咱俩！"
+    maria a_finger_02 "可不管怎么说，光咱俩也撑不起这家店啊！"
 
 # game/src/plot/ano07.rpy:41
 translate zh_hans ano07_shop_1c00fd8b:
@@ -142,7 +142,7 @@ translate zh_hans ano07_shop_4a10fb4d:
 translate zh_hans ano07_shop_bfc3caf8:
 
     # maria "My feet are killin' me!"
-    maria "我两条腿都快站断了！"
+    maria "我这双脚都快站废了！"
 
 # game/src/plot/ano07.rpy:51
 translate zh_hans ano07_shop_92d35f20:
@@ -1489,7 +1489,7 @@ translate zh_hans ano07_maria_tony_9dd72d55:
     tony "好小子。"
 
 translate zh_hans strings:
-    # game/src/plot/ano07.rpy:115
+    # game/src/plot/ano07.rpy:116
     old "No."
     new "没有"
     # game/src/plot/ano07.rpy:113

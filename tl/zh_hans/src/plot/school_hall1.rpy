@@ -31,6 +31,6 @@ translate zh_hans strings:
     new "结束今天的校园活动并离开学校"
     # game/src/plot/school_hall1.rpy:32
 
-    # game/src/plot/school_hall1.rpy:31
+    # game/src/plot/school_hall1.rpy:32
     old "Not yet."
     new "还不走"

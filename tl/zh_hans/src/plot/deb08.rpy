@@ -1290,961 +1290,961 @@ translate zh_hans deb08_apparel_rails_520def12:
     # anon "( I should catch up to [saga.cast.debbie] in the clothing department. )"
     anon "（我该去服装区找[saga.cast.debbie]了。）"
 
-# game/src/plot/deb08.rpy:519
+# game/src/plot/deb08.rpy:518
 translate zh_hans deb08_stall1_0b6d7aa6:
 
     # anon "[saga.cast.debbie]?"
     anon "[saga.cast.debbie]？"
 
-# game/src/plot/deb08.rpy:521
+# game/src/plot/deb08.rpy:520
 translate zh_hans deb08_stall1_e928386b:
 
     # anon f_confused @ -m_talk "..?"
     anon f_confused @ -m_talk "……？"
 
-# game/src/plot/deb08.rpy:531
+# game/src/plot/deb08.rpy:530
 translate zh_hans deb08_stall1_a27a4b73:
 
     # anon a_knock f_worried "{i}*Ahem*{/i} H-hey, how's it going in there?"
     anon a_knock f_worried "{i}*咳咳*{/i} 呃……里面还好吗？"
 
-# game/src/plot/deb08.rpy:533
+# game/src/plot/deb08.rpy:532
 translate zh_hans deb08_stall1_fa4b89dd:
 
     # debbie "Sweetie, is that you?"
     debbie "亲爱的，是你吗？"
 
-# game/src/plot/deb08.rpy:534
+# game/src/plot/deb08.rpy:533
 translate zh_hans deb08_stall1_bfd5949d:
 
     # anon a_side @ -m_talk "Mhmm."
     anon a_side @ -m_talk "嗯哼。"
 
-# game/src/plot/deb08.rpy:536
+# game/src/plot/deb08.rpy:535
 translate zh_hans deb08_stall1_merge1_c0f44e06:
 
     # debbie "Oh, thank goodness... I need your help real quick!"
     debbie "谢天谢地……快来帮我个忙！"
 
-# game/src/plot/deb08.rpy:537
+# game/src/plot/deb08.rpy:536
 translate zh_hans deb08_stall1_merge1_b8c6b290:
 
     # anon a_uneasy f_worried "Y-you want me to come in there?!"
     anon a_uneasy f_worried "你、你要我进去？！"
 
-# game/src/plot/deb08.rpy:538
+# game/src/plot/deb08.rpy:537
 translate zh_hans deb08_stall1_merge1_30672209:
 
     # debbie "Yes, please!"
     debbie "是的，拜托了！"
 
-# game/src/plot/deb08.rpy:539
+# game/src/plot/deb08.rpy:538
 translate zh_hans deb08_stall1_merge1_2cf5663a:
 
     # anon e_e f_worried_surprised "I-"
     anon e_e f_worried_surprised "我——"
 
-# game/src/plot/deb08.rpy:540
+# game/src/plot/deb08.rpy:539
 translate zh_hans deb08_stall1_merge1_8b3db6e7:
 
     # anon a_whisper e_nw "I'm not sure that's allowed."
     anon a_whisper e_nw "这应该不合规矩吧。"
 
-# game/src/plot/deb08.rpy:541
+# game/src/plot/deb08.rpy:540
 translate zh_hans deb08_stall1_merge1_4a8ff94b:
 
     # debbie "It's alright, sweetie... it'll just take a second."
     debbie "没事的，亲爱的……几秒钟就好。"
 
-# game/src/plot/deb08.rpy:548
+# game/src/plot/deb08.rpy:547
 translate zh_hans deb08_stall1_merge1_64da70c1:
 
     # anon @ -m_talk "{i}*Gulp*{/i}"
     anon @ -m_talk "{i}*咽口水*{/i}"
 
-# game/src/plot/deb08.rpy:553
+# game/src/plot/deb08.rpy:552
 translate zh_hans deb08_stall1_merge1_6d56796a:
 
     # anon e_nw f_worried "... O-okay."
     anon e_nw f_worried "……好、好吧。"
 
-# game/src/plot/deb08.rpy:558
+# game/src/plot/deb08.rpy:557
 translate zh_hans deb08_stall1_merge1_e136f399:
 
     # anon e_nw "I just... need a minute here."
     anon e_nw "我就是……得缓一下。"
 
-# game/src/plot/deb08.rpy:568
+# game/src/plot/deb08.rpy:566
 translate zh_hans deb08_stall1_merge1_561d7079:
 
     # anon "What's going on?"
     anon "怎么回事？"
 
-# game/src/plot/deb08.rpy:569
+# game/src/plot/deb08.rpy:567
 translate zh_hans deb08_stall1_merge1_4eee633d:
 
     # debbie "Oh, this stupid zipper on the dress is stuck..."
     debbie "哦，这条裙子的破拉链卡住了……"
 
-# game/src/plot/deb08.rpy:570
+# game/src/plot/deb08.rpy:568
 translate zh_hans deb08_stall1_merge1_e2353c46:
 
     # debbie "... Could you give it a try?"
     debbie "……你能帮我试试吗？"
 
-# game/src/plot/deb08.rpy:571
+# game/src/plot/deb08.rpy:569
 translate zh_hans deb08_stall1_merge1_0ec381a9:
 
     # anon "Oh, umm... S-sure thing."
     anon "哦，呃……当、当然。"
 
-# game/src/plot/deb08.rpy:573
+# game/src/plot/deb08.rpy:571
 translate zh_hans deb08_stall1_merge1_c0f3a47a:
 
     # debbie o_right p_stand_hair_lift_away "Here, lemme just-"
     debbie o_right p_stand_hair_lift_away "来，我先把头发撩起来——"
 
-# game/src/plot/deb08.rpy:574
+# game/src/plot/deb08.rpy:572
 translate zh_hans deb08_stall1_merge1_9cd7373b:
 
     # anon a_surprised e_w f_surprised o_right "Wow!"
     anon a_surprised e_w f_surprised o_right "哇！"
 
-# game/src/plot/deb08.rpy:575
+# game/src/plot/deb08.rpy:573
 translate zh_hans deb08_stall1_merge1_b52b64e6:
 
     # anon e_sw "Y-you look..."
     anon e_sw "你、你看起来……"
 
-# game/src/plot/deb08.rpy:577
+# game/src/plot/deb08.rpy:575
 translate zh_hans deb08_stall1_merge1_81e4d79e:
 
     # debbie f_curious @ -m_talk "Hmm?"
     debbie f_curious @ -m_talk "嗯？"
 
-# game/src/plot/deb08.rpy:578
+# game/src/plot/deb08.rpy:576
 translate zh_hans deb08_stall1_merge1_6b6ecf49:
 
     # anon "You look incredible, [saga.cast.debbie]!"
     anon "你看起来美极了，[saga.cast.debbie]！"
 
-# game/src/plot/deb08.rpy:579
+# game/src/plot/deb08.rpy:577
 translate zh_hans deb08_stall1_merge1_8003545d:
 
     # debbie e_sw f_shy "I do?"
     debbie e_sw f_shy "真的？"
 
-# game/src/plot/deb08.rpy:582
+# game/src/plot/deb08.rpy:580
 translate zh_hans deb08_stall1_merge1_0feea307:
 
     # anon f_shy "Y-yeah."
     anon f_shy "是、是啊。"
 
-# game/src/plot/deb08.rpy:583
+# game/src/plot/deb08.rpy:581
 translate zh_hans deb08_stall1_merge1_33dba20d:
 
     # debbie f_happy "Hehe, thanks sweetie!"
     debbie f_happy "呵呵，谢谢你，亲爱的！"
 
-# game/src/plot/deb08.rpy:584
+# game/src/plot/deb08.rpy:582
 translate zh_hans deb08_stall1_merge1_6880b922:
 
     # anon f_confused "Are you going to buy that?"
     anon f_confused "你要买下它吗？"
 
-# game/src/plot/deb08.rpy:585
+# game/src/plot/deb08.rpy:583
 translate zh_hans deb08_stall1_merge1_a0bf6a7f:
 
     # debbie f_worried_surprised "Oh, no... it's three hundred dollars..."
     debbie f_worried_surprised "不行……它要三百美元……"
 
-# game/src/plot/deb08.rpy:586
+# game/src/plot/deb08.rpy:584
 translate zh_hans deb08_stall1_merge1_84c2e8f2:
 
     # debbie "... We can't afford that kind of money on a silly dress."
     debbie "……咱们可不能为了一条连衣裙花这么多钱。"
 
-# game/src/plot/deb08.rpy:595
+# game/src/plot/deb08.rpy:593
 translate zh_hans deb08_stall1_merge1_f68abec0:
 
     # anon a_palm f_calm "You deserve to treat yourself to something nice every once in a while too, you know?"
     anon a_palm f_calm "你偶尔也该买点好东西犒劳自己，对吧？"
 
-# game/src/plot/deb08.rpy:596
+# game/src/plot/deb08.rpy:594
 translate zh_hans deb08_stall1_merge1_46d916ef:
 
     # debbie f_shy "Aww, that's so sweet of you to say."
     debbie f_shy "哎呀，你这么说真贴心。"
 
-# game/src/plot/deb08.rpy:598
+# game/src/plot/deb08.rpy:596
 translate zh_hans deb08_stall1_merge1_2b8e4b6e:
 
     # debbie a_out e_s f_calm "You really like it that much?"
     debbie a_out e_s f_calm "你真有那么喜欢？"
 
-# game/src/plot/deb08.rpy:601
+# game/src/plot/deb08.rpy:599
 translate zh_hans deb08_stall1_merge1_9faa9cff:
 
     # anon e_sw f_horny "Oh, y-yeah... I really do."
     anon e_sw f_horny "哦，是、是啊……我真的很喜欢。"
 
-# game/src/plot/deb08.rpy:604
+# game/src/plot/deb08.rpy:602
 translate zh_hans deb08_stall1_merge1_71988d06:
 
     # anon e_w f_shy "You look so beautiful, [saga.cast.debbie]."
     anon e_w f_shy "你看起来真美，[saga.cast.debbie]。"
 
-# game/src/plot/deb08.rpy:605
+# game/src/plot/deb08.rpy:603
 translate zh_hans deb08_stall1_merge1_727200e6:
 
     # debbie @ e_b m_laugh "Hehe!"
     debbie @ e_b m_laugh "呵呵！"
 
-# game/src/plot/deb08.rpy:606
+# game/src/plot/deb08.rpy:604
 translate zh_hans deb08_stall1_merge1_309b02ef:
 
     # debbie a_side e_w f_shy "Well, it does feel nice hearing that..."
     debbie a_side e_w f_shy "嗯，听你这么说确实挺开心……"
 
-# game/src/plot/deb08.rpy:607
+# game/src/plot/deb08.rpy:605
 translate zh_hans deb08_stall1_merge1_19a80e92:
 
     # debbie "... But I don't need it, sweetie."
     debbie "……但我不需要它，亲爱的。"
 
-# game/src/plot/deb08.rpy:609
+# game/src/plot/deb08.rpy:607
 translate zh_hans deb08_stall1_merge1_d7be821f:
 
     # debbie f_sad "When would I ever get a chance to wear it?"
     debbie f_sad "我哪有机会穿它呢？"
 
-# game/src/plot/deb08.rpy:610
+# game/src/plot/deb08.rpy:608
 translate zh_hans deb08_stall1_merge1_f9bcf701:
 
     # anon @ f_confused "I dunno, maybe you could-"
     anon @ f_confused "我不知道，也许你可以——"
 
-# game/src/plot/deb08.rpy:611
+# game/src/plot/deb08.rpy:609
 translate zh_hans deb08_stall1_merge1_9648a26a:
 
     # debbie "With your father gone and all these bills pilling up..."
     debbie "你爸爸不在了，账单又越积越多……"
 
-# game/src/plot/deb08.rpy:613
+# game/src/plot/deb08.rpy:611
 translate zh_hans deb08_stall1_merge1_5644a3e5:
 
     # debbie @ e_b "Tsk."
     debbie @ e_b "啧。"
 
-# game/src/plot/deb08.rpy:616
+# game/src/plot/deb08.rpy:614
 translate zh_hans deb08_stall1_merge2_b969940d:
 
     # debbie f_shy o_right p_stand_away "Please, just help me get it undone."
     debbie f_shy o_right p_stand_away "好了，帮我把它拉开吧。"
 
-# game/src/plot/deb08.rpy:617
+# game/src/plot/deb08.rpy:615
 translate zh_hans deb08_stall1_merge2_743d95e4:
 
     # anon "{i}*Sigh*{/i} Y-yeah, okay."
     anon "{i}*叹气*{/i} 好……好吧。"
 
-# game/src/plot/deb08.rpy:620
+# game/src/plot/deb08.rpy:618
 translate zh_hans deb08_stall1_merge2_4d418667:
 
     # debbie f_curious p_stand_hair_lift_away "Can you see where it's snagged?"
     debbie f_curious p_stand_hair_lift_away "能看见卡在哪里吗？"
 
-# game/src/plot/deb08.rpy:623
+# game/src/plot/deb08.rpy:621
 translate zh_hans deb08_stall1_merge2_c960e9c3:
 
     # anon "Yup, I see it. Just hold still one second."
     anon "看见了。别动，马上就好。"
 
-# game/src/plot/deb08.rpy:624
+# game/src/plot/deb08.rpy:622
 translate zh_hans deb08_stall1_merge2_208ec091:
 
     # anon a_zip_debbie_dress_02 @ -m_talk "..."
     anon a_zip_debbie_dress_02 @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:629
+# game/src/plot/deb08.rpy:627
 translate zh_hans deb08_stall1_merge2_b1b38260:
 
     # debbie f_curious "You got it, [saga.cast.anon]?"
     debbie f_curious "弄开了吗，[saga.cast.anon]？"
 
-# game/src/plot/deb08.rpy:630
+# game/src/plot/deb08.rpy:628
 translate zh_hans deb08_stall1_merge2_1ec5163f:
 
     # anon a_zip_debbie_dress_01 f_shy @ e_wnw "I'm trying!"
     anon a_zip_debbie_dress_01 f_shy @ e_wnw "还在弄！"
 
-# game/src/plot/deb08.rpy:634
+# game/src/plot/deb08.rpy:632
 translate zh_hans deb08_stall1_merge2_6888cc0a:
 
     # anon a_zip_debbie_dress_01 "Man, you really got it stuck."
     anon a_zip_debbie_dress_01 "天，你这拉链卡得可真死。"
 
-# game/src/plot/deb08.rpy:636
+# game/src/plot/deb08.rpy:634
 translate zh_hans deb08_stall1_merge2_1cee7a41:
 
     # debbie @ -m_talk "..."
     debbie @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:637
+# game/src/plot/deb08.rpy:635
 translate zh_hans deb08_stall1_merge2_6a0058cc:
 
     # anon a_zip_debbie_dress s_2 "Almoooost..."
     anon a_zip_debbie_dress s_2 "马——上……"
 
-# game/src/plot/deb08.rpy:638
+# game/src/plot/deb08.rpy:636
 translate zh_hans deb08_stall1_merge2_7271e630:
 
     # anon f_sceptical s_3 "... Got iiiit..."
     anon f_sceptical s_3 "……搞定——了……"
 
-# game/src/plot/deb08.rpy:639
+# game/src/plot/deb08.rpy:637
 translate zh_hans deb08_stall1_merge2_eb780b0f:
 
     # anon @ -m_talk "..."
     anon @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:643
+# game/src/plot/deb08.rpy:641
 translate zh_hans deb08_stall1_merge2_cbdb80fc:
 
     # debbie f_calm @ e_b f_happy m_laugh "Hehehe."
     debbie f_calm @ e_b f_happy m_laugh "呵呵呵。"
 
-# game/src/plot/deb08.rpy:644
+# game/src/plot/deb08.rpy:642
 translate zh_hans deb08_stall1_merge2_8cfc9e16:
 
     # anon "What's so funny?"
     anon "有什么好笑的？"
 
-# game/src/plot/deb08.rpy:645
+# game/src/plot/deb08.rpy:643
 translate zh_hans deb08_stall1_merge2_c66f29d2:
 
     # debbie "N-nothing. It's silly."
     debbie "没、没什么。就是觉得有点傻。"
 
-# game/src/plot/deb08.rpy:646
+# game/src/plot/deb08.rpy:644
 translate zh_hans deb08_stall1_merge2_513292f5:
 
     # anon a_zip_debbie_dress_02 e_wsw f_calm "Oh c'mon, tell me."
     anon a_zip_debbie_dress_02 e_wsw f_calm "别嘛，说来听听。"
 
-# game/src/plot/deb08.rpy:648
+# game/src/plot/deb08.rpy:646
 translate zh_hans deb08_stall1_merge2_6ed5542a:
 
     # debbie "I'm just thinking about that movie we watched the other night."
     debbie "我只是在想前几天晚上我们看的那部电影。"
 
-# game/src/plot/deb08.rpy:649
+# game/src/plot/deb08.rpy:647
 translate zh_hans deb08_stall1_merge2_73ce9391:
 
     # anon a_zip_debbie_dress_02 f_sceptical "That cheesy romance flick?"
     anon a_zip_debbie_dress_02 f_sceptical "那部俗套的爱情片？"
 
-# game/src/plot/deb08.rpy:651
+# game/src/plot/deb08.rpy:649
 translate zh_hans deb08_stall1_merge2_a293c6cb:
 
     # debbie "Y-yeah."
     debbie "对、对啊。"
 
-# game/src/plot/deb08.rpy:652
+# game/src/plot/deb08.rpy:650
 translate zh_hans deb08_stall1_merge2_8b0f6a16:
 
     # anon a_zip_debbie_dress_02 "What about it?"
     anon a_zip_debbie_dress_02 "怎么了？"
 
-# game/src/plot/deb08.rpy:654
+# game/src/plot/deb08.rpy:652
 translate zh_hans deb08_stall1_merge2_807bafef:
 
     # debbie "There was a scene just like this... Remember?"
     debbie "里面有一幕跟现在一模一样……记得吗？"
 
-# game/src/plot/deb08.rpy:655
+# game/src/plot/deb08.rpy:653
 translate zh_hans deb08_stall1_merge2_eb780b0f_1:
 
     # anon @ -m_talk "..."
     anon @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:656
+# game/src/plot/deb08.rpy:654
 translate zh_hans deb08_stall1_merge2_b0d736ac:
 
     # anon e_wnw f_shy "Oh yeah!"
     anon e_wnw f_shy "哦对！"
 
-# game/src/plot/deb08.rpy:657
+# game/src/plot/deb08.rpy:655
 translate zh_hans deb08_stall1_merge2_aab49861:
 
     # anon "He helped the girl out with her dress, and then he-"
     anon "男主帮那个女孩脱下裙子，然后——"
 
-# game/src/plot/deb08.rpy:658
+# game/src/plot/deb08.rpy:656
 translate zh_hans deb08_stall1_merge2_9ca3f152:
 
     # anon f_surprised @ -m_talk "{i}*Gulp*{/i}"
     anon f_surprised @ -m_talk "{i}*咽口水*{/i}"
 
-# game/src/plot/deb08.rpy:659
+# game/src/plot/deb08.rpy:657
 translate zh_hans deb08_stall1_merge2_d17182f7:
 
     # anon e_wsw f_shy "Kissed her."
     anon e_wsw f_shy "亲了她。"
 
-# game/src/plot/deb08.rpy:661
+# game/src/plot/deb08.rpy:659
 translate zh_hans deb08_stall1_merge2_cfe64259:
 
     # debbie "Uh huh."
     debbie "嗯哼。"
 
-# game/src/plot/deb08.rpy:663
+# game/src/plot/deb08.rpy:661
 translate zh_hans deb08_stall1_merge2_dd1f5263:
 
     # debbie f_curious "Have you kissed a girl yet, [saga.cast.anon]?"
     debbie f_curious "你以前亲过女孩子吗，[saga.cast.anon]？"
 
-# game/src/plot/deb08.rpy:666
+# game/src/plot/deb08.rpy:664
 translate zh_hans deb08_stall1_merge2_10b6b0f7:
 
     # anon a_zip_debbie_dress_01 e_wsw f_shy "N-no, not really."
     anon a_zip_debbie_dress_01 e_wsw f_shy "没、没有，不算真的亲过。"
 
-# game/src/plot/deb08.rpy:668
+# game/src/plot/deb08.rpy:666
 translate zh_hans deb08_stall1_merge2_1cee7a41_1:
 
     # debbie @ -m_talk "..."
     debbie @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:670
+# game/src/plot/deb08.rpy:668
 translate zh_hans deb08_stall1_merge2_7ff36bab:
 
     # debbie "Well, that's okay, sweetheart! There's nothing wrong with that."
     debbie "没关系，亲爱的！这又不是什么坏事。"
 
-# game/src/plot/deb08.rpy:671
+# game/src/plot/deb08.rpy:669
 translate zh_hans deb08_stall1_merge2_8a7f96c3:
 
     # anon a_zip_debbie_dress_02 f_surprised "Oh, I think I've got it!"
     anon a_zip_debbie_dress_02 f_surprised "哦，好像弄开了！"
 
-# game/src/plot/deb08.rpy:677
+# game/src/plot/deb08.rpy:675
 translate zh_hans deb08_stall1_merge2_14f5164d:
 
     # anon "Just a little wiggle and-"
     anon "再轻轻晃一下，然后——"
 
-# game/src/plot/deb08.rpy:679
+# game/src/plot/deb08.rpy:677
 translate zh_hans deb08_stall1_merge2_45021999:
 
     # anon "There it goes!"
     anon "开了！"
 
-# game/src/plot/deb08.rpy:682
+# game/src/plot/deb08.rpy:680
 translate zh_hans deb08_stall1_merge2_208c90a5:
 
     # anon "( Wow, I've never seen this part of her before... )"
     anon "（哇，我以前从没见过她裸露的后背……）"
 
-# game/src/plot/deb08.rpy:683
+# game/src/plot/deb08.rpy:681
 translate zh_hans deb08_stall1_merge2_385c7452:
 
     # anon "( ... So smooth and pretty. )"
     anon "（……又光滑又漂亮。）"
 
-# game/src/plot/deb08.rpy:684
+# game/src/plot/deb08.rpy:682
 translate zh_hans deb08_stall1_merge2_6728f022:
 
     # debbie "Would you like to?"
     debbie "你想试试吗？"
 
-# game/src/plot/deb08.rpy:685
+# game/src/plot/deb08.rpy:683
 translate zh_hans deb08_stall1_merge2_2add17a6:
 
     # anon "Hmm?"
     anon "嗯？"
 
-# game/src/plot/deb08.rpy:693
+# game/src/plot/deb08.rpy:690
 translate zh_hans deb08_stall1_merge2_a18a751c:
 
     # debbie "I asked, if you would like to try..."
     debbie "我是问，你想不想试试……"
 
-# game/src/plot/deb08.rpy:694
+# game/src/plot/deb08.rpy:691
 translate zh_hans deb08_stall1_merge2_eb780b0f_2:
 
     # anon @ -m_talk "..."
     anon @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:696
+# game/src/plot/deb08.rpy:693
 translate zh_hans deb08_stall1_merge2_82245aa1:
 
     # debbie "... Kissing, I mean."
     debbie "……我是说，接吻。"
 
-# game/src/plot/deb08.rpy:697
+# game/src/plot/deb08.rpy:694
 translate zh_hans deb08_stall1_merge2_0e01a627:
 
     # anon "You're serious?"
     anon "你是认真的？"
 
-# game/src/plot/deb08.rpy:699
+# game/src/plot/deb08.rpy:696
 translate zh_hans deb08_stall1_merge2_0ac18fb5:
 
     # debbie "Well, yeah... I suppo-"
     debbie "嗯，是啊……我想应该可——"
 
-# game/src/plot/deb08.rpy:704
+# game/src/plot/deb08.rpy:701
 translate zh_hans deb08_stall1_merge2_32c1f2a5:
 
     # debbie "( !!! )"
     debbie "（！！！）"
 
-# game/src/plot/deb08.rpy:707
+# game/src/plot/deb08.rpy:704
 translate zh_hans deb08_stall1_merge2_523c67bf:
 
     # debbie p_peck s_700ms "Mmm..."
     debbie p_peck s_700ms "嗯……"
 
-# game/src/plot/deb08.rpy:714
+# game/src/plot/deb08.rpy:711
 translate zh_hans deb08_stall1_merge2_f598d8ff:
 
     # debbie "Mmm...."
     debbie "嗯……"
 
-# game/src/plot/deb08.rpy:715
+# game/src/plot/deb08.rpy:712
 translate zh_hans deb08_stall1_merge2_b4aac1ad:
 
     # anon "Mmm..."
     anon "嗯……"
 
-# game/src/plot/deb08.rpy:723
+# game/src/plot/deb08.rpy:719
 translate zh_hans deb08_stall1_merge2_5ed8da63:
 
     # debbie "... Wow."
     debbie "……哇。"
 
-# game/src/plot/deb08.rpy:725
+# game/src/plot/deb08.rpy:721
 translate zh_hans deb08_stall1_merge2_a21f03cc:
 
     # debbie "Sweetie, that was-"
     debbie "亲爱的，刚才那真是——"
 
-# game/src/plot/deb08.rpy:727
+# game/src/plot/deb08.rpy:723
 translate zh_hans deb08_stall1_merge2_5d62cdd2:
 
     # debbie @ f_happy "Wow."
     debbie @ f_happy "哇。"
 
-# game/src/plot/deb08.rpy:730
+# game/src/plot/deb08.rpy:726
 translate zh_hans deb08_stall1_merge2_1cee7a41_2:
 
     # debbie @ -m_talk "..."
     debbie @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:736
+# game/src/plot/deb08.rpy:732
 translate zh_hans deb08_stall1_merge2_42bfb00b:
 
     # debbie "W-we shouldn't have... done that."
     debbie "我、我们不该……那样做。"
 
-# game/src/plot/deb08.rpy:737
+# game/src/plot/deb08.rpy:733
 translate zh_hans deb08_stall1_merge2_56780df3:
 
     # anon "I'm sorry, [saga.cast.debbie]."
     anon "对不起，[saga.cast.debbie]。"
 
-# game/src/plot/deb08.rpy:739
+# game/src/plot/deb08.rpy:735
 translate zh_hans deb08_stall1_merge2_c5f580c2:
 
     # debbie "NO!"
     debbie "不！！"
 
-# game/src/plot/deb08.rpy:744
+# game/src/plot/deb08.rpy:740
 translate zh_hans deb08_stall1_merge2_60db5f79:
 
     # debbie e_s f_sad "No... It's my fault, I shouldn't have let myself..."
     debbie e_s f_sad "不是……是我的错，我不该放任自己……"
 
-# game/src/plot/deb08.rpy:747
+# game/src/plot/deb08.rpy:743
 translate zh_hans deb08_stall1_merge2_1cee7a41_3:
 
     # debbie @ -m_talk "..."
     debbie @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:749
+# game/src/plot/deb08.rpy:745
 translate zh_hans deb08_stall1_merge2_485ed554:
 
     # debbie "{i}*Ahem*{/i}"
     debbie "{i}*咳咳*{/i}"
 
-# game/src/plot/deb08.rpy:751
+# game/src/plot/deb08.rpy:747
 translate zh_hans deb08_stall1_merge2_0817fdbf:
 
     # debbie e_w f_shy o_left p_stand "T-thanks, for helping me... with the zipper."
     debbie e_w f_shy o_left p_stand "谢、谢谢你……帮我弄开拉链。"
 
-# game/src/plot/deb08.rpy:752
+# game/src/plot/deb08.rpy:748
 translate zh_hans deb08_stall1_merge2_81ac18b4:
 
     # anon f_shy @ -m_talk "..."
     anon f_shy @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:753
+# game/src/plot/deb08.rpy:749
 translate zh_hans deb08_stall1_merge2_7e2e1282:
 
     # anon a_uneasy "Y-yeah, sure thing, [saga.cast.debbie]."
     anon a_uneasy "嗯、嗯，没事，[saga.cast.debbie]。"
 
-# game/src/plot/deb08.rpy:754
+# game/src/plot/deb08.rpy:750
 translate zh_hans deb08_stall1_merge2_cc40e2f0:
 
     # debbie "I'll uhh... take it from here."
     debbie "接下来我自己来吧……"
 
-# game/src/plot/deb08.rpy:755
+# game/src/plot/deb08.rpy:751
 translate zh_hans deb08_stall1_merge2_bd164eea:
 
     # anon "R-right."
     anon "好、好。"
 
-# game/src/plot/deb08.rpy:756
+# game/src/plot/deb08.rpy:752
 translate zh_hans deb08_stall1_merge2_629cc18e:
 
     # anon a_point_back "I'll just, head out front..."
     anon a_point_back "我先到前面……"
 
-# game/src/plot/deb08.rpy:757
+# game/src/plot/deb08.rpy:753
 translate zh_hans deb08_stall1_merge2_f33fadb9:
 
     # anon "... And wait for you."
     anon "……等你出来。"
 
-# game/src/plot/deb08.rpy:763
+# game/src/plot/deb08.rpy:759
 translate zh_hans deb08_stall1_merge2_1fde1092:
 
     # debbie a_facepalm e_b @ -m_talk "( Oh god... I can't believe I just did that! )"
     debbie a_facepalm e_b @ -m_talk "（天啊……我居然真那么做了！）"
 
-# game/src/plot/deb08.rpy:764
+# game/src/plot/deb08.rpy:760
 translate zh_hans deb08_stall1_merge2_d1a954b5:
 
     # debbie @ -m_talk "( The poor thing is having a hard enough time as it is. )"
     debbie @ -m_talk "（这可怜的孩子本来就已经够难熬了。）"
 
-# game/src/plot/deb08.rpy:765
+# game/src/plot/deb08.rpy:761
 translate zh_hans deb08_stall1_merge2_6dde0051:
 
     # debbie @ -m_talk "( What in the world was I thinking?! )"
     debbie @ -m_talk "（我到底在想什么啊？！）"
 
-# game/src/plot/deb08.rpy:771
+# game/src/plot/deb08.rpy:767
 translate zh_hans deb08_stall1_merge2_a60f6aa2:
 
     # anon @ -m_talk "( Wow, [saga.cast.debbie] and I just kissed... )"
     anon @ -m_talk "（哇，[saga.cast.debbie]刚才真的跟我接吻了……）"
 
-# game/src/plot/deb08.rpy:772
+# game/src/plot/deb08.rpy:768
 translate zh_hans deb08_stall1_merge2_a1e20087:
 
     # anon e_sw @ -m_talk "( ... On the mouth and everything! )"
     anon e_sw @ -m_talk "（……而且还是嘴对嘴！）"
 
-# game/src/plot/deb08.rpy:773
+# game/src/plot/deb08.rpy:769
 translate zh_hans deb08_stall1_merge2_a18d2645:
 
     # anon a_pocket f_happy @ -m_talk "( Maybe she is capable of seeing me as something other than an my father's awkward kid? )"
     anon a_pocket f_happy @ -m_talk "（也许在她眼里，我不再只是我爸那个笨手笨脚的孩子了？）"
 
-# game/src/plot/deb08.rpy:774
+# game/src/plot/deb08.rpy:770
 translate zh_hans deb08_stall1_merge2_ba3940dd:
 
     # anon @ e_b m_teeth "( What a great day! )"
     anon @ e_b m_teeth "（今天也太棒了吧！）"
 
-# game/src/plot/deb08.rpy:807
+# game/src/plot/deb08.rpy:801
 translate zh_hans deb08_stall1_alt1_7094350e:
 
     # debbie "Sweetie?" with hpunch
     debbie "亲爱的？" with hpunch
 
-# game/src/plot/deb08.rpy:812
+# game/src/plot/deb08.rpy:806
 translate zh_hans deb08_stall1_alt1_c1b76544:
 
     # anon a_cover_mouth e_nw -m_teeth "Oh, um, hey, [saga.cast.debbie], did you call me?"
     anon a_cover_mouth e_nw -m_teeth "哦，呃，嗨，[saga.cast.debbie]，你刚才叫我？"
 
-# game/src/plot/deb08.rpy:817
+# game/src/plot/deb08.rpy:811
 translate zh_hans deb08_stall1_alt2_91fe1530:
 
     # anon a_point_self f_happy "I'll buy it for-"
     anon a_point_self f_happy "我给你买——"
 
-# game/src/plot/deb08.rpy:819
+# game/src/plot/deb08.rpy:813
 translate zh_hans deb08_stall1_alt2_f07aaa3e:
 
     # debbie f_annoyed "Oh, no you will not!"
     debbie f_annoyed "你想都别想！"
 
-# game/src/plot/deb08.rpy:821
+# game/src/plot/deb08.rpy:815
 translate zh_hans deb08_stall1_alt2_54321a3e:
 
     # debbie "You're saving all your money up for next years tuition and that's the end of the conversation!"
     debbie "你的钱得留着交明年的学费，这事没得商量！"
 
-# game/src/plot/deb08.rpy:823
+# game/src/plot/deb08.rpy:817
 translate zh_hans deb08_stall1_alt2_52bd37c8:
 
     # anon a_finger f_shy "B-but-"
     anon a_finger f_shy "可、可是——"
 
-# game/src/plot/deb08.rpy:825
+# game/src/plot/deb08.rpy:819
 translate zh_hans deb08_stall1_alt2_9e2f82e2:
 
     # debbie "I won't hear another word about it, Mister!"
     debbie "不许再说了，你这小子！"
 
-# game/src/plot/deb08.rpy:833
+# game/src/plot/deb08.rpy:827
 translate zh_hans deb08_stall1_fence_8d33f673:
 
     # anon @ -m_talk "( I wonder how [saga.cast.debbie] is getting on? )"
     anon @ -m_talk "（不知道[saga.cast.debbie]换得怎么样了？）"
 
-# game/src/plot/deb08.rpy:834
+# game/src/plot/deb08.rpy:828
 translate zh_hans deb08_stall1_fence_dd50c634:
 
     # anon a_think @ -m_talk "( Maybe I should check on her? )"
     anon a_think @ -m_talk "（也许该去看看她？）"
 
-# game/src/plot/deb08.rpy:835
+# game/src/plot/deb08.rpy:829
 translate zh_hans deb08_stall1_fence_c25a5be9:
 
     # anon e_e f_worried @ -m_talk "( I feel awkward standing around in here by myself. )"
     anon e_e f_worried @ -m_talk "（一个人站在这里怪尴尬的。）"
 
-# game/src/plot/deb08.rpy:856
+# game/src/plot/deb08.rpy:850
 translate zh_hans deb08_shop2_fc630eac:
 
     # anon a_pocket e_w f_happy @ -m_talk "( Oh, here she comes! )"
     anon a_pocket e_w f_happy @ -m_talk "（哦，她出来了！）"
 
-# game/src/plot/deb08.rpy:858
+# game/src/plot/deb08.rpy:852
 translate zh_hans deb08_shop2_2a417f66:
 
     # anon f_calm "You all ready to go?"
-    anon f_calm "都买好了吗？可以走了？"
+    anon f_calm "可以走了吗？"
 
-# game/src/plot/deb08.rpy:859
+# game/src/plot/deb08.rpy:853
 translate zh_hans deb08_shop2_63c8b275:
 
     # debbie "Actually, sweetie... I was thinking, maybe it's best I finish the shopping on my own today."
     debbie "其实，亲爱的……我觉得今天剩下的东西还是我自己买吧。"
 
-# game/src/plot/deb08.rpy:862
+# game/src/plot/deb08.rpy:856
 translate zh_hans deb08_shop2_f4c0268e:
 
     # anon "Oh?"
     anon "哦？"
 
-# game/src/plot/deb08.rpy:863
+# game/src/plot/deb08.rpy:857
 translate zh_hans deb08_shop2_57e6c745:
 
     # debbie "I'm sure there are things you'd rather be doing, besides helping your old lonely landlady carry groceries."
     debbie "除了帮你这个孤零零的老房东拎东西，你肯定还有别的事更想做。"
 
-# game/src/plot/deb08.rpy:864
+# game/src/plot/deb08.rpy:858
 translate zh_hans deb08_shop2_377f11ad:
 
     # anon f_worried "That's not-"
     anon f_worried "不是，我——"
 
-# game/src/plot/deb08.rpy:865
+# game/src/plot/deb08.rpy:859
 translate zh_hans deb08_shop2_80a9d3e5:
 
     # anon f_shy "I mean, I don't mind!"
     anon f_shy "我是说，我不介意留下！"
 
-# game/src/plot/deb08.rpy:866
+# game/src/plot/deb08.rpy:860
 translate zh_hans deb08_shop2_d306bfe2:
 
     # debbie "Will you be okay getting home on your own?"
     debbie "你自己回家没问题吗？"
 
-# game/src/plot/deb08.rpy:867
+# game/src/plot/deb08.rpy:861
 translate zh_hans deb08_shop2_7af5df99:
 
     # anon "Y-yeah, but I can stay if you-"
-    anon "嗯、嗯，可你要是——"
+    anon "没、没问题。不过我也可以留下来，要是你——"
 
-# game/src/plot/deb08.rpy:871
+# game/src/plot/deb08.rpy:865
 translate zh_hans deb08_shop2_580970a3:
 
     # debbie "Alright then, sweetie... I'll see you later this evening."
     debbie "那好，亲爱的……晚上见。"
 
-# game/src/plot/deb08.rpy:872
+# game/src/plot/deb08.rpy:866
 translate zh_hans deb08_shop2_c8f28f8b:
 
     # anon a_wave "O-okay."
     anon a_wave "好、好吧。"
 
-# game/src/plot/deb08.rpy:874
+# game/src/plot/deb08.rpy:868
 translate zh_hans deb08_shop2_94a9c844:
 
     # anon a_think e_s @ -m_talk "( Welp, that's not what I was expecting... )"
     anon a_think e_s @ -m_talk "（唉，这跟我想的可完全不一样……）"
 
-# game/src/plot/deb08.rpy:875
+# game/src/plot/deb08.rpy:869
 translate zh_hans deb08_shop2_1df472e4:
 
     # anon @ -m_talk "( ... That kiss must have made her uncomfortable. )"
     anon @ -m_talk "（……那个吻肯定让她不自在了吧。）"
 
-# game/src/plot/deb08.rpy:877
+# game/src/plot/deb08.rpy:871
 translate zh_hans deb08_shop2_34b83274:
 
     # anon a_side e_o @ -m_talk "( Man, just when I thought things were starting to go well. )"
     anon a_side e_o @ -m_talk "（唉，我还以为事情终于开始顺利了。）"
 
-# game/src/plot/deb08.rpy:886
+# game/src/plot/deb08.rpy:880
 translate zh_hans deb08_shop2_rails_e8a45f7c:
 
     # anon "( Nah, I should just head up front and wait for her to come out. )"
     anon "（算了，我还是去前面等她出来吧。）"
 
-# game/src/plot/deb08.rpy:887
+# game/src/plot/deb08.rpy:881
 translate zh_hans deb08_shop2_rails_de3ccfc9:
 
     # anon "( Man, what a great day! )"
     anon "（今天过得可真棒！）"
 
-# game/src/plot/deb08.rpy:895
+# game/src/plot/deb08.rpy:889
 translate zh_hans deb08_outro_d5883c8a:
 
     # mono "Despite my better judgement, I really wanted to show [saga.cast.debbie] that what had unfolded at the mall didn't need to make things awkward between us." with fade
     mono "尽管理智告诉我不该这么做，我还是很想让[saga.cast.debbie]明白，商场里发生的事不必让我们之间变得尴尬。" with fade
 
-# game/src/plot/deb08.rpy:896
+# game/src/plot/deb08.rpy:890
 translate zh_hans deb08_outro_704ef100:
 
     # mono "Though perhaps, in retrospect, surreptitiously staking out the garage and waiting for her to return was not the best course of action."
     mono "不过现在回头看，偷偷守在车库里等她回来，似乎也不是什么好主意。"
 
-# game/src/plot/deb08.rpy:904
+# game/src/plot/deb08.rpy:898
 translate zh_hans deb08_outro_reuse_8d202669:
 
     # anon "Hey, [saga.cast.debbie]."
     anon "嘿，[saga.cast.debbie]。"
 
-# game/src/plot/deb08.rpy:905
+# game/src/plot/deb08.rpy:899
 translate zh_hans deb08_outro_reuse_f7fa5651:
 
     # debbie @ e_e f_worried_surprised "Oh, umm..."
     debbie @ e_e f_worried_surprised "哦，嗯……"
 
-# game/src/plot/deb08.rpy:906
+# game/src/plot/deb08.rpy:900
 translate zh_hans deb08_outro_reuse_ad0b00e6:
 
     # debbie "... Hi, sweetie."
     debbie "……嗨，亲爱的。"
 
-# game/src/plot/deb08.rpy:908
+# game/src/plot/deb08.rpy:902
 translate zh_hans deb08_outro_reuse_87437289:
 
     # anon @ e_sw "Can I help with that?"
     anon @ e_sw "要我帮你拿吗？"
 
-# game/src/plot/deb08.rpy:909
+# game/src/plot/deb08.rpy:903
 translate zh_hans deb08_outro_reuse_699da12c:
 
     # debbie "No, that's alright."
     debbie "不用，我自己来就好。"
 
-# game/src/plot/deb08.rpy:911
+# game/src/plot/deb08.rpy:905
 translate zh_hans deb08_outro_reuse_90006254:
 
     # debbie "I've got it."
     debbie "我拿得动。"
 
-# game/src/plot/deb08.rpy:913
+# game/src/plot/deb08.rpy:907
 translate zh_hans deb08_outro_reuse_9e7a0de3:
 
     # anon a_surprised p_stand_away "You sure?"
     anon a_surprised p_stand_away "你确定？"
 
-# game/src/plot/deb08.rpy:919
+# game/src/plot/deb08.rpy:913
 translate zh_hans deb08_outro_reuse_35dc3211:
 
     # debbie "Yup."
     debbie "嗯。"
 
-# game/src/plot/deb08.rpy:920
+# game/src/plot/deb08.rpy:914
 translate zh_hans deb08_outro_reuse_077be6ef:
 
     # anon a_side "I'm really sorry about earlier, I didn't mean to-"
     anon a_side "刚才的事真的很抱歉，我没想——"
 
-# game/src/plot/deb08.rpy:921
+# game/src/plot/deb08.rpy:915
 translate zh_hans deb08_outro_reuse_cdbf7063:
 
     # debbie "What?"
     debbie "什么？"
 
-# game/src/plot/deb08.rpy:922
+# game/src/plot/deb08.rpy:916
 translate zh_hans deb08_outro_reuse_85d2fcbb:
 
     # anon "I said-"
     anon "我说——"
 
-# game/src/plot/deb08.rpy:923
+# game/src/plot/deb08.rpy:917
 translate zh_hans deb08_outro_reuse_036ed9ed:
 
     # debbie "Can't hear you sweetie..."
     debbie "听不见，亲爱的……"
 
-# game/src/plot/deb08.rpy:924
+# game/src/plot/deb08.rpy:918
 translate zh_hans deb08_outro_reuse_db2dde51:
 
     # debbie "... Let me put these groceries away, and get dinner started, okay?"
     debbie "……我先把这些东西收好，再开始做晚饭，好吗？"
 
-# game/src/plot/deb08.rpy:925
+# game/src/plot/deb08.rpy:919
 translate zh_hans deb08_outro_reuse_73b8684e:
 
     # anon a_think e_sw f_pensive p_stand @ -m_talk "..."
     anon a_think e_sw f_pensive p_stand @ -m_talk "……"
 
-# game/src/plot/deb08.rpy:926
+# game/src/plot/deb08.rpy:920
 translate zh_hans deb08_outro_reuse_f8b97c6c:
 
     # anon @ -m_talk "( I guess she doesn't wanna talk about it. )"
     anon @ -m_talk "（看来她不想谈这件事。）"
 
-# game/src/plot/deb08.rpy:927
+# game/src/plot/deb08.rpy:921
 translate zh_hans deb08_outro_reuse_bc3dc7fd:
 
     # anon a_side e_w f_worried @ -m_talk "( Better give her some space for now. )"
     anon a_side e_w f_worried @ -m_talk "（还是先给她一点空间吧。）"
 
-# game/src/plot/deb08.rpy:930
+# game/src/plot/deb08.rpy:924
 translate zh_hans deb08_outro_reuse_7a897090:
 
     # debbie "I'm good, sweetie, but thanks for the offer."
     debbie "我自己能行，亲爱的，不过还是谢谢你。"
 
-# game/src/plot/deb08.rpy:931
+# game/src/plot/deb08.rpy:925
 translate zh_hans deb08_outro_reuse_c9b92101:
 
     # anon a_side "Y-yeah, okay."
     anon a_side "好、好吧。"
 
-# game/src/plot/deb08.rpy:932
+# game/src/plot/deb08.rpy:926
 translate zh_hans deb08_outro_reuse_770f445b:
 
     # anon f_worried p_stand @ -m_talk "( I guess things are still awkward. )"
     anon f_worried p_stand @ -m_talk "（看来气氛还是很尴尬。）"
 
-# game/src/plot/deb08.rpy:933
+# game/src/plot/deb08.rpy:927
 translate zh_hans deb08_outro_reuse_e6e26f6d:
 
     # anon @ -m_talk "( I'd better give her more time. )"
@@ -2254,16 +2254,16 @@ translate zh_hans strings:
 
     # game/src/plot/deb08.rpy:376
     # game/src/plot/deb08.rpy:383
-    # game/src/plot/deb08.rpy:525
+    # game/src/plot/deb08.rpy:524
     old "Peek."
     new "偷看"
 
-    # game/src/plot/deb08.rpy:528
+    # game/src/plot/deb08.rpy:527
     old "Keep it respectful."
     new "规矩点"
 
     # game/src/plot/deb08.rpy:589
-    # game/src/plot/deb08.rpy:592
+    # game/src/plot/deb08.rpy:590
     old "I got this."
     new "我来吧"
 
@@ -2272,7 +2272,7 @@ translate zh_hans strings:
     old "Y-yeah..."
     new "是、是啊……"
 
-    # game/src/plot/deb08.rpy:589
+    # game/src/plot/deb08.rpy:587
     old "Why not?"
     new "有何不可？"
 

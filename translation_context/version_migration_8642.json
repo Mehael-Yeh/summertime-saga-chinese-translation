@@ -1,0 +1,353 @@
+{
+  "game_version": "21.0.0-wip.8642",
+  "date": "2026-12-02",
+  "previous_game_version": "21.0.0-wip.8194",
+  "source_archive_sha256": "a931fbd7616665d900a6f1302330dd2c01935b5e2a8836c324702a189fb20d3a",
+  "new_dialogue_ids": 2759,
+  "retired_dialogue_ids": [
+    "deb26_diane_d7c4e02e",
+    "deb_baby_belly_food2_e77c4a38",
+    "deb_laundry_merge_727eb2c0",
+    "deb_tv_boobjob4_0aa5c869",
+    "deb_tv_play3_fd517214",
+    "dia01_outro_8fda5e3f",
+    "dia01_outro_9f935ecf",
+    "ivy_toy_shop_intro1_035d147d",
+    "ivy_toy_shop_intro1_5503de7d",
+    "ivy_toy_shop_intro1_7305a7d9",
+    "ivy_toy_shop_intro1_c13ff846",
+    "ivy_toy_shop_intro1_dae15152",
+    "ivy_toy_shop_intro1_fced261f",
+    "ivy_toy_shop_outro_0f7ca385",
+    "ivy_toy_shop_outro_6e48366c",
+    "jen19_intro_jenny_795445be",
+    "jen26_intro_0df229ac",
+    "jen26_intro_19909f54",
+    "jen26_intro_34cff925",
+    "jen26_intro_5bd47c2d",
+    "jen26_intro_6dadeaeb",
+    "jos02_shop_josie_c28aa9d8",
+    "jos04_josie_c4f2613e",
+    "jos_lounge_merge_0ceb1fa4",
+    "mar_couch_noon2a_077700df",
+    "mar_door_maria_rails_1a0407ba",
+    "mel04_office4b_cd857a90",
+    "mel06_kevin_merge1_8a06647b",
+    "oli_stall_eda8d5f1",
+    "titomi_sushi_shop_intro1_338969e7",
+    "titomi_sushi_shop_intro1_562c4cc2",
+    "titomi_sushi_shop_intro1_984fbabb",
+    "zana_cinema_lobby_intro_13d8c8e6",
+    "zana_cinema_lobby_intro_96a14321",
+    "zana_cinema_lobby_outro_4d080678"
+  ],
+  "empty_extends": [
+    "deb25_bed3_e1f385a7",
+    "kas03_hall2_e1f385a7",
+    "kas03_hall2_e1f385a7_1",
+    "kas03_hall2_e1f385a7_2",
+    "mel_office_dance_e1f385a7",
+    "mel_office_dance_e1f385a7_1",
+    "mel_office_dance_e1f385a7_2",
+    "mel_office_dance_e1f385a7_3"
+  ],
+  "orphan": [],
+  "retired_review_items": [
+    {
+      "file": "tl/zh_hans/src/plot/deb26.rpy",
+      "item": {
+        "id": "deb26_diane_d7c4e02e",
+        "line": 694,
+        "pair_sha256": "dd04a2319f3371eadb6a7cf1302d6ecc0a863d9618f57c342949db48962fc6de"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/deb_baby.rpy",
+      "item": {
+        "id": "deb_baby_belly_food2_e77c4a38",
+        "line": 2545,
+        "pair_sha256": "e5bc8a9dadee248dfbd1d7f7861451b6a92f339cdde73fb7a8b1f5b22e279ae9"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/deb_laundry.rpy",
+      "item": {
+        "id": "deb_laundry_merge_727eb2c0",
+        "line": 1561,
+        "pair_sha256": "b7fc1ba193a6ef4ac56e94351c94485b3274272574b56ed0b7476dbc46e7b7a2"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/deb_tv.rpy",
+      "item": {
+        "id": "deb_tv_boobjob4_0aa5c869",
+        "line": 1249,
+        "pair_sha256": "2dbb4a64f38ecf25f6acd8c1e6d3ab0c417dae9cd24310660010552cd026134a"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/deb_tv.rpy",
+      "item": {
+        "id": "deb_tv_play3_fd517214",
+        "line": 3991,
+        "pair_sha256": "0f96a955ca973ff9ccc76a93a1ea6b1484c183e84af9b90fb062fbae1fa1340f"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/dia01.rpy",
+      "item": {
+        "id": "dia01_outro_9f935ecf",
+        "line": 493,
+        "pair_sha256": "4de4ffe3f6a966eb02194804f028fd9053afd834402fc7db9f958d819e9b95b7"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/dia01.rpy",
+      "item": {
+        "id": "dia01_outro_8fda5e3f",
+        "line": 499,
+        "pair_sha256": "a209e67f3b9cc1c5ca6b973dc4865756dd36d416b9cd3f0650b6620710f79a33"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_c13ff846",
+        "line": 19,
+        "pair_sha256": "e203fb3cfbf15c9525b892adb4778bc943195393f971dbc5e3e05c2c72287d0a"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_7305a7d9",
+        "line": 25,
+        "pair_sha256": "f35cd640d4b5d9bea7c33d5a733340db64c5cf3835af2a24f68549c5de1da0c8"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_5503de7d",
+        "line": 37,
+        "pair_sha256": "b51b40ac09c33f6e92e3452e41ce5a1205aade37a92037cd73efd720c2b510c8"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_dae15152",
+        "line": 43,
+        "pair_sha256": "1c6289834ac701c2119879ada89e958ab02408fc9e0eac81e63b9b63663572a4"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_fced261f",
+        "line": 55,
+        "pair_sha256": "0e5ec895a559d8f6cf83fb297b1a8934eec46e05a04448c3b8aa891b3bceec8b"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_intro1_035d147d",
+        "line": 61,
+        "pair_sha256": "e5b1f376f6aec755ed1e435b7e01aa38d65ee3edbde032c6ce16a9463fc46fc6"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_outro_6e48366c",
+        "line": 79,
+        "pair_sha256": "15f6062887e92314efc669cd75b5dca326b8ab3d77a90ec2a85cb62660040521"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "item": {
+        "id": "ivy_toy_shop_outro_0f7ca385",
+        "line": 85,
+        "pair_sha256": "a59f24f3ddf3e363007b7b99c050a29496d24296b516de5284999e7c06519517"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen19.rpy",
+      "item": {
+        "id": "jen19_intro_jenny_795445be",
+        "line": 31,
+        "pair_sha256": "c9bafe95f4bae121c2d02957c9c40d44eec9ae51bd26e00da0461ec73307c52e"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen26.rpy",
+      "item": {
+        "id": "jen26_intro_5bd47c2d",
+        "line": 115,
+        "pair_sha256": "96899a6ea1a1d57b4dda7a1ad039b42892862c3ef0eb259f2caf7bc7c3ab2027"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen26.rpy",
+      "item": {
+        "id": "jen26_intro_6dadeaeb",
+        "line": 121,
+        "pair_sha256": "c7db156e051ef9b17d1be69d0044f6adcd4b7f30c1a00f42e9712684c6928cff"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen26.rpy",
+      "item": {
+        "id": "jen26_intro_34cff925",
+        "line": 127,
+        "pair_sha256": "9895afd9da39dc41b5088b1fdc5840efb623a670b078d7898d40ba4c193c2e88"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen26.rpy",
+      "item": {
+        "id": "jen26_intro_0df229ac",
+        "line": 163,
+        "pair_sha256": "481a06f9fbc8fe6a49e7ec9b32d7d682554ef2fe8790eef02f7ca31330849201"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jen26.rpy",
+      "item": {
+        "id": "jen26_intro_19909f54",
+        "line": 175,
+        "pair_sha256": "6479445ce0d05ffd6e09567bb505b3d4429af945096793cd3ee6fdcb6984c324"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jos02.rpy",
+      "item": {
+        "id": "jos02_shop_josie_c28aa9d8",
+        "line": 1219,
+        "pair_sha256": "28807d909de182fee6f7998d4c77133e5cfef28c4fe1535744925757ad9adb38"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jos04.rpy",
+      "item": {
+        "id": "jos04_josie_c4f2613e",
+        "line": 1267,
+        "pair_sha256": "6c6a13c15e782aaac381663ef1e5cb8b927cac875445664e3233c1957dec5dee"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/jos_lounge.rpy",
+      "item": {
+        "id": "jos_lounge_merge_0ceb1fa4",
+        "line": 187,
+        "pair_sha256": "bf3c294f5e2807a216cf4783dbf3f3b1a327dfa2243422301a4e52adeec3aca2"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/mar_couch.rpy",
+      "item": {
+        "id": "mar_couch_noon2a_077700df",
+        "line": 3780,
+        "pair_sha256": "32d2160d3fd89f598daefa514a7666c6463d35ab9688d892064e49f1d30b4cb4"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/mar_door.rpy",
+      "item": {
+        "id": "mar_door_maria_rails_1a0407ba",
+        "line": 705,
+        "pair_sha256": "2cf92341f41cbf541ce3be53327b81c5f78505857fb22143b71f35bd538626fc"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/mel04.rpy",
+      "item": {
+        "id": "mel04_office4b_cd857a90",
+        "line": 880,
+        "pair_sha256": "0dd69f51d1f32f22a12553048d95f71a858baec3a874dfef50b69175f74947fe"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/mel06.rpy",
+      "item": {
+        "id": "mel06_kevin_merge1_8a06647b",
+        "line": 629,
+        "pair_sha256": "a60f4a0d54cc31fef3f9e7380d6e6ee6165a3b7e271c7b6b27e74848715a14a0"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/oli_stall.rpy",
+      "item": {
+        "id": "oli_stall_eda8d5f1",
+        "line": 59,
+        "pair_sha256": "2dbb4a64f38ecf25f6acd8c1e6d3ab0c417dae9cd24310660010552cd026134a"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/titomi.rpy",
+      "item": {
+        "id": "titomi_sushi_shop_intro1_984fbabb",
+        "line": 85,
+        "pair_sha256": "22d25c33a2e27ac16e5a9dfdf7dc2a9f7de8d7427d625c61e94c2ef79a73ac5d"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/titomi.rpy",
+      "item": {
+        "id": "titomi_sushi_shop_intro1_562c4cc2",
+        "line": 103,
+        "pair_sha256": "d7fadeaa761b40896aa38b15529ae3ce7de8a19d25b8837c35064b4abdb747c7"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/titomi.rpy",
+      "item": {
+        "id": "titomi_sushi_shop_intro1_338969e7",
+        "line": 109,
+        "pair_sha256": "aec0183fd87db724d95996defabcbe23022ed2e02efcc3230f4994c90ba98512"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/zana.rpy",
+      "item": {
+        "id": "zana_cinema_lobby_intro_13d8c8e6",
+        "line": 7,
+        "pair_sha256": "de4064e2d5f1a348e61eefbc3879e3e1b980f886b3ddc7d7d20e87c3ccb832da"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/zana.rpy",
+      "item": {
+        "id": "zana_cinema_lobby_intro_96a14321",
+        "line": 13,
+        "pair_sha256": "9d690814bbb5454e57d013ef07e0082de3c3b886323a8168f139a306e9144818"
+      }
+    },
+    {
+      "file": "tl/zh_hans/src/plot/zana.rpy",
+      "item": {
+        "id": "zana_cinema_lobby_outro_4d080678",
+        "line": 19,
+        "pair_sha256": "7bf01628e5bbd7c36b25362f7e3f41b5402b52a79c1accdbe47e93be30095f74"
+      }
+    }
+  ],
+  "previous_sentence_rules": [
+    {
+      "file": "tl/zh_hans/src/plot/dia01.rpy",
+      "source": "Why don't you come back tomorrow, and we'll continue where we left off?",
+      "target": "明天再来吧，咱们接着干，怎么样？",
+      "id": "dia01_outro_9f935ecf"
+    },
+    {
+      "file": "tl/zh_hans/src/plot/ivy.rpy",
+      "source": "I'm fine, thank you.",
+      "target": "不用了，谢谢。",
+      "id": "ivy_toy_shop_outro_6e48366c"
+    }
+  ],
+  "translation_files": 360,
+  "pairs": 43722
+}

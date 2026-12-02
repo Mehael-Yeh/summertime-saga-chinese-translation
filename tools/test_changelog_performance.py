@@ -19,7 +19,7 @@ class ChangelogPerformanceTests(unittest.TestCase):
             restart_interaction=lambda: self.restarts.append(True))
         namespace = {'renpy': api, '_preferences': self.preferences,
             '_ssct_logs_functools': functools, '_ssct_logs_re': re}
-        source = Path('tl/zh_hans/changelog_translation8194.rpy').read_text(encoding='utf8')
+        source = Path('tl/zh_hans/changelog_translation8642.rpy').read_text(encoding='utf8')
         code = source.split('init -1 python:\n', 1)[1].split('\ninit 1:', 1)[0]
         exec(textwrap.dedent(code), namespace)
         self.functions = namespace

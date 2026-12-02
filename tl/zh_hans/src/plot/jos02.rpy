@@ -1213,10 +1213,10 @@ translate zh_hans jos02_shop_josie_45d58b41:
     josie a_landline_talk_phone e_ssw "不，我不会。"
 
 # game/src/plot/jos02.rpy:391
-translate zh_hans jos02_shop_josie_c28aa9d8:
+translate zh_hans jos02_shop_josie_d2b5cdc7:
 
-    # josie "Nuh uh."
-    josie "不行。"
+    # josie "Nuh-uh."
+    josie "不。"
 
 # game/src/plot/jos02.rpy:394
 translate zh_hans jos02_shop_josie_8072e849:
@@ -1246,7 +1246,7 @@ translate zh_hans jos02_shop_josie_85f98922:
 translate zh_hans jos02_shop_josie_43c7474d:
 
     # josie f_horny "Oh, you wanna tell my manager, huh?"
-    josie f_horny "哦，要告诉我经理是吧？"
+    josie f_horny "哦，你要找我经理告状，是吧？"
 
 # game/src/plot/jos02.rpy:407
 translate zh_hans jos02_shop_josie_f1120210:
@@ -2116,7 +2116,7 @@ translate zh_hans jos02_jiang1_nyu_85016005:
 translate zh_hans jos02_jiang1_nyu_7c564cc0:
 
     # nyu a_nervous "She herp {accent=ko-kp}[saga.cast.nyu]{/accent} get {accent=ko-kp}[saga.cast.yoshi]{/accent} fired!"
-    nyu a_nervous "她要帮{accent=ko-kp}[saga.cast.nyu]{/accent}把{accent=ko-kp}[saga.cast.yoshi]{/accent}赶走！"
+    nyu a_nervous "她要帮{accent=ko-kp}[saga.cast.nyu]{/accent}把{accent=ko-kp}[saga.cast.yoshi]{/accent}从店里辞掉！"
 
 # game/src/plot/jos02.rpy:665
 translate zh_hans jos02_jiang1_nyu_42cd1096:
@@ -2368,7 +2368,7 @@ translate zh_hans jos02_jiang1_yoo_7d6a4b94:
 translate zh_hans jos02_jiang1_yoo_01bcde1a:
 
     # yoo a_nervous m_teeth "She herp {accent=ko-kp}[saga.cast.yoo]{/accent} get {accent=ko-kp}[saga.cast.yoshi]{/accent} fired!"
-    yoo a_nervous m_teeth "她要帮{accent=ko-kp}[saga.cast.yoo]{/accent}把{accent=ko-kp}[saga.cast.yoshi]{/accent}赶走！"
+    yoo a_nervous m_teeth "她要帮{accent=ko-kp}[saga.cast.yoo]{/accent}把{accent=ko-kp}[saga.cast.yoshi]{/accent}从店里辞掉！"
 
 # game/src/plot/jos02.rpy:739
 translate zh_hans jos02_jiang1_yoo_6ae1d698:

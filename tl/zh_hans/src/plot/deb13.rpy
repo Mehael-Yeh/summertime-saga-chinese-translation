@@ -2536,7 +2536,7 @@ translate zh_hans deb13_outro_merge_c9e98473:
 translate zh_hans deb13_outro_merge_f92a7bc6:
 
     # debbie f_shy "{i}*Sigh*{/i} I suppose it's okay, when it's just the two of us..."
-    debbie f_shy "{i}*叹气*{/i} 我想……只要只有我们两个人……"
+    debbie f_shy "{i}*叹气*{/i} 要是只有咱们俩，那倒也没什么……"
 
 # game/src/plot/deb13.rpy:1130
 translate zh_hans deb13_outro_merge_0d0c1c97:
@@ -2927,7 +2927,6 @@ translate zh_hans strings:
     new "真没别的办法了？"
 
     # game/src/plot/deb13.rpy:622
-    # game/src/plot/deb13.rpy:618
     old "To stick it to the man!"
     new "为了坑公司一把！"
 

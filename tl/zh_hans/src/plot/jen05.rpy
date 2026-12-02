@@ -222,7 +222,7 @@ translate zh_hans jen05_jenny_854fff95:
 
 
     # jenny e_s f_calm "The problem is, I've had this account active for a couple weeks now, and I've barely gotten any followers at all!"
-    jenny e_s f_calm "问题是，这账号我都开了好几个星期，结果根本没涨几个粉丝！"
+    jenny e_s f_calm "问题是，我这账号都开了两周左右了，结果根本没涨几个粉丝！"
 
 # game/src/plot/jen05.rpy:61
 translate zh_hans jen05_jenny_e3a51ed4:
@@ -417,7 +417,7 @@ translate zh_hans jen05_jenny_582a4d4f:
 
 
     # anon a_camera e_sw "When did you get a digital camera?!"
-    anon a_camera e_sw "你什么时候买的数码相机？！"
+    anon a_camera e_sw "你什么时候有数码相机了？！"
 
 # game/src/plot/jen05.rpy:122
 translate zh_hans jen05_jenny_54268372:
@@ -886,7 +886,7 @@ translate zh_hans jen05_jenny_photo4_4d67f61c:
 
 
     # anon a_think e_nw f_pensive @ -m_talk "( I wonder if I can get a copy of those photos somehow? )"
-    anon a_think e_nw f_pensive @ -m_talk "（不知道能不能想办法把那些照片弄到手？）"
+    anon a_think e_nw f_pensive @ -m_talk "（不知道有没有办法把那些照片拷一份回来？）"
 
 translate zh_hans strings:
 
@@ -911,7 +911,7 @@ translate zh_hans strings:
     old "Great!"
     new "很棒！"
 
-    # game/src/plot/jen05.rpy:217
+    # game/src/plot/jen05.rpy:218
     old "Well..."
     new "这个嘛……"
 

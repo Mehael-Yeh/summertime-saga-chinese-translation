@@ -52,7 +52,7 @@ translate zh_hans deb02_debbie_45c9986f:
 translate zh_hans deb02_debbie_c8146d94:
 
     # anon e_w "Is it working?"
-    anon e_w "有好受一点吗？"
+    anon e_w "那你好受点了吗？"
 
 # game/src/plot/deb02.rpy:17
 translate zh_hans deb02_debbie_d49815f0:
@@ -82,7 +82,7 @@ translate zh_hans deb02_debbie_f04f54d7:
 translate zh_hans deb02_debbie_ea9bef37:
 
     # debbie "... It's this one here that's giving me the most trouble."
-    debbie "……就剩这道最让我头疼。"
+    debbie "……就这道最让我头疼。"
 
 # game/src/plot/deb02.rpy:24
 translate zh_hans deb02_debbie_eb344c0f:
@@ -441,6 +441,6 @@ translate zh_hans strings:
     old "Fuzz."
     new "Fuzz"
 
-    # game/src/plot/deb02.rpy:33
+    # game/src/plot/deb02.rpy:34
     old "Dick."
     new "Dick"

@@ -190,7 +190,7 @@ translate zh_hans dia01_intro_merge_ac8b639f:
 translate zh_hans dia01_intro_merge_b18aa8ba:
 
     # diane e_w f_calm -m_laugh "Come on back if you find one, and we'll get started."
-    diane e_w f_calm -m_laugh "如果你找到了就回来，我们开始吧。"
+    diane e_w f_calm -m_laugh "找到了就拿过来，咱们再开工。"
 
 # game/src/plot/dia01.rpy:62
 translate zh_hans dia01_shovel_diane_aface005:
@@ -400,7 +400,7 @@ translate zh_hans dia01_outro_30234b9a:
 translate zh_hans dia01_outro_ba7986d2:
 
     # anon "I guess I have a lot to learn about vegetables..."
-    anon "我想我对蔬菜还有很多要学的……"
+    anon "看来种菜这事，我还有得学……"
 
 # game/src/plot/dia01.rpy:142
 translate zh_hans dia01_outro_3176ee7a:
@@ -412,7 +412,7 @@ translate zh_hans dia01_outro_3176ee7a:
 translate zh_hans dia01_outro_95fc00c8:
 
     # diane "I can teach you everything there is to know about gardening."
-    diane "我可以教你关于园艺的一切。"
+    diane "园艺上的事，我都能教你。"
 
 # game/src/plot/dia01.rpy:144
 translate zh_hans dia01_outro_6234445a:
@@ -460,7 +460,7 @@ translate zh_hans dia01_outro_6a24a8ac:
 translate zh_hans dia01_outro_806b87d5:
 
     # anon "You should totally do that, [saga.cast.diane]!"
-    anon "你应该去做的，[saga.cast.diane]！"
+    anon "那就开个农场吧，[saga.cast.diane]！"
 
 # game/src/plot/dia01.rpy:152
 translate zh_hans dia01_outro_8dd83bab:
@@ -487,16 +487,16 @@ translate zh_hans dia01_outro_35f93b36:
     diane e_b f_shy m_laugh @ -m_talk "谢谢你今天的帮助！"
 
 # game/src/plot/dia01.rpy:157
-translate zh_hans dia01_outro_9f935ecf:
+translate zh_hans dia01_outro_ed2b9123:
 
-    # diane e_w f_calm -m_laugh "Why don't you come back tomorrow, and we'll continue where we left off?"
-    diane e_w f_calm -m_laugh "明天再来吧，咱们接着干，怎么样？"
+    # diane e_w f_calm -m_laugh "Come back soon, and we'll continue where we left off?"
+    diane e_w f_calm -m_laugh "早点再来，我们接着干，好吗？"
 
 # game/src/plot/dia01.rpy:158
-translate zh_hans dia01_outro_8fda5e3f:
+translate zh_hans dia01_outro_7b0c80ba:
 
-    # anon "Alright, I'll see you tomorrow then."
-    anon "好的，那明天见。"
+    # anon "Alright, I'll see you soon then."
+    anon "好，那回头见。"
 
 # game/src/plot/dia01.rpy:159
 translate zh_hans dia01_outro_6d132dc6:

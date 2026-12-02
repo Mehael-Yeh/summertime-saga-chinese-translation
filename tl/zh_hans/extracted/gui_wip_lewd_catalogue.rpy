@@ -44,3 +44,7 @@ translate zh_hans strings:
     # game/lib/saga/util/catalogue.py
     old "Catalogue locked"
     new "目录已锁定"
+
+    # game/saga/init/wip.py; 8642
+    old "{i}Visit the Cupid store on Monday, Wednesday, or Friday evening.{/i}"
+    new "{i}在周一、周三或周五晚上去丘比特。{/i}"

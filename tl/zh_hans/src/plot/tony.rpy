@@ -258,7 +258,7 @@ translate zh_hans tony_pizza_shop_outro1_f74ebcff:
 
 
     # tony a_point_up "We got more than just pizza, y'know!"
-    tony a_point_up "你知道，我们这儿可不只卖披萨！"
+    tony a_point_up "我们这儿可不光卖披萨啊！"
 
 # game/src/plot/tony.rpy:263
 translate zh_hans tony_pizza_shop_outro1_f94997d7:
@@ -376,18 +376,18 @@ translate zh_hans tony_pizza_shop_outro5_c029dbb3:
 translate zh_hans strings:
 
 
-    # game/src/plot/tony.rpy:127
+    # game/src/plot/tony.rpy:135
     old "Milk."
     new "牛奶"
 
-    # game/src/plot/tony.rpy:130
+    # game/src/plot/tony.rpy:138
     old "Bike."
     new "自行车"
 
-    # game/src/plot/tony.rpy:133
+    # game/src/plot/tony.rpy:141
     old "Trial."
     new "试送"
 
-    # game/src/plot/tony.rpy:136
+    # game/src/plot/tony.rpy:144
     old "Vehicle."
     new "车子"

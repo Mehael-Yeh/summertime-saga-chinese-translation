@@ -19,6 +19,7 @@
 
 ## translation_context输出契约
 
+- 写入前按[index.md 的各文件固定写法](index.md#各文件的固定写法)选择主题和条目格式；不得把定译或场景笔记插在流程列表前。
 - 按`index.md`的分工回写现有主题：通用规则到style_guide，定译到terminology及适用的机器规则，人物/路线到characters/storylines，当前文件状态到manual_review，修订与证据到extracted_language_review，批次历史到progress。
 - 除progress的进度摘要和日期批次外，不在规范/角色/剧情文件末尾堆日期章节；更新对应主题正文。新建长期文件须登记index；一次性队列和中间产物放忽略的临时目录，结论归档后不留下重复待办。
 - Markdown标题、段落及不同块之间隔一行；相邻列表条目和表格行连续排列；禁止随意跳行。代码块内部、嵌套列表缩进及源文引用保持原样。

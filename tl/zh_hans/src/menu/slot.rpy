@@ -63,4 +63,3 @@ translate zh_hans strings:
     old "[saga.cast.anon] - Day [saga.time.date]"
     new "[saga.cast.anon] - 第[saga.time.date]天"
     # game/src/menu/slot.rpy:157
-    # game/src/menu/slot.rpy:157

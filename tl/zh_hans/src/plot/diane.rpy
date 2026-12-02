@@ -63,6 +63,5 @@ translate zh_hans strings:
     new "[saga.cast.debbie]"
 
     # game/src/plot/diane.rpy:14
-    # game/src/plot/diane.rpy:14
     old "Wages. ($[saga.prop.diane_plot.owed:,])"
     new "工钱 ($[saga.prop.diane_plot.owed:,])"

@@ -1012,7 +1012,7 @@ translate zh_hans mar_baby_meet_ce7e2b4d:
 translate zh_hans mar_baby_meet_844f193c:
 
     # maria "Tsk, [saga.cast.tony]! Watch your fuckin' mouth!"
-    maria "啧，[saga.cast.tony]！嘴巴放干净点！"
+    maria "啧，[saga.cast.tony]！你他妈说话干净点！"
 
 # game/src/plot/mar_baby.rpy:541
 translate zh_hans mar_baby_meet_14ac2cb7:
@@ -1185,7 +1185,7 @@ translate zh_hans mar_baby_meet_03949ad8:
 translate zh_hans mar_baby_meet_ce01fca2:
 
     # maria "I can't believe I'm actually holding my children right now..."
-    maria "真不敢相信，我现在居然正抱着自己的孩子……"
+    maria "真不敢相信，我怀里这两个孩子竟然都是我的……"
 
 # game/src/plot/mar_baby.rpy:606
 translate zh_hans mar_baby_meet_49378498:
@@ -1300,7 +1300,7 @@ translate zh_hans mar_baby_meet_87799fd0:
 
 
     # tony "I imagine he'll grow up to be quite the lady-killer, eh?!"
-    tony "我猜他长大了会是个大情种，对吧？！"
+    tony "我看他长大了，不知道要迷倒多少姑娘呢，是不是？！"
 
 # game/src/plot/mar_baby.rpy:648
 translate zh_hans mar_baby_meet_7c474749:
@@ -1442,7 +1442,7 @@ translate zh_hans mar_baby_meet_4275956f:
 
 
     # anon "I'm your godfather, [saga.cast.anon]."
-    anon "我是你的教父，[saga.cast.anon]。"
+    anon "我叫[saga.cast.anon]，以后就叫我教父吧。"
 
 # game/src/plot/mar_baby.rpy:704
 translate zh_hans mar_baby_meet_b0b9b39e:
@@ -1521,7 +1521,7 @@ translate zh_hans mar_baby_meet_26cd337d:
 translate zh_hans mar_baby_meet_06948d7d:
 
     # tony "We'll be deliverin' pizza again before ya know it!"
-    tony "等你回过神来，我们就又能去送披萨了！"
+    tony "用不了多久，咱们就又能一起送披萨啦！"
 
 # game/src/plot/mar_baby.rpy:731
 translate zh_hans mar_baby_meet_1a3a9431:
@@ -2545,7 +2545,7 @@ translate zh_hans mar_baby_post_intro_508ba3a9:
 translate zh_hans mar_baby_post_intro_216f2eec:
 
     # maria "He was good stuck and there was nothin' for it."
-    maria "他卡得死死的，一点办法也没有。"
+    maria "那头熊卡得死死的，怎么也出不来。"
 
 # game/src/plot/mar_baby.rpy:1210
 translate zh_hans mar_baby_post_intro_c74da6f2:
@@ -2615,7 +2615,6 @@ translate zh_hans strings:
     new "你还好吗？"
 
     # game/src/plot/mar_baby.rpy:386
-    # game/src/plot/mar_baby.rpy:378
     old "Take the apron off?"
     new "把围裙脱掉？"
 

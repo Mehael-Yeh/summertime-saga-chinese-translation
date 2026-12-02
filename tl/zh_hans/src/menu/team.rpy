@@ -30,10 +30,10 @@ translate zh_hans strings:
     old "PLAYTESTERS"
     new "测试玩家"
 
-    # game/src/menu/team.rpy:59
+    # game/src/menu/team.rpy:60
     old "CONTRIBUTORS"
     new "贡献者"
 
-    # game/src/menu/team.rpy:70
+    # game/src/menu/team.rpy:71
     old "Patrons"
     new "支持者"

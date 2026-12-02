@@ -26,7 +26,7 @@ translate zh_hans mel_office_44f7d8ec:
 # game/src/plot/mel_office.rpy:25
 translate zh_hans mel_office_a34b97bb:
     # melody "Let's see who can get out of their clothes the quickest!"
-    melody "看看咱们谁先脱光衣服！"
+    melody "比比看，咱俩谁先脱完！"
 
 # game/src/plot/mel_office.rpy:29
 translate zh_hans mel_office_538dd236:
@@ -491,6 +491,5 @@ translate zh_hans strings:
     new "跳舞"
 
     # game/src/plot/mel_office.rpy:17
-    # game/src/plot/mel_office.rpy:16
     old "Right to it."
     new "直奔主题"

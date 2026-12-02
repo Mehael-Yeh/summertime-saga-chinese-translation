@@ -1,4 +1,4 @@
-"""Check/fix context layout only; never certify translation or gameplay quality."""
+"""Check context layout and section form; fix whitespace only."""
 from __future__ import annotations
 
 import argparse
@@ -70,12 +70,43 @@ def reject_constant(value):
     raise ValueError(f'invalid JSON constant: {value}')
 
 
+def check_writing_contract(path: Path, text: str) -> None:
+    """Check section form, never rewrite a term or infer its meaning."""
+    layouts = {
+        ('terminology.md', '重复术语复查机制'): 'bullets',
+        ('terminology.md', 'Kassy 线：通灵与捉鬼装备'): 'term_table',
+        ('terminology.md', '无线电通话'): 'term_table',
+        ('style_guide.md', '每文件工作流'): 'steps_first',
+    }
+    section = None
+    first = True
+    for n, line in enumerate(text.splitlines(), 1):
+        heading = re.fullmatch(r'#{1,6} (.+)', line)
+        if heading:
+            section = layouts.get((path.name, heading[1]))
+            first = True
+        elif section and line.strip():
+            if section == 'bullets':
+                valid = line.startswith('- ')
+            elif section == 'steps_first':
+                valid = not first or line.startswith('1. ')
+            elif first:
+                valid = line == '| 英文 | 统一中文 | 适用语境 |'
+            else:
+                valid = (line.count('|') == 4 and line.startswith('|') and line.endswith('|')
+                         and (line.startswith('| `') or bool(re.fullmatch(r'\|(?:\s*:?-{3,}:?\s*\|){3}', line))))
+            if not valid:
+                raise ValueError(f'{path.name}:{n}: 条目体例不符，请按 index.md 的固定写法手动归位')
+            first = False
+
+
 def expected_bytes(path: Path, raw: bytes) -> bytes:
     text = raw.decode('utf-8-sig')
     if path.suffix == '.json':
         data = json.loads(text, object_pairs_hook=unique_object, parse_constant=reject_constant)
         formatted = json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + '\n'
     else:
+        check_writing_contract(path, text)
         formatted = markdown_layout(text)
         original = [line.rstrip() for line in text.splitlines() if line.strip()]
         result = [line.rstrip() for line in formatted.splitlines() if line.strip()]
@@ -104,7 +135,7 @@ def check_directory(directory: Path, fix: bool = False) -> int:
         print(f'{"FIX" if fix else "FORMAT"}: {path.name}')
         if fix:
             path.write_bytes(expected)
-    print(f'Context format: {len(paths)} files; {len(pending)} {"fixed" if fix else "mismatch(es)"}. Layout only.')
+    print(f'Context format: {len(paths)} files; {len(pending)} {"fixed" if fix else "mismatch(es)"}. Layout and section form only.')
     return 0 if fix or not pending else 1
 
 

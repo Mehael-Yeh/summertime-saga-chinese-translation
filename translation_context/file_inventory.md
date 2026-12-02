@@ -1,8 +1,6 @@
 # plot 文件清单
 
-当前清单对应8194翻译源码；有效节点以官方归档引擎为准。全库347个翻译文件、40888组英中对应，37256个有效对白节点；无孤立节点或非空原文遗漏。5个本体空白extend不生成译文；本体TODO开发标识和鸣谢页用户名例外见`english_residuals.md`。后半部分审校覆盖记录保留历史口径，不能当作8194新增内容的逐场验收。
-
-更新时间：2026-10-05
+更新时间：2026-12-02
 
 用途与维护方式见[index.md](index.md)。
 
@@ -10,9 +8,11 @@
 
 ## 总览
 
-- `tl/zh_hans/src/plot` 下共有 **273** 个 `.rpy` 文件。
-- 共包含 **37,234** 个对白翻译块和 **378** 组 `old/new` 字符串。
-- 数字连续序列无缺号：`ano01-16`、`bar01-06`、`deb01-27`、`dia01-02`、`jen01-28`、`jud01-02`、`mar01-02`、`mel01-06`、`tin01-02`、`tor01-06`、`viv01-05`、`jos01-05`、`nyu01`。
+8642全库共360个翻译文件、43722组英中对应。下列统计仅限plot目录；历史审校不覆盖新增场景。节点差异见[8642迁移记录](version_migration_8642.json)。
+
+- `tl/zh_hans/src/plot` 下共有 **286** 个 `.rpy` 文件。
+- 共包含 **39,955** 个对白翻译块和 **404** 组 `old/new` 字符串。
+- 数字连续序列无缺号：`ano01-16`、`bar01-06`、`deb01-27`、`dia01-02`、`jen01-28`、`jud01-02`、`mar01-02`、`mel01-06`、`tin01-02`、`tor01-06`、`viv01-05`、`jos01-05`、`kas01-05`、`nyu01`。
 - 未发现内容完全相同的重复文件。是否存在废弃场景不能仅凭文件名判断，需结合游戏原始脚本和实际跳转关系确认。
 
 ## 序章/教程
@@ -40,7 +40,7 @@
 | `ano12.rpy` | 31 | 4 | 1 | anon |
 | `ano13.rpy` | 3784 | 539 | 2 | anon、tony、tina、maria、becca、missy、mono |
 | `ano14.rpy` | 475 | 78 | 1 | anon、maria、tony |
-| `ano15.rpy` | 5225 | 753 | 3 | tony、anon、maria、mono |
+| `ano15.rpy` | 5237 | 755 | 3 | tony、anon、maria、mono |
 | `ano16.rpy` | 314 | 52 | 0 | tony、anon、maria |
 
 ## Debbie线
@@ -59,7 +59,7 @@
 | `deb10.rpy` | 529 | 88 | 0 | anon、jenny、debbie |
 | `deb11.rpy` | 530 | 88 | 0 | anon、jenny、debbie |
 | `deb12.rpy` | 801 | 131 | 3 | anon、debbie、jenny |
-| `deb13.rpy` | 2936 | 486 | 4 | anon、debbie、josie、jiang、mono |
+| `deb13.rpy` | 2935 | 486 | 4 | anon、debbie、josie、jiang、mono |
 | `deb14.rpy` | 1181 | 193 | 5 | anon、debbie |
 | `deb15.rpy` | 252 | 40 | 2 | anon、debbie |
 | `deb16.rpy` | 1688 | 281 | 0 | anon、debbie、hym、lsd、jenny、mono |
@@ -72,14 +72,14 @@
 | `deb23.rpy` | 3983 | 659 | 6 | anon、debbie、kassy、mono、TODO、more |
 | `deb24.rpy` | 2054 | 342 | 0 | debbie、anon、diane、mono |
 | `deb25.rpy` | 2570 | 428 | 0 | debbie、anon、lsd、hym、mono |
-| `deb26.rpy` | 5754 | 851 | 7 | anon、debbie、diane、titomi、hana、kassy、mono、jenny |
+| `deb26.rpy` | 5753 | 851 | 7 | anon、debbie、diane、titomi、hana、kassy、mono、jenny |
 | `deb27.rpy` | 799 | 133 | 0 | debbie、anon |
 
 ## Debbie支线/场景
 
 | 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
 |---|---:|---:|---:|---|
-| `deb_baby.rpy` | 4611 | 757 | 16 | anon、debbie、jenny、diane、micoe、mono |
+| `deb_baby.rpy` | 4609 | 757 | 16 | anon、debbie、jenny、diane、micoe、mono |
 | `deb_island.rpy` | 924 | 152 | 2 | debbie、anon |
 | `deb_kitchen.rpy` | 1232 | 204 | 1 | debbie、anon、jenny、mono |
 | `deb_laundry.rpy` | 2002 | 332 | 2 | debbie、anon、mono |
@@ -92,7 +92,7 @@
 | `deb_sleep.rpy` | 263 | 42 | 2 | anon、debbie |
 | `deb_tv.rpy` | 4583 | 760 | 5 | debbie、anon、hym、mono、lsd |
 | `deb_utility.rpy` | 79 | 13 | 0 | debbie、anon |
-| `deb_visit.rpy` | 1776 | 294 | 2 | debbie、anon、mono |
+| `deb_visit.rpy` | 1775 | 294 | 2 | debbie、anon、mono |
 | `debbie_attic.rpy` | 25 | 4 | 0 | mono、anon |
 | `debbie_bed1.rpy` | 25 | 4 | 0 | anon |
 | `debbie_bed2.rpy` | 43 | 7 | 0 | anon |
@@ -134,7 +134,7 @@
 | `jen23.rpy` | 1238 | 206 | 0 | jenny、anon |
 | `jen24.rpy` | 1998 | 329 | 5 | jenny、anon、debbie、mono |
 | `jen25.rpy` | 386 | 64 | 0 | anon、jenny、debbie、mono |
-| `jen26.rpy` | 2696 | 449 | 0 | anon、jenny、zana、mono |
+| `jen26.rpy` | 2708 | 451 | 0 | anon、jenny、zana、mono |
 | `jen27.rpy` | 386 | 64 | 0 | anon、debbie、jenny |
 | `jen28.rpy` | 968 | 160 | 1 | jenny、anon |
 
@@ -142,7 +142,7 @@
 
 | 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
 |---|---:|---:|---:|---|
-| `jen_baby.rpy` | 6284 | 918 | 11 | jenny、anon、debbie、diane、micoe、extend、mono |
+| `jen_baby.rpy` | 6282 | 918 | 11 | jenny、anon、debbie、diane、micoe、extend、mono |
 | `jen_cam.rpy` | 1172 | 195 | 0 | jenny、anon、mono、extend |
 | `jen_deal.rpy` | 43 | 7 | 0 | jenny、anon |
 | `jen_finger.rpy` | 576 | 94 | 2 | jenny、anon |
@@ -169,7 +169,7 @@
 |---|---:|---:|---:|---|
 | `diane_lobby.rpy` | 19 | 3 | 0 | anon |
 | `diane_plot.rpy` | 68 | 11 | 0 | anon、diane |
-| `diane.rpy` | 68 | 8 | 4 | diane、anon |
+| `diane.rpy` | 67 | 8 | 4 | diane、anon |
 
 ## 酒吧线
 
@@ -193,11 +193,11 @@
 
 | 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
 |---|---:|---:|---:|---|
-| `mar_baby.rpy` | 2627 | 392 | 3 | anon、maria、tony、micoe |
+| `mar_baby.rpy` | 2626 | 392 | 3 | anon、maria、tony、micoe |
 | `mar_cook.rpy` | 337 | 66 | 2 | maria、anon |
 | `mar_couch.rpy` | 3930 | 636 | 0 | maria、tony、anon、mono |
 | `mar_dark.rpy` | 2581 | 368 | 1 | tony、maria、anon |
-| `mar_door.rpy` | 705 | 141 | 0 | maria、anon、mono |
+| `mar_door.rpy` | 706 | 141 | 0 | maria、anon、mono |
 | `mar_kitchen.rpy` | 230 | 38 | 0 | anon、maria |
 | `mar_pantry.rpy` | 449 | 90 | 0 | maria、anon、extend |
 | `maria_lounge.rpy` | 75 | 13 | 0 | anon、maria、TODO |
@@ -210,9 +210,9 @@
 | `mel01.rpy` | 1886 | 314 | 0 | anon、melody、judith、erik、mono、ursula、more、tyrone |
 | `mel02.rpy` | 3265 | 473 | 0 | anon、eve、erik、melody、roxxy、kevin、annie、tammy |
 | `mel03.rpy` | 971 | 148 | 0 | anon、melody、ursula、kevin、eve、annie、mono、more |
-| `mel04.rpy` | 910 | 182 | 0 | anon、melody、eve、tyrone、ursula、chad、mono、chico |
+| `mel04.rpy` | 911 | 182 | 0 | anon、melody、eve、tyrone、ursula、chad、mono、chico |
 | `mel05.rpy` | 1390 | 278 | 0 | anon、erik、kevin、eve、mono、melody、more |
-| `mel06.rpy` | 1685 | 337 | 0 | anon、melody、eve、kevin、mono、annie、ursula、more |
+| `mel06.rpy` | 1686 | 337 | 0 | anon、melody、eve、kevin、mono、annie、ursula、more |
 
 ## Tina线
 
@@ -229,7 +229,7 @@
 | `tin_cubicle.rpy` | 7 | 1 | 0 | anon |
 | `tin_dusk.rpy` | 996 | 166 | 0 | tina、anon |
 | `tin_vault.rpy` | 1230 | 203 | 2 | tina、anon、liu、tim |
-| `tina_lounge.rpy` | 219 | 30 | 3 | anon、tina、TODO |
+| `tina_lounge.rpy` | 218 | 30 | 3 | anon、tina、TODO |
 | `tina.rpy` | 255 | 36 | 1 | tina、anon |
 
 ## Tori线
@@ -287,6 +287,17 @@
 | `jos_shop.rpy` | 109 | 18 | 0 | josie、anon |
 | `jos_table.rpy` | 691 | 115 | 0 | josie、anon、extend |
 
+## Kassy线
+
+| 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
+|---|---:|---:|---:|---|
+| `kas01.rpy` | 2143 | 357 | 0 | kassy、anon、judith |
+| `kas02.rpy` | 5302 | 871 | 18 | kassy、anon、zana |
+| `kas03.rpy` | 2340 | 388 | 2 | anon、rowan、kassy |
+| `kas04.rpy` | 4601 | 766 | 1 | anon、kassy、lily |
+| `kas04_tmp.rpy` | 138 | 23 | 0 | anon、kassy、tutor |
+| `kas05.rpy` | 1734 | 287 | 2 | anon、kassy、judith |
+
 ## Judith线
 
 | 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
@@ -298,6 +309,13 @@
 
 | 文件 | 行数 | 翻译块 | old/new | 主要说话人（推定） |
 |---|---:|---:|---:|---|
+| `toy_shop.rpy` | 12 | 2 | 0 | anon |
+| `store_aisle.rpy` | 12 | 2 | 0 | anon |
+| `jez01.rpy` | 42 | 7 | 0 | kassy、anon |
+| `gift_shop.rpy` | 6 | 1 | 0 | anon |
+| `gift_broom.rpy` | 6 | 1 | 0 | anon |
+| `comic_shop.rpy` | 12 | 2 | 0 | anon |
+| `coffee_shop.rpy` | 12 | 2 | 0 | anon |
 | `ang.rpy` | 48 | 6 | 2 | anon、ang |
 | `annie.rpy` | 88 | 13 | 2 | anon、annie |
 | `anon_chair.rpy` | 31 | 5 | 0 | anon |
@@ -323,19 +341,19 @@
 | `erik.rpy` | 79 | 8 | 7 | anon、erik |
 | `eve.rpy` | 274 | 43 | 3 | eve、anon |
 | `gym_workout.rpy` | 13 | 2 | 0 | anon |
-| `hana.rpy` | 376 | 58 | 8 | hana、anon |
+| `hana.rpy` | 380 | 58 | 9 | hana、anon |
 | `helen_bed1_scope.rpy` | 49 | 8 | 0 | anon |
 | `helen_bed2_scope.rpy` | 103 | 17 | 0 | anon |
 | `helen_lobby.rpy` | 13 | 2 | 0 | anon |
 | `ind_stall.rpy` | 84 | 17 | 0 | anon、indira |
-| `ivy.rpy` | 102 | 15 | 2 | ivy、anon |
+| `ivy.rpy` | 108 | 16 | 2 | ivy、anon |
 | `jane.rpy` | 46 | 3 | 6 | jane、anon |
 | `jos_trade.rpy` | 837 | 133 | 9 | josie、anon |
 | `josie.rpy` | 211 | 32 | 4 | josie、anon |
 | `jud_stall.rpy` | 553 | 92 | 0 | judith、anon |
 | `judith.rpy` | 123 | 18 | 3 | judith、anon |
 | `june.rpy` | 71 | 10 | 2 | anon、june |
-| `kassy.rpy` | 77 | 11 | 2 | kassy、anon |
+| `kassy.rpy` | 85 | 11 | 4 | kassy、anon |
 | `kevin.rpy` | 151 | 25 | 0 | kevin、anon |
 | `key_school.rpy` | 25 | 4 | 0 | anon |
 | `konty.rpy` | 217 | 36 | 0 | konty、anon |
@@ -346,7 +364,7 @@
 | `liu.rpy` | 101 | 15 | 2 | liu、anon |
 | `mall_booth.rpy` | 25 | 4 | 0 | anon |
 | `mall_hall1.rpy` | 17 | 1 | 2 | anon |
-| `mel_office.rpy` | 496 | 97 | 2 | melody、anon |
+| `mel_office.rpy` | 495 | 97 | 2 | melody、anon |
 | `melody.rpy` | 164 | 23 | 2 | melody、anon |
 | `mia.rpy` | 61 | 9 | 1 | anon、mia |
 | `micoe.rpy` | 36 | 4 | 2 | anon、micoe |
@@ -355,7 +373,7 @@
 | `misc_toad.rpy` | 7 | 1 | 0 | anon |
 | `misc_towel.rpy` | 13 | 2 | 0 | anon |
 | `note_tori.rpy` | 19 | 3 | 0 | anon |
-| `oli_stall.rpy` | 364 | 73 | 0 | olivia、anon |
+| `oli_stall.rpy` | 365 | 73 | 0 | olivia、anon |
 | `photo_debbie_diane.rpy` | 13 | 2 | 0 | anon |
 | `pie_stall.rpy` | 139 | 28 | 0 | anon、pietro |
 | `pizza_boxes.rpy` | 272 | 45 | 0 | anon、maria、tony |
@@ -373,7 +391,7 @@
 | `school_pa.rpy` | 614 | 102 | 0 | pa、anon |
 | `specs_judith.rpy` | 13 | 2 | 0 | anon |
 | `sue_stall.rpy` | 49 | 10 | 0 | anon、sue |
-| `sushi_shop.rpy` | 13 | 2 | 0 | anon |
+| `sushi_shop.rpy` | 25 | 4 | 0 | anon |
 | `tammy_bed1_scope.rpy` | 103 | 17 | 0 | anon |
 | `tammy_bed2_scope.rpy` | 163 | 27 | 0 | anon |
 | `tammy_lobby.rpy` | 25 | 4 | 0 | anon |
@@ -392,7 +410,7 @@
 | `viv.rpy` | 157 | 23 | 4 | viv、anon |
 | `yoo.rpy` | 280 | 44 | 3 | yoo、anon |
 | `yoshi.rpy` | 83 | 12 | 2 | yoshi、anon |
-| `zana.rpy` | 31 | 5 | 0 | zana、anon |
+| `zana.rpy` | 61 | 10 | 0 | zana、anon |
 | `costume_vest.rpy` | 13 | 2 | 0 | anon |
 | `jiang.rpy` | 163 | 24 | 4 | jiang、anon |
 | `nyu.rpy` | 13 | 2 | 0 | TODO |
