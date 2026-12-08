@@ -125,9 +125,9 @@ translate zh_hans kas04_intro_69f5d154:
     anon a_pocket e_w f_tired_happy @ -m_talk "（怎么就没一件省心的事呢？）"
 
 # game/src/plot/kas04.rpy:49
-translate zh_hans kas04_shop1_cfe1f398:
+translate zh_hans kas04_shop1_264dabdf:
 
-    # kassy "Another séance, maybe?"
+    # kassy "Another seance, maybe?"
     kassy "要不再招一次魂？"
 
 # game/src/plot/kas04.rpy:50
@@ -149,9 +149,9 @@ translate zh_hans kas04_shop1_23063a24:
     lily f_annoyed @ -m_talk "……"
 
 # game/src/plot/kas04.rpy:53
-translate zh_hans kas04_shop1_42963188:
+translate zh_hans kas04_shop1_01a5a971:
 
-    # kassy "She did respond when there was five of us."
+    # kassy "She did respond when there were five of us."
     kassy "上次我们五个人一起，她确实有反应啊。"
 
 # game/src/plot/kas04.rpy:55
@@ -167,9 +167,9 @@ translate zh_hans kas04_shop1_3b746a67:
     kassy "我知道，可——"
 
 # game/src/plot/kas04.rpy:57
-translate zh_hans kas04_shop1_f51a7bee:
+translate zh_hans kas04_shop1_2d06f819:
 
-    # lily a_wave "No buts [saga.cast.kassy]!"
+    # lily a_wave "No buts, [saga.cast.kassy]!"
     lily a_wave "别可是了，[saga.cast.kassy]！"
 
 # game/src/plot/kas04.rpy:58
@@ -317,9 +317,9 @@ translate zh_hans kas04_shop1_3f6aa004:
     kassy a_calm_down f_worried "不，我不是那个意——"
 
 # game/src/plot/kas04.rpy:112
-translate zh_hans kas04_shop1_67596d60:
+translate zh_hans kas04_shop1_2e7ba137:
 
-    # lily "The theater is already on it's last legs!"
+    # lily "The theater is already on its last legs!"
     lily "影院都快撑不下去了！"
 
 # game/src/plot/kas04.rpy:114
@@ -407,9 +407,9 @@ translate zh_hans kas04_shop1_f2b8548a:
     zana "四套质子背包，各配一把中子枪，还有一个{i}贵得要命{/i}的缪子捕鬼器。"
 
 # game/src/plot/kas04.rpy:153
-translate zh_hans kas04_shop1_314beba9:
+translate zh_hans kas04_shop1_81516e04:
 
-    # anon "Could you translate any of that into english?"
+    # anon "Could you translate any of that into English?"
     anon "能说点我听得懂的吗？"
 
 # game/src/plot/kas04.rpy:160
@@ -1121,9 +1121,9 @@ translate zh_hans kas04_stall1_judith2_2cb30f73:
     judith "……希望他对我温柔点。"
 
 # game/src/plot/kas04.rpy:443
-translate zh_hans kas04_stall1_judith2_45239f72:
+translate zh_hans kas04_stall1_judith2_a5949040:
 
-    # anon "What's that [saga.cast.judith]?"
+    # anon "What's that, [saga.cast.judith]?"
     anon "[saga.cast.judith]，你说什么？"
 
 # game/src/plot/kas04.rpy:445
@@ -1367,9 +1367,9 @@ translate zh_hans kas04_stall1_stall2a_21bdad44:
     lily e_nw f_pensive "第一次是别人激我，我才亲的……"
 
 # game/src/plot/kas04.rpy:543
-translate zh_hans kas04_stall1_stall2a_223e9bbc:
+translate zh_hans kas04_stall1_stall2a_e3957cc8:
 
-    # lily a_bra_cover_mouth e_s f_shy "... and the second time was when we were wasted at that halloween party."
+    # lily a_bra_cover_mouth e_s f_shy "... and the second time was when we were wasted at that Halloween party."
     lily a_bra_cover_mouth e_s f_shy "……第二次是在万圣节派对上，我俩都喝得烂醉。"
 
 # game/src/plot/kas04.rpy:545
@@ -1517,9 +1517,9 @@ translate zh_hans kas04_shop2_c276a6bf:
     lily e_e f_curious "这衣服不怎么显身材啊，是不是？"
 
 # game/src/plot/kas04.rpy:654
-translate zh_hans kas04_shop2_78cc37af:
+translate zh_hans kas04_shop2_6227e733:
 
-    # kassy e_wsw f_smug "You could always give it to [saga.cast.judith] and go slip in to one of your stream outfits."
+    # kassy e_wsw f_smug "You could always give it to [saga.cast.judith] and go slip into one of your stream outfits."
     kassy e_wsw f_smug "那你可以把它让给[saga.cast.judith]，换一身你直播穿的。"
 
 # game/src/plot/kas04.rpy:656
@@ -3227,9 +3227,9 @@ translate zh_hans kas04_judith_7d56877c:
     anon @ e_w "[saga.cast.judith]……发、发生什么事了？"
 
 # game/src/plot/kas04.rpy:1408
-translate zh_hans kas04_judith_d462cba7:
+translate zh_hans kas04_judith_9570f4d8:
 
-    # judith "They have blueberry and cinnamon... or there's honey glazed almond... and-"
+    # judith "They have blueberry and cinnamon... or there's honey-glazed almond... and-"
     judith "有蓝莓肉桂味的……还有蜂蜜杏仁味的……还有——"
 
 # game/src/plot/kas04.rpy:1409
@@ -3365,9 +3365,9 @@ translate zh_hans kas04_judith_1c4f9594:
     anon a_calm_down e_wsw f_shy_surprised "[saga.cast.judith]……现在真不是时候。"
 
 # game/src/plot/kas04.rpy:1459
-translate zh_hans kas04_judith_3d49e362:
+translate zh_hans kas04_judith_b0720d2c:
 
-    # judith e_sw f_shy "I know it's really big but [saga.cast.kassy] says that a lot of guys like that..."
+    # judith e_sw f_shy "I know it's really big, but [saga.cast.kassy] says that a lot of guys like that..."
     judith e_sw f_shy "我知道我屁股很大，可[saga.cast.kassy]说很多男生就喜欢这样的……"
 
 # game/src/plot/kas04.rpy:1460
@@ -3389,9 +3389,9 @@ translate zh_hans kas04_judith_955129fb:
     anon a_walkie_away e_s o_left "等一下，[saga.cast.judith]。"
 
 # game/src/plot/kas04.rpy:1464
-translate zh_hans kas04_judith_87e35597:
+translate zh_hans kas04_judith_0c49bc20:
 
-    # anon a_walkie_talk e_sw f_shy "[saga.cast.kassy], Come in. Over."
+    # anon a_walkie_talk e_sw f_shy "[saga.cast.kassy], come in. Over."
     anon a_walkie_talk e_sw f_shy "[saga.cast.kassy]，听到请回答。完毕。"
 
 # game/src/plot/kas04.rpy:1466
@@ -3653,9 +3653,9 @@ translate zh_hans kas04_kassy1_7336b87c:
     anon e_w f_worried "我现在就拉你出来。"
 
 # game/src/plot/kas04.rpy:1554
-translate zh_hans kas04_kassy1_02bb48d3:
+translate zh_hans kas04_kassy1_cacd7206:
 
-    # anon "Ugh, that's weird... that feels really {i}really{/i} weird!"
+    # anon "Ugh, that's weird... that feels really, {i}really{/i} weird!"
     anon "呃，感觉好怪……真的{i}特别{/i}怪！"
 
 # game/src/plot/kas04.rpy:1558
@@ -3683,9 +3683,9 @@ translate zh_hans kas04_kassy1_5ae9b37b:
     anon "{i}*呃唔*{/i}" with vpunch
 
 # game/src/plot/kas04.rpy:1580
-translate zh_hans kas04_kassy1_02c29e53:
+translate zh_hans kas04_kassy1_4402f123:
 
-    # kassy "Oh, my god... I'm okay... I'm okay."
+    # kassy "Oh my god... I'm okay... I'm okay."
     kassy "天哪……我没事……我没事。"
 
 # game/src/plot/kas04.rpy:1581
@@ -3893,9 +3893,9 @@ translate zh_hans kas04_kassy1_ada629e7:
     kassy "是啊！"
 
 # game/src/plot/kas04.rpy:1673
-translate zh_hans kas04_kassy1_29fc7d27:
+translate zh_hans kas04_kassy1_f60114d0:
 
-    # kassy "Here, give me hand with this pack."
+    # kassy "Here, give me a hand with this pack."
     kassy "来，帮我卸下这背包。"
 
 # game/src/plot/kas04.rpy:1690
@@ -4463,10 +4463,10 @@ translate zh_hans kas04_rowan2_efdce7b6:
     anon @ -m_talk "（好了，[saga.cast.judith]已经安顿好了，今晚有[saga.cast.kassy]照顾她。）"
 
 # game/src/plot/kas04.rpy:1967
-translate zh_hans kas04_rowan2_fb61130f:
+translate zh_hans kas04_rowan2_09bbac88:
 
-    # anon @ -m_talk "( It's probably best I head home for now and check in with them tomorrow. )"
-    anon @ -m_talk "（我还是先回家，明天再去看看她们吧。）"
+    # anon @ -m_talk "( It's probably best I head home... )"
+    anon @ -m_talk "（我还是先回家吧……）"
 
 # game/src/plot/kas04.rpy:1968
 translate zh_hans kas04_rowan2_f7e0bb3f:
@@ -4475,15 +4475,15 @@ translate zh_hans kas04_rowan2_f7e0bb3f:
     anon a_surprised @ e_b f_tired m_yawn "{i}*打哈欠*{/i}"
 
 # game/src/plot/kas04.rpy:1969
-translate zh_hans kas04_rowan2_ace7dab4:
+translate zh_hans kas04_rowan2_f78fe741:
 
-    # anon @ -m_talk "( Man, what a night... I'm exhausted! )"
-    anon @ -m_talk "（天哪，这一晚上折腾的……累死我了！）"
+    # anon @ -m_talk "( ... Man, what a night... I'm exhausted! )"
+    anon @ -m_talk "（……天哪，这一晚上折腾的，累死我了！）"
 
 # game/src/plot/kas04.rpy:1970
-translate zh_hans kas04_rowan2_6df1917d:
+translate zh_hans kas04_rowan2_c93bf8f5:
 
-    # anon a_side @ -m_talk "( Time hit the sack. )"
+    # anon a_side @ -m_talk "( Time to hit the sack. )"
     anon a_side @ -m_talk "（该睡觉了。）"
 
 # game/src/plot/kas04.rpy:1982

@@ -28,14 +28,14 @@ def main():
         raise ValueError('Use a stage without a packed Chinese translation to avoid duplicate scripts')
     sys.path.insert(0, str(repo / 'tools'))
     from validate_translations import iter_pairs
-    source = args.baseline or repo / 'tl/zh_hans/changelog_translation8642.rpy'
+    source = args.baseline or repo / 'tl/zh_hans/changelog_translation8648.rpy'
     pairs = {ast.literal_eval('"' + pair.source + '"'): ast.literal_eval('"' + pair.target + '"')
         for pair in iter_pairs(source.read_text(encoding='utf8').splitlines())}
     (stage / 'changelog_probe_pairs.json').write_text(json.dumps(pairs, ensure_ascii=False), encoding='utf8')
-    for name in ('changelog_translation8642.rpy', 'base_box/style_box.rpy', 'src/menu/logs.rpy', 'src/menu/core.rpy'):
+    for name in ('changelog_translation8648.rpy', 'base_box/style_box.rpy', 'src/menu/logs.rpy', 'src/menu/core.rpy'):
         target = stage / 'game/tl/zh_hans' / name
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source if name == 'changelog_translation8642.rpy' else repo / 'tl/zh_hans' / name, target)
+        shutil.copy2(source if name == 'changelog_translation8648.rpy' else repo / 'tl/zh_hans' / name, target)
     shutil.copytree(repo / 'tl/zh_hans/fonts', stage / 'game/tl/zh_hans/fonts', dirs_exist_ok=True)
     report = stage / 'changelog_probe_report.json'
     started = time.time()

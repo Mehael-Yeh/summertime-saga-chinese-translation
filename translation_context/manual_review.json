@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "game_version": "21.0.0-wip.8642",
+  "game_version": "21.0.0-wip.8648",
   "scope": "全部对白与关联菜单；所有文件默认待审。历史候选扫描和文件阅读不自动转为实际路径审校。",
   "files": {
     "tl/zh_hans/base_box/common_box.rpy": {
@@ -225601,10 +225601,88 @@
         "full_playthrough": false
       }
     },
-    "tl/zh_hans/changelog_translation8642.rpy": {
+    "tl/zh_hans/src/plot/coffee_shop.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "482902b5e4611af0a7cdd7224d9534e93855b050a957bb375914bbbec1cf1f60",
+      "pairs": 2,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/comic_shop.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "32d8701e27bfb2304b13ef450e5e7d299c679483c8d8fdd76bb2a724649edd75",
+      "pairs": 2,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/gift_broom.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "8c47a49564b53f0f373f3038c39cbac117191cf1afd89e05ddfd54f916cc6ef9",
+      "pairs": 1,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/gift_shop.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "005d85e9b4c10f12dddd62d5a0b1f3d54779461e9fb0a26b26fdb41a088d6767",
+      "pairs": 1,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/jez01.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "f416e9d8be209f833305b1e76cf69366e83298c91196bef0e2aa9b31e6f7974e",
+      "pairs": 7,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas01.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "e67d3d2655c0301e0af0e5c068067e54641f3e6520f1fc34450d12096c4f9189",
+      "pairs": 357,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas02.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "05a52e24ab7c0929c04e049d2da34c3df531b1c352911f02a0fe79b182e3a97d",
+      "pairs": 889,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas03.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "75f7dc9df85a62529fcceedea699f01090fcfa1614db9cc9825927db21a6eb9f",
+      "pairs": 390,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas04.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "06003501fa73a6d7879bc55126056a7c5131e6524a34b52526ba6bc728eb328c",
+      "pairs": 767,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas04_tmp.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "9dbd22521094f99d8400a18b6e0b92364f2418293b33bc7e510d4e352cd5f10b",
+      "pairs": 23,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/kas05.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "4dc34f46796846c49e6d4494d373666fc883dbab63270ad7320838575c79133d",
+      "pairs": 289,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/store_aisle.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "1b71ebdae398c7833731e229ba7207b1e7794ff48f8c11e93d83d7e754133638",
+      "pairs": 2,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/src/plot/toy_shop.rpy": {
+      "status": "translated_8642_increment",
+      "sha256": "d4c9bd3a2125aef568d19101bbf9ef4bb85d61adf2d81ea35a45e622178708c1",
+      "pairs": 2,
+      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
+    },
+    "tl/zh_hans/changelog_translation8648.rpy": {
       "status": "translated_ui_support",
-      "pairs": 386,
-      "sha256": "182c2cf10778af722680fffea82690eacfba84d6d43e80f3f1a127a3e70bfd11",
+      "pairs": 387,
+      "sha256": "c39d8a96d9b5e49576b4a13b27066ee1301f5e9959cf5c37ae188d2fec3859f7",
       "changelog_validation": {
         "date": "2026-10-05",
         "game_version": "21.0.0-wip.8194",
@@ -225731,89 +225809,11 @@
         "unit_suite_passed": true
       },
       "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/coffee_shop.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "482902b5e4611af0a7cdd7224d9534e93855b050a957bb375914bbbec1cf1f60",
-      "pairs": 2,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/comic_shop.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "32d8701e27bfb2304b13ef450e5e7d299c679483c8d8fdd76bb2a724649edd75",
-      "pairs": 2,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/gift_broom.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "8c47a49564b53f0f373f3038c39cbac117191cf1afd89e05ddfd54f916cc6ef9",
-      "pairs": 1,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/gift_shop.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "005d85e9b4c10f12dddd62d5a0b1f3d54779461e9fb0a26b26fdb41a088d6767",
-      "pairs": 1,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/jez01.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "f416e9d8be209f833305b1e76cf69366e83298c91196bef0e2aa9b31e6f7974e",
-      "pairs": 7,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas01.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "d08c4f2ea6fcee3078f7881e3628badec39c8f537ca5f7326d7665dd8f733406",
-      "pairs": 357,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas02.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "f4a8045416aa15963333a656c2ae41b21060ecdc2e7a8c445eba29d830c7263f",
-      "pairs": 889,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas03.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "15763483024b4051de096789183b3e7574f3db3c74cd8d52e06c1bcc759ad855",
-      "pairs": 390,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas04.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "7db79edd58aa9c58b824f1293d6df558bee65f6f99b9c0871fad329c6a9768e2",
-      "pairs": 767,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas04_tmp.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "9dbd22521094f99d8400a18b6e0b92364f2418293b33bc7e510d4e352cd5f10b",
-      "pairs": 23,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/kas05.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "6212ee626da4dd9e56caa02b746407b3fda72adab0bb986ade28a73cc1b4926b",
-      "pairs": 289,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/store_aisle.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "1b71ebdae398c7833731e229ba7207b1e7794ff48f8c11e93d83d7e754133638",
-      "pairs": 2,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
-    },
-    "tl/zh_hans/src/plot/toy_shop.rpy": {
-      "status": "translated_8642_increment",
-      "sha256": "d4c9bd3a2125aef568d19101bbf9ef4bb85d61adf2d81ea35a45e622178708c1",
-      "pairs": 2,
-      "migration_8642": "沿用内容指纹一致的历史审读项；此次新增或改写不计入历史覆盖。"
     }
   },
   "review_methods": {
     "bilingual_scene_read": "按场景和分支双语连读；外部触发是否完成仍以各文件note/status为准",
     "chinese_scene_read": "按场景和分支先连读中文；原文复核只针对明确记录的疑点，不表示全条原文均重新核对"
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-08"
 }

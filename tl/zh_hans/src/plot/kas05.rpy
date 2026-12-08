@@ -547,9 +547,9 @@ translate zh_hans kas05_stock_457463a7:
     judith e_w "……我——"
 
 # game/src/plot/kas05.rpy:214
-translate zh_hans kas05_stock_5155effe:
+translate zh_hans kas05_stock_672b345e:
 
-    # anon a_side e_w "[saga.cast.kassy] the ghost is gone!"
+    # anon a_side e_w "[saga.cast.kassy], the ghost is gone!"
     anon a_side e_w "[saga.cast.kassy]，幽灵不见了！"
 
 # game/src/plot/kas05.rpy:216
@@ -661,9 +661,9 @@ translate zh_hans kas05_stock_6c85044b:
     anon @ -m_talk "（搞不好又要来一回棉花糖[saga.cast.judith]事件了！）"
 
 # game/src/plot/kas05.rpy:251
-translate zh_hans kas05_stock_c60d7167:
+translate zh_hans kas05_stock_dba5d3f2:
 
-    # anon o_left @ -m_talk "( I've gotta track [saga.cast.kassy] down and in a hurry! )"
+    # anon o_left @ -m_talk "( I've gotta track [saga.cast.kassy] down as soon as possible! )"
     anon o_left @ -m_talk "（我得赶紧找到[saga.cast.kassy]！）"
 
 # game/src/plot/kas05.rpy:252
@@ -847,9 +847,9 @@ translate zh_hans kas05_vent1_judith1_32ca410e:
     anon "也是……该死。"
 
 # game/src/plot/kas05.rpy:341
-translate zh_hans kas05_vent1_judith1_386ef35f:
+translate zh_hans kas05_vent1_judith1_56a9e5eb:
 
-    # anon a_rub e_w f_confused "Did you happen see which direction she went?"
+    # anon a_rub e_w f_confused "Did you happen to see which direction she went?"
     anon a_rub e_w f_confused "你有没有看见她往哪边去了？"
 
 # game/src/plot/kas05.rpy:343
@@ -1003,9 +1003,9 @@ translate zh_hans kas05_kassy2_4afa9195:
     kassy @ -m_talk "……"
 
 # game/src/plot/kas05.rpy:402
-translate zh_hans kas05_kassy2_8c2902ab:
+translate zh_hans kas05_kassy2_8d58d607:
 
-    # anon a_rub "I, umm... You really dont seem like yourself right now."
+    # anon a_rub "I, umm... You really don't seem like yourself right now."
     anon a_rub "我，呃……你现在这副样子，真不像平时的你。"
 
 # game/src/plot/kas05.rpy:405
@@ -1261,9 +1261,9 @@ translate zh_hans kas05_kassy2_961158e0:
     jezzi "对，对，对，对！！"
 
 # game/src/plot/kas05.rpy:542
-translate zh_hans kas05_kassy2_a9010ac4:
+translate zh_hans kas05_kassy2_e9fae704:
 
-    # jezzi "Give us everything you got!"
+    # jezzi "Give us everything you've got!"
     jezzi "有多少劲儿都往我们身上使！"
 
 # game/src/plot/kas05.rpy:543
@@ -1435,9 +1435,9 @@ translate zh_hans kas05_kassy2_5871f682:
     kassy "[saga.cast.anon!u]！！！"
 
 # game/src/plot/kas05.rpy:658
-translate zh_hans kas05_kassy2_10d0204b:
+translate zh_hans kas05_kassy2_f313794c:
 
-    # jezzi "Do it dummy!"
+    # jezzi "Do it, dummy!"
     jezzi "快射啊，笨蛋！"
 
 # game/src/plot/kas05.rpy:659
@@ -1489,9 +1489,9 @@ translate zh_hans kas05_kassy2_9ab2bc8a:
     jezzi "你现在就得射！！"
 
 # game/src/plot/kas05.rpy:668
-translate zh_hans kas05_kassy2_bca6d857:
+translate zh_hans kas05_kassy2_18d1ca61:
 
-    # jezzi "Cum you stupid big-dicked himbo!!"
+    # jezzi "Cum, you stupid big-dicked himbo!!"
     jezzi "快射啊，你个光长鸡巴不长脑子的傻帅哥！！"
 
 # game/src/plot/kas05.rpy:669
@@ -1681,9 +1681,9 @@ translate zh_hans kas05_kassy2_a5c127cb:
     kassy "我得去翻翻那本书！"
 
 # game/src/plot/kas05.rpy:731
-translate zh_hans kas05_kassy2_5ad9ca8a:
+translate zh_hans kas05_kassy2_5200169b:
 
-    # kassy "Here, give me a hand."
+    # kassy "Here, help me up."
     kassy "来，拉我一把。"
 
 # game/src/plot/kas05.rpy:738
@@ -1693,16 +1693,16 @@ translate zh_hans kas05_kassy2_244739f4:
     mono ""
 
 # game/src/plot/kas05.rpy:744
-translate zh_hans kas05_kassy2_8e3bd7a3:
+translate zh_hans kas05_kassy2_824c91de:
 
-    # anon @ -m_talk "( That whole ordeal with the ghost really took it out of me. )"
-    anon @ -m_talk "（跟幽灵折腾了这一场，我都快累瘫了。）"
+    # anon @ -m_talk "( That whole ordeal with the ghost really took it out of me... )"
+    anon @ -m_talk "（跟幽灵折腾了这一场，我都快累瘫了……）"
 
 # game/src/plot/kas05.rpy:745
-translate zh_hans kas05_kassy2_ef03105f:
+translate zh_hans kas05_kassy2_886cae92:
 
-    # anon a_rub e_b f_tired @ -m_talk "( And my head is throbbing like mad. )"
-    anon a_rub e_b f_tired @ -m_talk "（脑袋还突突直疼。）"
+    # anon a_rub e_b f_tired @ -m_talk "( ... And my head is throbbing like mad. )"
+    anon a_rub e_b f_tired @ -m_talk "（……脑袋还突突直疼。）"
 
 # game/src/plot/kas05.rpy:746
 translate zh_hans kas05_kassy2_ae7f1717:

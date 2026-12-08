@@ -331,9 +331,9 @@ translate zh_hans kas03_hall1_30d958f1:
     anon a_think e_sw @ -m_talk "（事情好像越来越糟了。）"
 
 # game/src/plot/kas03.rpy:104
-translate zh_hans kas03_hall1_09b5914e:
+translate zh_hans kas03_hall1_ca6a3522:
 
-    # anon @ -m_talk "( I hope [saga.cast.kassy] figures something out and quick. )"
+    # anon @ -m_talk "( I hope [saga.cast.kassy] figures something out, and quick. )"
     anon @ -m_talk "（希望[saga.cast.kassy]赶紧想出办法来。）"
 
 # game/src/plot/kas03.rpy:114
@@ -1981,9 +1981,9 @@ translate zh_hans kas03_shop_e09aa5d1:
     kassy f_worried @ e_w "[saga.cast.lily]，你的手。"
 
 # game/src/plot/kas03.rpy:832
-translate zh_hans kas03_shop_f528f90a:
+translate zh_hans kas03_shop_1293753e:
 
-    # lily "Your gonna end up haunting a buttplug by the time I'm finished with you!"
+    # lily "You're gonna end up haunting a buttplug by the time I'm finished with you!"
     lily "等老娘收拾完你，你就等着附身在肛塞上吧！"
 
 # game/src/plot/kas03.rpy:836
@@ -2173,9 +2173,9 @@ translate zh_hans kas03_shop_59d84bb2:
     zana "那滋味真好。"
 
 # game/src/plot/kas03.rpy:902
-translate zh_hans kas03_shop_575900bf:
+translate zh_hans kas03_shop_c8935ce0:
 
-    # anon "Technically, the ghost kissed you but yeah... I can see how it's confusing."
+    # anon "Technically, the ghost kissed you, but yeah... I can see how it's confusing."
     anon "严格说是鬼亲了你，不过嘛……我也懂你为什么会搞混。"
 
 # game/src/plot/kas03.rpy:903
@@ -2245,9 +2245,9 @@ translate zh_hans kas03_shop_merge_e962ca11:
     anon @ -m_talk "（这鬼闹得越来越凶了……）"
 
 # game/src/plot/kas03.rpy:928
-translate zh_hans kas03_shop_merge_843be7e2:
+translate zh_hans kas03_shop_merge_24db7ac9:
 
-    # anon a_pocket @ -m_talk "( ... We'd better sort it out and soon. )"
+    # anon a_pocket @ -m_talk "( ... We'd better sort it out, and soon. )"
     anon a_pocket @ -m_talk "（我们得赶紧想办法解决才行。）"
 
 # game/src/plot/kas03.rpy:944

@@ -1,0 +1,308 @@
+{
+  "game_version": "21.0.0-wip.8648",
+  "previous_game_version": "21.0.0-wip.8642",
+  "date": "2026-12-08",
+  "dialogue_changes": [
+    {
+      "file": "tl/zh_hans/src/plot/kas01.rpy",
+      "line": 318,
+      "old": "kas01_stall1_1594576f",
+      "new": "kas01_stall1_eb65984d",
+      "source": "kassy \"Would you mind the store for a second, [saga.cast.judith]?\"",
+      "target": "kassy \"[saga.cast.judith]，能帮我看会儿店吗？\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas02.rpy",
+      "line": 285,
+      "old": "kas02_judith_2ae97442",
+      "new": "kas02_judith_dd6040fa",
+      "source": "judith \"Did you come to stare at the pastries too?!\"",
+      "target": "judith \"你也是来看糕点的吗？！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas02.rpy",
+      "line": 1100,
+      "old": "kas02_kassy_31243569",
+      "new": "kas02_kassy_63f788e4",
+      "source": "kassy \"Then, assuming we've done everything correctly, the ghost will move the planchette and spell out its answers.\"",
+      "target": "kassy \"只要我们没做错，鬼就会移动指示板，把答案拼出来。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas02.rpy",
+      "line": 793,
+      "old": "kas02_kassy_476d4518",
+      "new": "kas02_kassy_7024c1b5",
+      "source": "kassy f_calm \"You can fanboy later, [saga.cast.zana].\"",
+      "target": "kassy f_calm \"等会儿再犯器材瘾，[saga.cast.zana]。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas02.rpy",
+      "line": 1030,
+      "old": "kas02_kassy_7d760759",
+      "new": "kas02_kassy_00762ccb",
+      "source": "lily \"You should have told me to bring a beanie.\"",
+      "target": "lily \"你早该提醒我带顶针织帽来的。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas03.rpy",
+      "line": 104,
+      "old": "kas03_hall1_09b5914e",
+      "new": "kas03_hall1_ca6a3522",
+      "source": "anon @ -m_talk \"( I hope [saga.cast.kassy] figures something out, and quick. )\"",
+      "target": "anon @ -m_talk \"（希望[saga.cast.kassy]赶紧想出办法来。）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas03.rpy",
+      "line": 902,
+      "old": "kas03_shop_575900bf",
+      "new": "kas03_shop_c8935ce0",
+      "source": "anon \"Technically, the ghost kissed you, but yeah... I can see how it's confusing.\"",
+      "target": "anon \"严格说是鬼亲了你，不过嘛……我也懂你为什么会搞混。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas03.rpy",
+      "line": 832,
+      "old": "kas03_shop_f528f90a",
+      "new": "kas03_shop_1293753e",
+      "source": "lily \"You're gonna end up haunting a buttplug by the time I'm finished with you!\"",
+      "target": "lily \"等老娘收拾完你，你就等着附身在肛塞上吧！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas03.rpy",
+      "line": 928,
+      "old": "kas03_shop_merge_843be7e2",
+      "new": "kas03_shop_merge_24db7ac9",
+      "source": "anon a_pocket @ -m_talk \"( ... We'd better sort it out, and soon. )\"",
+      "target": "anon a_pocket @ -m_talk \"（我们得赶紧想办法解决才行。）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1459,
+      "old": "kas04_judith_3d49e362",
+      "new": "kas04_judith_b0720d2c",
+      "source": "judith e_sw f_shy \"I know it's really big, but [saga.cast.kassy] says that a lot of guys like that...\"",
+      "target": "judith e_sw f_shy \"我知道我屁股很大，可[saga.cast.kassy]说很多男生就喜欢这样的……\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1464,
+      "old": "kas04_judith_87e35597",
+      "new": "kas04_judith_0c49bc20",
+      "source": "anon a_walkie_talk e_sw f_shy \"[saga.cast.kassy], come in. Over.\"",
+      "target": "anon a_walkie_talk e_sw f_shy \"[saga.cast.kassy]，听到请回答。完毕。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1408,
+      "old": "kas04_judith_d462cba7",
+      "new": "kas04_judith_9570f4d8",
+      "source": "judith \"They have blueberry and cinnamon... or there's honey-glazed almond... and-\"",
+      "target": "judith \"有蓝莓肉桂味的……还有蜂蜜杏仁味的……还有——\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1554,
+      "old": "kas04_kassy1_02bb48d3",
+      "new": "kas04_kassy1_cacd7206",
+      "source": "anon \"Ugh, that's weird... that feels really, {i}really{/i} weird!\"",
+      "target": "anon \"呃，感觉好怪……真的{i}特别{/i}怪！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1580,
+      "old": "kas04_kassy1_02c29e53",
+      "new": "kas04_kassy1_4402f123",
+      "source": "kassy \"Oh my god... I'm okay... I'm okay.\"",
+      "target": "kassy \"天哪……我没事……我没事。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1673,
+      "old": "kas04_kassy1_29fc7d27",
+      "new": "kas04_kassy1_f60114d0",
+      "source": "kassy \"Here, give me a hand with this pack.\"",
+      "target": "kassy \"来，帮我卸下这背包。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1970,
+      "old": "kas04_rowan2_6df1917d",
+      "new": "kas04_rowan2_c93bf8f5",
+      "source": "anon a_side @ -m_talk \"( Time to hit the sack. )\"",
+      "target": "anon a_side @ -m_talk \"（该睡觉了。）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1969,
+      "old": "kas04_rowan2_ace7dab4",
+      "new": "kas04_rowan2_f78fe741",
+      "source": "anon @ -m_talk \"( ... Man, what a night... I'm exhausted! )\"",
+      "target": "anon @ -m_talk \"（……天哪，这一晚上折腾的，累死我了！）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 1967,
+      "old": "kas04_rowan2_fb61130f",
+      "new": "kas04_rowan2_09bbac88",
+      "source": "anon @ -m_talk \"( It's probably best I head home... )\"",
+      "target": "anon @ -m_talk \"（我还是先回家吧……）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 153,
+      "old": "kas04_shop1_314beba9",
+      "new": "kas04_shop1_81516e04",
+      "source": "anon \"Could you translate any of that into English?\"",
+      "target": "anon \"能说点我听得懂的吗？\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 53,
+      "old": "kas04_shop1_42963188",
+      "new": "kas04_shop1_01a5a971",
+      "source": "kassy \"She did respond when there were five of us.\"",
+      "target": "kassy \"上次我们五个人一起，她确实有反应啊。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 112,
+      "old": "kas04_shop1_67596d60",
+      "new": "kas04_shop1_2e7ba137",
+      "source": "lily \"The theater is already on its last legs!\"",
+      "target": "lily \"影院都快撑不下去了！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 49,
+      "old": "kas04_shop1_cfe1f398",
+      "new": "kas04_shop1_264dabdf",
+      "source": "kassy \"Another seance, maybe?\"",
+      "target": "kassy \"要不再招一次魂？\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 57,
+      "old": "kas04_shop1_f51a7bee",
+      "new": "kas04_shop1_2d06f819",
+      "source": "lily a_wave \"No buts, [saga.cast.kassy]!\"",
+      "target": "lily a_wave \"别可是了，[saga.cast.kassy]！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 654,
+      "old": "kas04_shop2_78cc37af",
+      "new": "kas04_shop2_6227e733",
+      "source": "kassy e_wsw f_smug \"You could always give it to [saga.cast.judith] and go slip into one of your stream outfits.\"",
+      "target": "kassy e_wsw f_smug \"那你可以把它让给[saga.cast.judith]，换一身你直播穿的。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 443,
+      "old": "kas04_stall1_judith2_45239f72",
+      "new": "kas04_stall1_judith2_a5949040",
+      "source": "anon \"What's that, [saga.cast.judith]?\"",
+      "target": "anon \"[saga.cast.judith]，你说什么？\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas04.rpy",
+      "line": 543,
+      "old": "kas04_stall1_stall2a_223e9bbc",
+      "new": "kas04_stall1_stall2a_e3957cc8",
+      "source": "lily a_bra_cover_mouth e_s f_shy \"... and the second time was when we were wasted at that Halloween party.\"",
+      "target": "lily a_bra_cover_mouth e_s f_shy \"……第二次是在万圣节派对上，我俩都喝得烂醉。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 658,
+      "old": "kas05_kassy2_10d0204b",
+      "new": "kas05_kassy2_f313794c",
+      "source": "jezzi \"Do it, dummy!\"",
+      "target": "jezzi \"快射啊，笨蛋！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 731,
+      "old": "kas05_kassy2_5ad9ca8a",
+      "new": "kas05_kassy2_5200169b",
+      "source": "kassy \"Here, help me up.\"",
+      "target": "kassy \"来，拉我一把。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 402,
+      "old": "kas05_kassy2_8c2902ab",
+      "new": "kas05_kassy2_8d58d607",
+      "source": "anon a_rub \"I, umm... You really don't seem like yourself right now.\"",
+      "target": "anon a_rub \"我，呃……你现在这副样子，真不像平时的你。\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 744,
+      "old": "kas05_kassy2_8e3bd7a3",
+      "new": "kas05_kassy2_824c91de",
+      "source": "anon @ -m_talk \"( That whole ordeal with the ghost really took it out of me... )\"",
+      "target": "anon @ -m_talk \"（跟幽灵折腾了这一场，我都快累瘫了……）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 542,
+      "old": "kas05_kassy2_a9010ac4",
+      "new": "kas05_kassy2_e9fae704",
+      "source": "jezzi \"Give us everything you've got!\"",
+      "target": "jezzi \"有多少劲儿都往我们身上使！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 668,
+      "old": "kas05_kassy2_bca6d857",
+      "new": "kas05_kassy2_18d1ca61",
+      "source": "jezzi \"Cum, you stupid big-dicked himbo!!\"",
+      "target": "jezzi \"快射啊，你个光长鸡巴不长脑子的傻帅哥！！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 745,
+      "old": "kas05_kassy2_ef03105f",
+      "new": "kas05_kassy2_886cae92",
+      "source": "anon a_rub e_b f_tired @ -m_talk \"( ... And my head is throbbing like mad. )\"",
+      "target": "anon a_rub e_b f_tired @ -m_talk \"（……脑袋还突突直疼。）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 214,
+      "old": "kas05_stock_5155effe",
+      "new": "kas05_stock_672b345e",
+      "source": "anon a_side e_w \"[saga.cast.kassy], the ghost is gone!\"",
+      "target": "anon a_side e_w \"[saga.cast.kassy]，幽灵不见了！\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 251,
+      "old": "kas05_stock_c60d7167",
+      "new": "kas05_stock_dba5d3f2",
+      "source": "anon o_left @ -m_talk \"( I've gotta track [saga.cast.kassy] down as soon as possible! )\"",
+      "target": "anon o_left @ -m_talk \"（我得赶紧找到[saga.cast.kassy]！）\""
+    },
+    {
+      "file": "tl/zh_hans/src/plot/kas05.rpy",
+      "line": 341,
+      "old": "kas05_vent1_judith1_386ef35f",
+      "new": "kas05_vent1_judith1_56a9e5eb",
+      "source": "anon a_rub e_w f_confused \"Did you happen to see which direction she went?\"",
+      "target": "anon a_rub e_w f_confused \"你有没有看见她往哪边去了？\""
+    }
+  ],
+  "retired_review_items": [],
+  "source_archive_sha256": "c2eb618119ccc3246ac80ce132ddec945199e297d457694119470699c778b9de",
+  "empty_extends": [
+    "deb25_bed3_e1f385a7",
+    "kas03_hall2_e1f385a7",
+    "kas03_hall2_e1f385a7_1",
+    "kas03_hall2_e1f385a7_2",
+    "mel_office_dance_e1f385a7",
+    "mel_office_dance_e1f385a7_1",
+    "mel_office_dance_e1f385a7_2",
+    "mel_office_dance_e1f385a7_3"
+  ],
+  "orphan": []
+}

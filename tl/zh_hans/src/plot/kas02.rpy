@@ -895,9 +895,9 @@ translate zh_hans kas02_judith_4dbf1c52:
     anon "{i}*呃唔*{/i}"
 
 # game/src/plot/kas02.rpy:285
-translate zh_hans kas02_judith_2ae97442:
+translate zh_hans kas02_judith_dd6040fa:
 
-    # judith "Did you come to stare the pastries too?!"
+    # judith "Did you come to stare at the pastries too?!"
     judith "你也是来看糕点的吗？！"
 
 # game/src/plot/kas02.rpy:286
@@ -1963,9 +1963,9 @@ translate zh_hans kas02_kassy_ca664f93:
     zana e_iw f_horny "你试过那个——"
 
 # game/src/plot/kas02.rpy:793
-translate zh_hans kas02_kassy_476d4518:
+translate zh_hans kas02_kassy_7024c1b5:
 
-    # kassy f_calm "You can fanboi later, [saga.cast.zana]."
+    # kassy f_calm "You can fanboy later, [saga.cast.zana]."
     kassy f_calm "等会儿再犯器材瘾，[saga.cast.zana]。"
 
 # game/src/plot/kas02.rpy:796
@@ -2353,10 +2353,10 @@ translate zh_hans kas02_kassy_ca380042:
     kassy e_wsw p_sit_front_left "还不能确定。"
 
 # game/src/plot/kas02.rpy:1030
-translate zh_hans kas02_kassy_7d760759:
+translate zh_hans kas02_kassy_00762ccb:
 
-    # lily "You should have told me to bring a hat."
-    lily "你早该提醒我带顶帽子来的。"
+    # lily "You should have told me to bring a beanie."
+    lily "你早该提醒我带顶针织帽来的。"
 
 # game/src/plot/kas02.rpy:1032
 translate zh_hans kas02_kassy_e10d629c:
@@ -2479,9 +2479,9 @@ translate zh_hans kas02_kassy_264d21d8:
     kassy "我、[saga.cast.zana]和[saga.cast.judith]各把手指搭在指示板的一角，然后由我向鬼提问。"
 
 # game/src/plot/kas02.rpy:1100
-translate zh_hans kas02_kassy_31243569:
+translate zh_hans kas02_kassy_63f788e4:
 
-    # kassy "Then, assuming we've done everything correctly, the ghost will move the planchette and spell out it's answers."
+    # kassy "Then, assuming we've done everything correctly, the ghost will move the planchette and spell out its answers."
     kassy "只要我们没做错，鬼就会移动指示板，把答案拼出来。"
 
 # game/src/plot/kas02.rpy:1105

@@ -25,6 +25,7 @@
 | `extracted_language_review.json` | 记录（机器） | 提取文本的修改日志、阅读批次、收敛项 | 改动后同步指纹与结论 |
 | `sentence_patterns.json` | 记录（机器） | 已确认句式基准，用于一致性回归 | 改动句式后同步目标串 |
 | `recurring_terms.json` | 记录（机器） | 术语回归规则，供审计脚本读取 | 通过脚本校验 |
+| `version_migration_8648.json` | 记录（机器） | 8648热修复对白节点与退役审读项 | 按源码位置对应新旧节点 |
 | `version_migration_8642.json` | 记录（机器） | 8642官方节点差异、空白例外与退役审读项 | 与8194历史记录分开保存 |
 | `version_migration_8194.json` | 记录（机器） | 8194新增/退役节点、保留的历史审读项及官方引擎验证范围 | 8194历史证据；当前进度查`progress.md` |
 | `extracted_routes.json` | 记录（机器） | 提取文件与源模块的对应关系 | 拆并文件时更新 |

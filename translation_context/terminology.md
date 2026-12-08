@@ -150,6 +150,7 @@ Debbie 对 Anon 的句尾 mister 是熟人间的嗔怪、提醒或警告，不�
 | `ectoplasmic residue` | 残留的灵质 | Kassy 对黏液的判断 |
 | `ectoplastic stuff` | 灵芝 | Anon 错记“灵质”后的说法，不用于 Kassy 的解释 |
 | `spirit board` | 通灵板 | 拼字用的整块板面 |
+| `beanie` | 针织帽 | Lily 在降灵会上抱怨天冷时指的帽子 |
 | `planchette` | 指示板 | 手指搭在上面、可在板面移动的小板 |
 | `proton pack` | 质子背包 | 背负的装备 |
 | `neutrona wand` | 中子枪 | 与质子背包配套的枪 |

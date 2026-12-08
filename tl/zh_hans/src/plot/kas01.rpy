@@ -787,9 +787,9 @@ translate zh_hans kas01_stall1_a7fd222c:
     kassy @ a_wave e_r "算了。"
 
 # game/src/plot/kas01.rpy:318
-translate zh_hans kas01_stall1_1594576f:
+translate zh_hans kas01_stall1_eb65984d:
 
-    # kassy "Would you mind the store for second, [saga.cast.judith]?"
+    # kassy "Would you mind the store for a second, [saga.cast.judith]?"
     kassy "[saga.cast.judith]，能帮我看会儿店吗？"
 
 # game/src/plot/kas01.rpy:319
